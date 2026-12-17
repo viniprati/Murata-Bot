@@ -74,6 +74,15 @@ async def test_rolagem_e_tecnicas(invoke, member, bot):
         assert (await db.player(member.id))["MarcaRoll"] == 1
 
 
+async def test_marca_consume_roll_sem_exibir_saldo(invoke, bot, member):
+    marca = (await invoke("!marca")).call_args.kwargs["embed"]
+    assert all(field.name != "Rolls restantes" for field in marca.fields)
+    async with bot.db.session(member.guild.id) as db:
+        assert (await db.player(member.id))["MarcaRoll"] == 0
+    resp = (await invoke("!resp")).call_args.kwargs["embed"]
+    assert any(field.name == "Rolls restantes" for field in resp.fields)
+
+
 async def test_permissoes_e_comandos(invoke, bot, member):
     target = member.mention
     with pytest.raises(commands.MissingPermissions):

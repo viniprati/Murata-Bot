@@ -57,7 +57,8 @@ class Inventario(commands.Cog):
             spend(player, field, 1)
             player["UltimoRoll"] = outcome
             await db.save(ctx.author.id, player)
-        result.add_field(name="Rolls restantes", value=f"{name} · {player[field]}")
+        if name != "marca":
+            result.add_field(name="Rolls restantes", value=f"{name} · {player[field]}")
         await ctx.send(embed=result)
 
     @commands.command(name="ultimo-roll", aliases=["ultimoroll"])
