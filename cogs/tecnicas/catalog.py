@@ -7,10 +7,19 @@ import re
 from config import ROOT
 from game import GameError, load_data, normalize, weighted_choice
 
+
+def category_key(name):
+    key = normalize(name).replace(" ", "-")
+    # Os golpes usam "chama" e o guia usa "chamas".
+    return "chamas" if key == "chama" else key
+
+
 GUIDES = load_data("guias")
 ORNAMENTS = load_data("ornamentos")
 TECHNIQUES = {}
 CATEGORIES = {}
+BREATHS = {}
+DEMON_ARTS = set()
 for path in sorted((ROOT / "data" / "tecnicas").rglob("*.json")):
     group = json.loads(path.read_text(encoding="utf-8"))
     entries = group["commands"]
@@ -20,6 +29,10 @@ for path in sorted((ROOT / "data" / "tecnicas").rglob("*.json")):
         raise ValueError(f"Comandos repetidos em {path}: {duplicates}")
     TECHNIQUES.update(entries)
     CATEGORIES[path.stem] = tuple(entries)
+    if path.parent.name == "respiracoes":
+        BREATHS[category_key(path.stem)] = path.stem
+    elif path.parent.name == "demon_arts":
+        DEMON_ARTS.add(path.stem)
 
 FAMILIES = {re.sub(r"\d+$", "", key) for key in TECHNIQUES if key[-1].isdigit()}
 FAMILIES -= TECHNIQUES.keys() | {"sentido", "marca", "demon"}

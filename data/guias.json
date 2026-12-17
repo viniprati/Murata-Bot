@@ -1,98 +1,119 @@
 {
   "lua": {
-    "title": "**╭━━━〔 🌙 Respiração da Lua 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-lua1 — Yamidzuki: Yoi no Miya\n-lua3 — Enkidzuki: Tsugari\n-lua4 — Geppaku Saika\n-lua5 — Tokoyo Kogetsu: Muken\n-lua6 — Yakkyō: Dzukibae\n-lua7 — Getsuryū Rinbi\n-lua8 — Kudaridzuki: Renmen\n-lua9 — Senmenzan: Ragetsu\n-lua10 — Kyōhen: Tenman Sengetsu\n-lua11 — Gekkō: Katawaredzuki*\n\n🛡️ **Defesa / Contra-Ataque**\n*-lua1 — Yamidzuki* - ``Defesa.``\n*-lua2 — Shuka no Rōgetsu*\n\n✨ **Suporte**\n*-nichirin-carne1 — Espada de Carne* - ``Modo.``\n*-nichirin-carne2 — Espadas Múltiplas*\n*-nichirin-carne3* — ``Anulação.``\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração da Lua",
+    "emoji": "<:respiracao_lua:1583150872005836971>",
+    "description": "⚔️ **Ataques**\n`-lua1`  Yamidzuki: Yoi no Miya\n`-lua3`  Enkidzuki: Tsugari\n`-lua4`  Geppaku Saika\n`-lua5`  Tokoyo Kogetsu: Muken\n`-lua6`  Yakkyō: Dzukibae\n`-lua7`  Getsuryū Rinbi\n`-lua8`  Kudaridzuki: Renmen\n`-lua9`  Senmenzan: Ragetsu\n`-lua10`  Kyōhen: Tenman Sengetsu\n`-lua11`  Gekkō: Katawaredzuki\n\n🛡️ **Defesa e contra-ataque**\n`-lua1`  Yamidzuki · *Defesa*\n`-lua2`  Shuka no Rōgetsu\n\n✨ **Suporte**\n`-nichirin-carne1`  Espada de Carne · *Modo*\n`-nichirin-carne2`  Espadas Múltiplas\n`-nichirin-carne3`  Anulação",
     "color": "#2f2a3f",
     "image": "https://c.tenor.com/j9emZZ0sTN0AAAAC/tenor.gif",
     "footer": "“Assim que eu me livrar de você, o resto será trivial.”"
   },
   "agua": {
-    "title": "**╭────〔 🌊 Respiração da Água 〕────╮**",
-    "description": "⚔️ **Formas de Ataque**\n*-agua1 — Minamogiri\n-agua2 — Mizu Guruma\n-agua3 — Ryūryū Mai\n-agua6 — Nejire Uzu\n-agua8 — Takitsubo\n-agua10 — Seisei Ruten.*\n\n🛡️ **Defesa / Contra-Ataque**\n*-agua4 — Uchishio* -  ``Desvio.``\n*-agua6 — Nejire Uzu* - ``Defesa.``\n*-agua7 — Shizuku Hamon Tsuki* - ``Defesa.``\n*-agua11 — Nagi* - ``Anulação.``\n\n✨ **Suporte**\n*-agua4 — Uchishio* - ``Ataque.``\n*-agua9 — Suiryū Shibuki - Ran*\n\n💀 **HIT-KILL**\n*-agua5 — Kanten no Jiu.*\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração da Água",
+    "emoji": "<:respiracao_agua:1583150845204103280>",
+    "description": "⚔️ **Ataques**\n`-agua1`  Minamogiri\n`-agua2`  Mizu Guruma\n`-agua3`  Ryūryū Mai\n`-agua6`  Nejire Uzu\n`-agua8`  Takitsubo\n`-agua10`  Seisei Ruten\n\n🛡️ **Defesa e contra-ataque**\n`-agua4`  Uchishio · *Desvio*\n`-agua6`  Nejire Uzu · *Defesa*\n`-agua7`  Shizuku Hamon Tsuki · *Defesa*\n`-agua11`  Nagi · *Anulação*\n\n✨ **Suporte**\n`-agua4`  Uchishio · *Ataque*\n`-agua9`  Suiryū Shibuki - Ran\n\n💀 **Hit-kill**\n`-agua5`  Kanten no Jiu",
     "color": "#223E88",
     "image": "https://c.tenor.com/wg637WCUeQEAAAAC/tenor.gif",
     "footer": "“Eu não tenho um nome para contar aos demônios.”"
   },
   "pedra": {
-    "title": "**╭────〔 🪨 Respiração da Pedra 〕────╮**",
-    "description": "⚔️ **Ataques**\n*-pedra1 — Jamongan - Sōkyoku\n-pedra2 — Tenmen Kudaki\n-pedra4 — Ryūmongan* - ``Ataque.``\n*-pedra5 — Garin Gyōbu*\n\n🛡️ **Defesa / Contra-Ataque**\n*-pedra3 — Ganku no Hadae\n-pedra4 — Ryūmongan* -  ``Defesa.``\n\n✨ **Suporte**\n*-pedra2 — Tenmen Kudaki*\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração da Pedra",
+    "emoji": "<:respiracao_pedra:1583150882290139226>",
+    "description": "⚔️ **Ataques**\n`-pedra1`  Jamongan - Sōkyoku\n`-pedra2`  Tenmen Kudaki\n`-pedra4`  Ryūmongan · *Ataque*\n`-pedra5`  Garin Gyōbu\n\n🛡️ **Defesa e contra-ataque**\n`-pedra3`  Ganku no Hadae\n`-pedra4`  Ryūmongan · *Defesa*\n\n✨ **Suporte**\n`-pedra2`  Tenmen Kudaki",
     "color": "#505050",
     "image": "https://c.tenor.com/leh_gmlYFvIAAAAC/tenor.gif",
     "footer": "“Mesmo as vidas mais pequenas e frageis merecem proteção.”"
   },
   "vento": {
-    "title": "**╭────〔 🎐 Respiração do Vento 〕────╮**",
-    "description": "⚔️ **Ataques**\n-vento1 — Jin Senpū: Sogi\n-vento2 — Shinato Kaze\n-vento5 — Kogarashi Oroshi\n-vento6 — Kokufū Enran\n-vento7 — Tengu Kaze\n-vento8 — Sho Rekkaza Kiri\n-vento9 — Idaten Taifū\n\n🛡️ **Defesa / Contra-Ataque**\n*-vento3 — Seiran Fūju* - ``Defesa.``\n*-vento4 — Shōjō Sajinran*\n\n✨ **Suporte**\n*-incendiar* — ``Hashira.``\n*-espingarda* — ``Hashira.``\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração do Vento",
+    "emoji": "<:respiracao_vento:1583150903580688517>",
+    "description": "⚔️ **Ataques**\n`-vento1`  Jin Senpū: Sogi\n`-vento2`  Shinato Kaze\n`-vento5`  Kogarashi Oroshi\n`-vento6`  Kokufū Enran\n`-vento7`  Tengu Kaze\n`-vento8`  Sho Rekkaza Kiri\n`-vento9`  Idaten Taifū\n\n🛡️ **Defesa e contra-ataque**\n`-vento3`  Seiran Fūju · *Defesa*\n`-vento4`  Shōjō Sajinran\n\n✨ **Suporte**\n`-incendiar`  Hashira\n`-espingarda`  Hashira",
     "color": "#659D33",
     "image": "https://c.tenor.com/H8WWWhTzIpEAAAAC/tenor.gif",
     "footer": "“Exatamente! E esse vento... vai cortar sua cabeça fora.”"
   },
   "trovao": {
-    "title": "**╭────〔 ⚡ Respiração do Trovão 〕────╮**",
-    "description": "⚔️ **Ataques**\n*-trovao1 — Hekireki Issen\n-trovao2 — Rokuren\n-trovao3 — Hachiren\n-trovao4 — Shinsoku!*\n\n🛡️ **Defesa / Contra-Ataque**\n*-trovao2 — Rokuren* - ``Esquiva.``\n*-trovao3 — Hachiren* - ``Defesa.``\n\n✨ **Suporte**\n*-trovao4 — Shinsoku* - ``Quebra-Prisões.``\n*-agatsuma* - ``Modo.``\n*-agatsuma2* - ``Hashira.``\n\n💀 **HIT-KILL**\n*-trovao7 — Honoikazuchi no Kami*\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração do Trovão",
+    "emoji": "<:respiracao_trovao:1583150899226878192>",
+    "description": "⚔️ **Ataques**\n`-trovao1`  Hekireki Issen\n`-trovao2`  Rokuren\n`-trovao3`  Hachiren\n`-trovao4`  Shinsoku!\n\n🛡️ **Defesa e contra-ataque**\n`-trovao2`  Rokuren · *Esquiva*\n`-trovao3`  Hachiren · *Defesa*\n\n✨ **Suporte**\n`-trovao4`  Shinsoku · *Quebra-Prisões*\n`-agatsuma`  Modo\n`-agatsuma2`  Hashira\n\n💀 **Hit-kill**\n`-trovao7`  Honoikazuchi no Kami",
     "color": "#F2CF59",
     "image": "https://c.tenor.com/WL2_VrCZ6n0AAAAd/tenor.gif",
     "footer": "“Essa é minha forma. Eu a criei, então é toda minha!”"
   },
+  "trovao-negro": {
+    "title": "Respiração do Trovão Negro",
+    "emoji": "<:respiracao_trovao_negro:1583156884343619626>",
+    "description": "⚔️ **Ataques**\n`-trovao-negro1`  Raikiri · *Sangramento*\n`-trovao-negro2`  Inadama · *Até dois alvos*\n`-trovao-negro3`  Shūbun Seirai · *Em área*\n`-trovao-negro4`  Enrai · *Paralisia*\n`-trovao-negro5`  Netsu Kairai · *Múltiplos golpes*\n`-trovao-negro6`  Dengō Raigō · *Dano garantido*\n\n🛡️ **Defesa e contra-ataque**\n`-trovao-negro2`  Inadama · *Bloqueio*",
+    "color": "#583D89",
+    "image": "https://media1.tenor.com/m/4FuXcpcP19cAAAAC/demon-slayer-demon-slayer-infinity-castle.gif"
+  },
   "serpente": {
-    "title": "**╭━━━〔 🐍 Respiração da Serpente 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-serpente1 — Idagiri\n-serpente2 — Kyōzu no Dokuga\n-serpente3 — Toguro Jime\n-serpente4 — Keija Sōsei\n-serpente5 — En'en Chōda*\n\n🛡️ **Defesa / Contra-Ataque**\n*-serpente1 — Idagiri * - ``Defesa.``\n*-serpente3 — Toguro Jime* - ``Defesa.``\n\n✨ **Suporte**\n*-serpente3 — Toguro Jime* - ``Stun.``\n\n💀 **HIT-KILL**\n*-serpente5 — En'en Chōda* - ``Chance de HK.``\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração da Serpente",
+    "emoji": "<:respiracao_serpente:1583150886526390434>",
+    "description": "⚔️ **Ataques**\n`-serpente1`  Idagiri\n`-serpente2`  Kyōzu no Dokuga\n`-serpente3`  Toguro Jime\n`-serpente4`  Keija Sōsei\n`-serpente5`  En'en Chōda\n\n🛡️ **Defesa e contra-ataque**\n`-serpente1`  Idagiri · *Defesa*\n`-serpente3`  Toguro Jime · *Defesa*\n\n✨ **Suporte**\n`-serpente3`  Toguro Jime · *Stun*\n\n💀 **Hit-kill**\n`-serpente5`  En'en Chōda · *Chance de HK*",
     "color": "#78BFAB",
     "image": "https://c.tenor.com/H5J5BNKhvEIAAAAC/tenor.gif",
     "footer": "“Temos que ir pelas sombras, ou o demônio não dará as caras.”"
   },
   "nevoa": {
-    "title": "**╭━━━〔 🌫️ Respiração da Névoa 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-nevoa1 — Suiten Tōgasumi\n-nevoa2 — Yaekasumi\n-nevoa4 — Iryūgiri\n-nevoa5 — Kaun no Umi*\n\n🛡️ **Defesa / Contra-Ataque**\n*-nevoa3 — Kasan no Shibuki\n-nevoa6 — Tsuki no Kashō*\n\n✨ **Suporte**\n*-nevoa2 — Yaekasumi* - ``Quebra-Prisões.``\n*-nevoa7 — Oboro*\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração da Névoa",
+    "emoji": "<:respiracao_nevoa:1583150876426502264>",
+    "description": "⚔️ **Ataques**\n`-nevoa1`  Suiten Tōgasumi\n`-nevoa2`  Yaekasumi\n`-nevoa4`  Iryūgiri\n`-nevoa5`  Kaun no Umi\n\n🛡️ **Defesa e contra-ataque**\n`-nevoa3`  Kasan no Shibuki\n`-nevoa6`  Tsuki no Kashō\n\n✨ **Suporte**\n`-nevoa2`  Yaekasumi · *Quebra-Prisões*\n`-nevoa7`  Oboro",
     "color": "#4F848E",
     "image": "https://c.tenor.com/_b0YB5iUN0UAAAAd/tenor.gif",
     "footer": "“Mesmo os ataques mais fortes são inúteis se não acertarem.”"
   },
   "som": {
-    "title": "**╭━━━〔 🎵  Respiração do Som 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-som1 — Todoroki\n-som2 — Shi no Oto\n-som3 — Kyōzan Muken\n-som4 — Meigen Sōsō*\n\n🛡️ **Defesa / Contra-Ataque**\n*-som3 — Kyōzan Muken* -  ``Defesa``\n*-som4 — Meigen Sōsō* -  ``Defesa``\n\n✨ **Suporte**\n*-som1 — Todoroki* - ``Estrondo``\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração do Som",
+    "emoji": "<:respiracao_som:1583150894592036967>",
+    "description": "⚔️ **Ataques**\n`-som1`  Todoroki\n`-som2`  Shi no Oto\n`-som3`  Kyōzan Muken\n`-som4`  Meigen Sōsō\n\n🛡️ **Defesa e contra-ataque**\n`-som3`  Kyōzan Muken · *Defesa*\n`-som4`  Meigen Sōsō · *Defesa*\n\n✨ **Suporte**\n`-som1`  Todoroki · *Estrondo*",
     "color": "#48487A",
     "image": "https://c.tenor.com/JKN1Y7P1kmUAAAAd/tenor.gif",
     "footer": "“Eu? Escolhido? Não me vem com essa!”"
   },
   "flor": {
-    "title": "**╭━━━〔 🌸 Respiração da Flor 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-flor1 — Mikage Ume\n-flor2 — Beni Hanagoromo\n-flor3 — Ada no Shakuyaku\n-flor4 — Uzumomo\n-flor5 — Hanabira no Umi*\n\n🛡️ **Defesa / Contra-Ataque**\n*-flor1 — Mikage Ume* - ``Defesa``\n*-flor4 — Uzumomo* - ``Desvio``\n\n✨ **Suporte**\n*-flor5 — Hanabira no Umi*\n*-tsuyuri — Higan Shugan* - ``Hashira & Tsuguko``\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração da Flor",
+    "emoji": "<:respiracao_flor:1583150862002421921>",
+    "description": "⚔️ **Ataques**\n`-flor1`  Mikage Ume\n`-flor2`  Beni Hanagoromo\n`-flor3`  Ada no Shakuyaku\n`-flor4`  Uzumomo\n`-flor5`  Hanabira no Umi\n\n🛡️ **Defesa e contra-ataque**\n`-flor1`  Mikage Ume · *Defesa*\n`-flor4`  Uzumomo · *Desvio*\n\n✨ **Suporte**\n`-flor5`  Hanabira no Umi\n`-tsuyuri`  Higan Shugan · *Hashira & Tsuguko*",
     "color": "#C54E71",
     "image": "https://c.tenor.com/6FqaDl5Bd80AAAAd/tenor.gif",
     "footer": "“Eu queria protegê-la, eu queria arriscar minha vida por ela.”"
   },
   "fera": {
-    "title": "**╭━━━〔 🐗 Respiração da Fera 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-fera1 — Ugachi Nuki\n-fera2 — Kirisaki\n-fera3 — Kuizaki\n-fera4 — Kiri Komazaki\n-fera5 — Kuruizaki\n-fera9 — Shin Unerizaki\n-fera11 — Omoitsuki no Nagesaki*\n\n🛡️ **Defesa / Contra-Ataque**\n*-fera3 — Kuizaki* - ``Defesa``\n*-fera5 — Kuruizaki* - ``Defesa``\n*-fera10 — Enten Senga* - ``Defesa``\n\n✨ **Suporte**\n*-fera7 — Kūkan Shikikaku\n-fera8 — Bakuretsu Mōshin*\n\n💀 **HIT-KILL**\n*-fera6 — Ranguigami*\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração da Fera",
+    "emoji": "<:respiracao_fera:1583150858001186907>",
+    "description": "⚔️ **Ataques**\n`-fera1`  Ugachi Nuki\n`-fera2`  Kirisaki\n`-fera3`  Kuizaki\n`-fera4`  Kiri Komazaki\n`-fera5`  Kuruizaki\n`-fera9`  Shin Unerizaki\n`-fera11`  Omoitsuki no Nagesaki\n\n🛡️ **Defesa e contra-ataque**\n`-fera3`  Kuizaki · *Defesa*\n`-fera5`  Kuruizaki · *Defesa*\n`-fera10`  Enten Senga · *Defesa*\n\n✨ **Suporte**\n`-fera7`  Kūkan Shikikaku\n`-fera8`  Bakuretsu Mōshin\n\n💀 **Hit-kill**\n`-fera6`  Ranguigami",
     "color": "#D0A477",
     "image": "https://c.tenor.com/r_iOjiEH9M0AAAAd/tenor.gif",
     "footer": "“Melhor tomar cuidado! Porque pronto ou não, aqui vou eu!”"
   },
   "inseto": {
-    "title": "**╭━━━〔 🦋 Respiração do Inseto 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-inseto1 — Chō no Mai: Tawamure\n-inseto2 — Hōga no Mai: Manabiki\n-inseto3 — Seirei no Mai: Fukugan Rokkaku\n-inseto4 — Gokō no mai: Hyakusoku Jabara*\n\n🛡️ **Defesa / Contra-Ataque**\n*-inseto5 — Hanmyōka no Mai\n-inseto6 — Chō no Mai: Hakana* - ``Desvio``\n\n✨ **Suporte**\n*-inseto1 — Tawamure* - ``Veneno``\n*-inseto3 — Fukugan Rokkaku*\n\n💀 **HIT-KILL**\n*-inseto2 — Manabiki*\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração do Inseto",
+    "emoji": "<:respiracao_inseto:1583150866104582164>",
+    "description": "⚔️ **Ataques**\n`-inseto1`  Chō no Mai: Tawamure\n`-inseto2`  Hōga no Mai: Manabiki\n`-inseto3`  Seirei no Mai: Fukugan Rokkaku\n`-inseto4`  Gokō no mai: Hyakusoku Jabara\n`-inseto7`  Mōka no mai: Sessaku no Sasoi\n\n🛡️ **Defesa e contra-ataque**\n`-inseto5`  Hanmyōka no Mai\n`-inseto6`  Chō no Mai: Hakana · *Desvio*\n\n✨ **Suporte**\n`-inseto1`  Tawamure · *Veneno*\n`-inseto3`  Fukugan Rokkaku\n\n💀 **Hit-kill**\n`-inseto2`  Manabiki",
     "color": "#7962AD",
     "image": "https://c.tenor.com/bmBf4hAubM4AAAAC/tenor.gif",
     "footer": "“Como você pode perdoar algo que matou humanos?”"
   },
   "amor": {
-    "title": "**╭━━━〔 💗 Respiração do Amor 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-amor1 —  Hatsukoi no Wananaki\n-amor2 — Ōnō Meguru Koi\n-amor3 — Koi Neko Shigure\n-amor4 — Yurameku Renjō\n-amor5 — Neko Ashi Koi Kaze*\n\n🛡️ **Defesa / Contra-Ataque**\n*-amor3 — Koi Neko Shigure* - ``Defesa``\n*-amor5 — Neko Ashi* - ``Defesa``\n\n✨ **Suporte**\n*-amor4 — Yurameku Renjō* - ``Em área``\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração do Amor",
+    "emoji": "<:respiracao_amor:1583150849251741709>",
+    "description": "⚔️ **Ataques**\n`-amor1`  Hatsukoi no Wananaki\n`-amor2`  Ōnō Meguru Koi\n`-amor3`  Koi Neko Shigure\n`-amor4`  Yurameku Renjō\n`-amor5`  Neko Ashi Koi Kaze\n\n🛡️ **Defesa e contra-ataque**\n`-amor3`  Koi Neko Shigure · *Defesa*\n`-amor5`  Neko Ashi · *Defesa*\n\n✨ **Suporte**\n`-amor4`  Yurameku Renjō · *Em área*",
     "color": "#F5B0C3",
     "image": "https://c.tenor.com/I9-pjI5SpNcAAAAC/tenor.gif",
     "footer": "“Meu coração nunca palpitaria para aqueles que machucam os outros!”"
   },
   "chamas": {
-    "title": "**╭━━━〔 🔥 Respiração das Chamas 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n*-chama1 — Shiranui\n-chama2 — Nobori En Ten\n-chama3 — Kien Banshō\n-chama4 — Sei En no Uneri\n-chama5 — Enko*\n\n🛡️ **Defesa / Contra-Ataque**\n*-chama1 — Shiranui* - ``Desvio``\n*-chama2 — Nobori En Ten* - ``Defesa``\n*-chama4 — Sei En no Uneri* - ``Defesa``\n\n✨ **Suporte**\n*-chama2 — Nobori En Ten* - ``Combo``\n\n💀 **HIT-KILL**\n*-chama9 — Rengoku*\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração das Chamas",
+    "emoji": "<:respiracao_chamas:1583150853882122360>",
+    "description": "⚔️ **Ataques**\n`-chama1`  Shiranui\n`-chama2`  Nobori En Ten\n`-chama3`  Kien Banshō\n`-chama4`  Sei En no Uneri\n`-chama5`  Enko\n\n🛡️ **Defesa e contra-ataque**\n`-chama1`  Shiranui · *Desvio*\n`-chama2`  Nobori En Ten · *Defesa*\n`-chama4`  Sei En no Uneri · *Defesa*\n\n✨ **Suporte**\n`-chama2`  Nobori En Ten · *Combo*\n\n💀 **Hit-kill**\n`-chama9`  Rengoku",
     "color": "#EBB24B",
     "image": "https://c.tenor.com/z1P4ccPzl9MAAAAd/tenor.gif",
     "footer": "“Eu cumprirei meu dever!”"
   },
   "sol": {
-    "title": "**╭━━━〔 ☀️ Respiração do Sol 〕━━━╮**",
-    "description": "⚔️ **Ataques**\n-sol1 — Enbu\n-sol2 — Heki-ra no Ten\n-sol7 — Yōkotatsu\n-sol8 — Hirin Kagerō\n-sol10 — Kiki Onkō\n-sol11 — Nichiun no Ryū\n-sol12 — Enbu Issen\n\n🛡️ **Defesa / Contra-Ataque**\n*-sol3 — Retsujitsu Kōkyō*\n*-sol4 — Gen'nichi Kō* - ``Desvio``\n*-sol5 — Kasha* - ``Desvio``\n*-sol6 — Shakkotsu En'yō*\n\n✨ **Suporte**\n*-hinokami-kagura — Dança do Deus do Fogo*\n\n💀 **HIT-KILL**\n*-sol9 — Shayō Tenshin*\n*-sol13 — Jū San no Kata*\n\n**╰───────────── NightVision ─────────────╯**",
+    "title": "Respiração do Sol",
+    "emoji": "<:respiracao_sol:1583150890695786667>",
+    "description": "⚔️ **Ataques**\n`-sol1`  Enbu\n`-sol2`  Heki-ra no Ten\n`-sol7`  Yōkotatsu\n`-sol8`  Hirin Kagerō\n`-sol10`  Kiki Onkō\n`-sol11`  Nichiun no Ryū\n`-sol12`  Enbu Issen\n\n🛡️ **Defesa e contra-ataque**\n`-sol3`  Retsujitsu Kōkyō\n`-sol4`  Gen'nichi Kō · *Desvio*\n`-sol5`  Kasha · *Desvio*\n`-sol6`  Shakkotsu En'yō\n\n✨ **Suporte**\n`-hinokami-kagura`  Dança do Deus do Fogo\n\n💀 **Hit-kill**\n`-sol9`  Shayō Tenshin\n`-sol13`  Jū San no Kata",
     "color": "#6F292A",
     "image": "https://c.tenor.com/NXJaWuWnskgAAAAC/tenor.gif",
     "footer": "“Uma vida perdida nunca vai retornar. Ela some pra sempre.”"
