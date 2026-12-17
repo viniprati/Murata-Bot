@@ -1,0 +1,86 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014652153735938140",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "daki1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Tsurane Obi](https://tenor.com/view/daki-demon-slayer-demon-slayer-gif-24549184)\" — Manipulação de Faixas Obi.\nㅤ\n➤ [📖] - O usuário atira suas faixas obi até o oponente numa velocidade ofuscante.\nㅤ\n➤ [❤️] - Adversários perdem 80.000 de HP.\n➤ [🩸] - Adversários perdem 10.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversário em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "daki2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Yae Obigiri](https://media.discordapp.net/attachments/873221988661989376/967089315014381669/Daki_uses_her_Eight-Layered_Obi_Slash_technique.gif?ex=689a109c&is=6898bf1c&hm=485c0864fc41eb42c070acca7857fe7ebcd988408834d9161d98ef886e767dc8&)\" — Manipulação de Faixas Obi.\nㅤ\n➤ [📖] - O usuário cria 8 faixas de longo alcance para cortar seus oponentes. Este ataque entrelaçado não possui pontos cegos, fazendo desta técnica extremamente difícil de se desviar ou contra-atacar.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🪡] - É necessário usar \"-daki4\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "daki3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Tachi Obi](https://tenor.com/view/demon-slayer-daki-demon-slayer-season2-demon-slayer-daki-gif-24032565)\" — Manipulação de Faixas Obi.\nㅤ\n➤ [📖] - O usuário rapidamente joga várias de suas faixas obi para ferir seu adversário.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 20.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 5 para saber quantos golpes conseguiu lançar.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 350.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n➥ — Forma de Desvio:\nㅤ\n➤ [🛡️] - Usuário desviou do ataque e contra-atacou, causando 20.000 de dano\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "daki4": {
+      "button": {
+        "key": "Daki4",
+        "label": "A longa noite sempre estará ao nosso lado!",
+        "style": "success"
+      },
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Haiden](https://cdn.discordapp.com/attachments/1429262114530394192/1430727360608600124/1000028777.gif?ex=68ff7170&is=68fe1ff0&hm=856063b6f1c9ba6747d7350848dbe5ba9a5e46adbaeca5f273b257526962629c&)\" — Manipulação de Faixas Obi.\nㅤ\n➤ [📖] - O usuário recuperou suas faixas espalhadas, liberando toda a extensão de seu poder.\nㅤ\n➤ [❤️] - Usuário ganhou +90.000 de HP.\n➤ [⚡️] - Usuário ganhou +450.000 de velocidade.\n➤ [🌀] - Usuário ganhou +190.000 de energia.\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [🔓] - Técnicas desbloqueadas: \"-daki2\", \"-daki5\", e \"-daki7\".\n➤ [📌] - Usável apenas 1 vez por batalha. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "daki5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Sashi Obi](https://tenor.com/view/daki-demon-slayer-kimetsu-no-yaiba-tanjiro-entertainment-district-gif-24449186)\" — Manipulação de Faixas Obi.\nㅤ\n➤ [📖] - O usuário ferozmente usou todas as suas faixas para golpear rapidamente tudo em seus arredores, causando grande destruição.\nㅤ\n➤ [❤️] - Adversário perde 120.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [⭐] - Ao defender com uma técnica que use uma espada ou arma, o adversário receberá metade do dano total desta técnica.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar. Ao defender, o adversário receberá metade do dano total do golpe. {Dano garantido}.\n➤ [⭕] - Acerta até 3 adversários em batalha.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n➤ [🪡] - É necessário usar \"-daki4\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "daki6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kagami Obi](https://tenor.com/view/daki-daki-demon-slayer-kimetsu-no-yaiba-demon-slayer-gif-24628090)\" — Manipulação de Faixas Obi.\nㅤ\n➤ [📖] - O usuário rapidamente usa de suas faixas obi para bloquear o ataque adversário.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [🌀] - Usuário gastou 20.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "daki7": {
+      "requires": [
+        {
+          "roles": [
+            "1082402874375557250"
+          ],
+          "message": "É necessário ser da família Shabana para usar esta técnica."
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Karada Obi](https://media.discordapp.net/attachments/919665780289855508/1264774877949202483/Demon-Slayer-Daki-Neck.png?ex=669f18e5&is=669dc765&hm=9013092ea36060f52c6c347e2ddafa0609693ede39de6ad393cbb81b55cda18d&=&format=webp&quality=lossless&width=935&height=468)\" — Manipulação de Faixas Obi.\nㅤ\n➤ [📖] - Para impedir sua decapitação, o usuário flexionou seu pescoço com uma faixa obi para se proteger.\nㅤ\n➤ [🛡️] - Usuário reduziu o dano do ataque adversário.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [⭐] - Esta técnica pode ser usada para reagir a ataques impossíveis  de serem reagidos, entretanto, o usuário ainda recebe metade do dano total da técnica do oponente. Usando em ataques HK ou ataques normais, o usuário não receberá danos. {Esta técnica não é capaz de reagir a \"-sol13\"}.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🪡] - É necessário usar \"-daki4\" e ser da família Shabana para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

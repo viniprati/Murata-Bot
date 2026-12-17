@@ -1,0 +1,124 @@
+{
+  "commands": {
+    "marca-amor": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +70.000 de HP.\n➤ [💨] - Usuário ganhou +80.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +90.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🤸] - O usuário poderá [desviar de 3 golpes](https://tenor.com/view/mitsuri-gif-14688896115444446811), podendo escolher quando usar. A técnica usada para a esquiva deve ser obrigatoriamente da respectiva respiração da marca.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-serpente": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +95.000 de HP.\n➤ [💨] - Usuário ganhou +85.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +350.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🩸] - Ativando a marca do caçador, [a cada 4 turnos](https://tenor.com/view/hashira-gif-26408223) o sangramento da Respiração da Serpente é duplicado.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-nevoa": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +90.000 de HP.\n➤ [💨] - Usuário ganhou +140.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +170.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🌫️] - [A cada 6 turnos, o usuário desviará](https://tenor.com/view/muichiro-gif-12288466632791372907) do ataque adversário caso isso seja possível.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-agua": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +80.000 de HP.\n➤ [💨] - Usuário ganhou +120.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +120.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🛡️] - O usuário poderá se [defender de 3 golpes](https://imgur.com/a/MZ0kxvc), podendo escolher quando usar. A técnica usada para a defesa deve ser obrigatoriamente da respectiva respiração da marca.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-sol": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +150.000 de HP.\n➤ [💨] - Usuário ganhou +750.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +500.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [☀️] - O usuário entrará em frenesi e [desviará de todos os golpes](https://imgur.com/a/cEBx2GO) durante os próximos 4 turnos, mesmo que isso não seja normalmente possível. {Os desvios são automáticos.}\n➤ [💢] - Adversário não poderá desviar dos próximos 3 ataques.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-lua": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +200.000 de HP.\n➤ [💨] - Usuário ganhou +1.000.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +750.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🌙] - O usuário [desviará de todos os golpes](https://tenor.com/view/kokushibou-kokushibo-upper-moon-1-lua-superior-1-hashiras-gif-5337812608215668352) durante os próximos 4 turnos, mesmo que isso não seja possível. {Os desvios são automáticos.}\n➤ [💢] - Adversário não poderá desviar dos próximos 3 ataques.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-trovao": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +90.000 de HP.\n➤ [💨] - Usuário ganhou +130.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +200.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [💫] - Ativando a marca do caçador, [a cada 7 turnos, o usuário paralisará](https://c.tenor.com/fiJOmSHhS8IAAAAC/tenor.gif) seu adversário com um ataque da respiração do trovão.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-som": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +80.000 de HP.\n➤ [💨] - Usuário ganhou +110.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +130.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [:firecracker:] - Ativando a marca do caçador, o usuário poderá, por [uma vez no combate](https://c.tenor.com/uIw2KaURB4MAAAAC/tenor.gif), atacar 3 vezes em um único turno, com a regeneração ou resistência do adversário sendo considerada apenas uma vez. Se usado em Stun, apenas o primeiro ataque será garantido.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-fera": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +90.000 de HP.\n➤ [💨] - Usuário ganhou +180.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +170.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🎐] - Ativando a marca do caçador, [a cada 6 formas](https://c.tenor.com/YuziWozo0owAAAAC/tenor.gif) da respiração da fera, o adversário terá seu reflexo reduzido em um nível para reagir ao próximo ataque. {O nível de reflexo voltará após o ataque}\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-flor": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +80.000 de HP.\n➤ [💨] - Usuário ganhou +110.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +140.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🌹] - Ativando a marca do caçador, [a cada 3 turnos](https://c.tenor.com/FpR380VmL5cAAAAC/tenor.gif), o usuário receberá apenas 80% dos danos caso seja atingido totalmente e 30% caso seja atingido parcialmente por qualquer ataque.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-pedra": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +120.000 de HP.\n➤ [💨] - Usuário ganhou +100.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +90.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🛡️] - O usuário ganha uma [resistência](https://cdn.discordapp.com/attachments/886736221747965982/1101296156581036032/9a843a2c4843907ad49766b01f3ba621.gif?ex=669ba638&is=669a54b8&hm=e30db561f3bb15b356e4e08d162004151f01e76f8dc905423cb002024a635dfb&) de 10.000.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-chamas": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor}  - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +80.000 de HP.\n➤ [💨] - Usuário ganhou +100.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +100.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🔥] - A queimação da respiração das chamas durará por 1 turno extra, mas [sem](https://c.tenor.com/4YLPMKOwKDIAAAAC/tenor.gif) causar o dobro do dano.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-inseto": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +70.000 de HP.\n➤ [💨] - Usuário ganhou +110.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +110.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🧪] - A forma [\"-inseto4\"](https://c.tenor.com/szHuFcbWQXgAAAAC/tenor.gif) poderá ser usada como uma reação para ataques impossíveis de serem esquivados.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-vento": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [❤️] - Usuário ganhou +100.000 de HP.\n➤ [💨] - Usuário ganhou +130.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +100.000 de velocidade.\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [🎐] - Ativando a marca do caçador, a cada 4 turnos, o usuário causará [+25%](https://tenor.com/view/sanemi-kimetsu-no-yaiba-demon-slayer-demon-slayer-mark-credits-to-lynx-shadow-on-yt-gif-25961825) de dano numa técnica da respiração do vento.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques de respiração.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "marca-nascenca": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Despertou a marca do caçador!\nㅤ\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques.\n➤ [💨] - Usuário ganhou +500.000 de fôlego.\n➤ [⚡️] - Usuário ganhou +300.000 de velocidade.\n➤ [👾] - O usuário poderá ativar [outra](https://c.tenor.com/BXQdoKglPkQAAAAC/tenor.gif) marca do caçador, podendo escolher qual passiva utilizará, sem necessariamente precisar ser da respiração primária. Além de poder desviar de ataques, mesmo que não possua a velocidade necessária.\n➤ [💢] - Adversário não poderá defender os próximos 3 ataques do usuário.\n➤ [📌] - A marca não pode ser desativada.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014714305045872690",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "serpente1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Idagiri](https://media.discordapp.net/attachments/910564946511810592/1264443024679633009/1000.png?ex=669de3d5&is=669c9255&hm=969220b5125ae375cf272c669524c83442476a2d1605a4c4f97ab99b2c1c7c0c&=&format=webp&quality=lossless&width=394&height=468)\" — Respiração da Serpente, 1ª Forma.\nㅤ\n➤ [📖] - O usuário executa um único golpe horizontal frontal mirando de forma sinuosa.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [💨] - Usuário gastou 45.000 de fôlego no uso da técnica.\n➤ [📌] - Sem limite para uso.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 30.000 de dano.\n➤ [💨] - Usuário gastou 35.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "serpente2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kyōzu no Dokuga](https://media.discordapp.net/attachments/910564946511810592/1264444431365312682/1000.png?ex=669de524&is=669c93a4&hm=e7b4b9d9e7232852d92cff2eebe6310b6da9b2fee224c863ecf343cc570b2b9c&=&format=webp&quality=lossless&width=711&height=468)\" — Respiração da Serpente, 2ª Forma.\nㅤ\n➤ [📖] - O usuário avança até o oponente por trás à velocidades ofuscantes e mira para rapidamente decapita-lo.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP caso seja Oni, e 100.000 de HP caso seja humano.\n➤ [💨] - Usuário gastou 120.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "serpente3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Toguro Jime](https://cdn.discordapp.com/attachments/1555696558614380694/1563333179182682194/Coil_Choke_28Anime29.webp?ex=6add3efb&is=6adbed7b&hm=7c661d3b0f65949a52d5224189496fb9a76840841cb8a0cc606adcc7de4ef513&)\" — Respiração da Serpente, 3ª Forma.\nㅤ\n➤ [📖] - O usuário gira ao redor do oponente com a espada para cortá-lo de todas as direções.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 75.000 de HP.\n➤ [🩸] - Adversário perde 30.000 adicionais [1 turno] pelo sangramento causado.\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 20.000 de dano.\n➤ [⛓️] - Ao ser pego pelo usuário, o adversário não poderá reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [💨] - Usuário gastou 60.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "serpente4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Keija Sōsei](https://media.discordapp.net/attachments/910564946511810592/1264448323767762997/1000.png?ex=669de8c4&is=669c9744&hm=2aa0d5a676e6fa0f39fecdfb8b2eb88920fe7ffb6dc588a531a0390612a436fd&=&format=webp&quality=lossless&width=485&height=468)\" — Respiração da Serpente, 4ª Forma.\nㅤ\n➤ [📖] - O usuário salta afrente e executa um corte horizontal que parte e atravessa o alvo.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "serpente5": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://media.discordapp.net/attachments/1116859048260816917/1258675210236727358/Serpente_5_by.yggkrasil.gif?ex=669d5763&is=669c05e3&hm=c31778f98af7e6d6a20c344e6b13a28138274ef3e805c48834882c785c9b1a4b&width=937&height=528&",
+              "https://imgur.com/a/Kwu2rXo"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[En'en Chōda]({opcao1})\" — Respiração da Serpente, 5ª Forma.\nㅤ\n➤ [📖] - O usuário avança num movimento espiral sinuoso, curvando a espada para múltiplas direções para acertar múltiplos alvos simultaneamente. Esta técnica é capaz de decapitar múltiplos inimigos de uma só vez.\nㅤ\n➤ [❤️] - Adversário perde 130.000 de HP.\n➤ [‼️] - Para decidir se a técnica causará dano ou será HK, use \"+choose HK, D, D, D, HK\"\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

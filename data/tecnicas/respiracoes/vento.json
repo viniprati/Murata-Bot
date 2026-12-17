@@ -1,0 +1,89 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014646290585497630",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "vento1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jin Senpū - Sogi](https://images-ext-1.discordapp.net/external/kKcy0WiisJyCcdtZPB1Hijqka-K6zROWHcL5cxX-WZk/https/i.redd.it/sfbpy77rbe8d1.gif)\" — Respiração do Vento, 1ª Forma.\nㅤ\n➤ [📖] - O usuário avança até o alvo à velocidades ofuscantes enquanto corta continuamente no padrão de um ciclone horizontal.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [💨] - Usuário gastou 60.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "vento2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Sōsō - Shinato Kaze](https://i.makeagif.com/media/6-14-2024/uL8fIE.gif)\" — Respiração do Vento, 2ª Forma.\nㅤ\n➤ [📖] - O usuário levanta a espada acima da cabeça antes de executar simultaneamente quatro cortes verticais semelhantes a garras para triturar seus inimigos.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP. Ao defender, receberá metade do dano total do golpe.\n➤ [💨] - Usuário gastou 35.000 de fôlego no uso da técnica.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "vento3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Seiran Fūju](https://media.discordapp.net/attachments/910564946511810592/1264422718191828992/1000.png?ex=669dd0eb&is=669c7f6b&hm=8a7680b7494c6a6909fe7143fb3ba7f7c0fbd200a9f20d7bb7ce3d928dfcf024&=&format=webp&quality=lossless&width=684&height=468)\" — Respiração do Vento, 3ª Forma.\nㅤ\n➤ [📖] - O usuário cria um redemoinho de cortes ao redor de seu corpo para se defender de ataques e cortar seus arredores.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 40.000 de dano.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "vento4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shōjō Sajinran](https://images-ext-1.discordapp.net/external/0U2xPUgiW68BGhsRcFf8-yKWZHV92KGGdPdB66TqbHA/https/i.redd.it/tltvrubsbe8d1.gif)\" — Respiração do Vento, 4ª Forma.\nㅤ\n➤ [📖] - O usuário lança vários cortes em redemoinho de baixo para acertar o alvo de cima.\nㅤ\n➤ [🛡️] - Usuário defendeu o ataque adversário causando 35.000 de dano.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "vento5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kogarashi Oroshi](https://media.discordapp.net/attachments/910564946511810592/1264433642164457573/1000.png?ex=669ddb18&is=669c8998&hm=138593151adc600ff9905cdce24d5b7476845a4697907adff50ea497df0837d0&=&format=webp&quality=lossless)\" — Respiração do Vento, 5ª Forma.\nㅤ\n➤ [📖] - O usuário cria por cima do alvo diversos cortes circulares e arqueados que aumentam em tamanho.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "vento6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kokufū Enran](https://media.discordapp.net/attachments/910564946511810592/1264434358198997044/1000.png?ex=669ddbc3&is=669c8a43&hm=0e47ebc5de6cc18f5ed8a9af2db64fec005856b5211dfc068829888c99a7a752&=&format=webp&quality=lossless&width=401&height=468)\" — Respiração do Vento, 6ª Forma.\nㅤ\n➤ [📖] - O usuário rotaciona o corpo num movimento de gancho, criando um corte arqueado.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade e reflexo nível 2 para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "vento7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Keifū - Tengu Kaze](https://media.discordapp.net/attachments/910564946511810592/1264435255167680522/latest.png?ex=669ddc98&is=669c8b18&hm=4443633467c05ec84aedf2d45693bf895a0268bf7b59bfb99a6535bac1a48931&=&format=webp&quality=lossless&width=813&height=468)\" — Respiração do Vento, 7ª Forma.\nㅤ\n➤ [📖] - O usuário salta enquanto movimenta a espada para gerar ventos tão fortes quanto os de um vendaval para triturar o oponente.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "vento8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Sho Rekkaza Kiri](https://media.discordapp.net/attachments/910564946511810592/1264437565063168120/1000.png?ex=669ddebf&is=669c8d3f&hm=c3009d2cd4d25495c65a8eeda84d1c50650ea82dfbd7a436364c612b79de3b77&=&format=webp&quality=lossless&width=615&height=468)\" — Respiração do Vento, 8ª Forma.\nㅤ\n➤ [📖] - O usuário salta e movimenta a lâmina para criar uma rajada de ventos circulares para cortar o oponente instantaneamente.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar. Ao defender, o adversário receberá metade do dano total do golpe. {Dano garantido}.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "vento9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Idaten Taifū](https://media.discordapp.net/attachments/910564946511810592/1264438404129751071/1000.png?ex=669ddf87&is=669c8e07&hm=c2ce6e83834d728fdd5b95a339386ad45c03f3cea73d6d9c54894fdc40f664c0&=&format=webp&quality=lossless&width=508&height=468)\" — Respiração do Vento, 9ª Forma.\nㅤ\n➤ [📖] - O usuário da uma cambalhota para trás e, ainda de cabeça para baixo, libera uma poderosa onda de vento circular que corta tudo que estiver abaixo dele.\nㅤ\n➤ [❤️] - Adversário perde 150.000 de HP.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

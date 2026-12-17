@@ -1,0 +1,94 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014650866625679380",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "nezuko1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Midarezaki](https://c.tenor.com/vOnkiQ_gN0AAAAAC/hinokami-keppuutan-nezuko.gif)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário arranha seu adversário até duas vezes antes de inflamar seu sangue com sua kekkijutsu.\nㅤ\n➤ [❤️] - Adversário perde 40.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 2 para saber quantos golpes conseguiu lançar.\n➤ [🩸] - Adversário perde 15.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 45.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes em baralha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nezuko2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hōka ma](https://cdn.discordapp.com/attachments/1089960439942746243/1166172533045870732/nezuko-tengen-uzui.gif?ex=669fa30e&is=669e518e&hm=36919630165b7c7c8ced52dbadded1f460b4002edcb951c304f7cbaea9637e2a&)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário queima venenos de oni presentes no corpo de um aliado ou de si.\nㅤ\n➤ [🤕] - Usuário retira o sangramento ou queima o veneno presente no corpo de um aliado.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [❗] - Usuário deverá informar em quem a técnica foi usada. Não gasta turno de ataque.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nezuko3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Bakketsu](https://cdn.discordapp.com/attachments/979141953478348862/1103123886058508371/d319804cb4e3877ed819ba795a1e86b9.gif?ex=669fa96d&is=669e57ed&hm=9c2714c950add3ade983665b3c32df671f20d35c913420f1bb7376961f72c971&)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário incendeia o sangue que sai de seu corpo, transformando-o em chamas rosadas que podem machucar humanos e onis.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [⭐] - Esta técnica pode ser usada para anular o comando \"-fios-vermelho\" e desativar este modo forçadamente por 3 turnos, fazendo o adversário perder os buffs durante este tempo (adversário não precisa estar sangrando).\n➤ [🌀] - Usuário gastou 35.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender. Pode ser usado apenas quando o adversário estiver sangrando.\n➤ [📌] - Usável apenas 3 vezes em batalha, com cooldown de 3 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nezuko4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Bakketsu Tsuki](https://cdn.discordapp.com/attachments/886736221747965982/1102719394603335800/demon-slayer-gif-42.gif?ex=66a02af7&is=669ed977&hm=e4bbcb6264ab3e1932cf4b09fe1bfcfed5ebd67eaf09a1043c67db1a7f0c44a4&)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário se fere e atira seu sangue em combustão contra o adversário.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 15.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🔥] - Adversário perde 20.000 de HP adicionais por [1 turno] pela queimação causada.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Sem limite para uso\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [⭐] - Esta técnica pode ser usada para anular \"-gyotaro6\".\n➤ [🌀] - Usuário gastou 65.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nezuko5": {
+      "button": {
+        "key": "Nezuko5",
+        "label": "Nós decidimos de onde vem a nossa felicidade!",
+        "style": "danger"
+      },
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Uragirimono no Seichō](https://tenor.com/view/nezuko-demon-slayer-awakened-demon-slayer-season2-nezuko-kamado-gif-24439482)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário manipula seu corpo para crescer e desbloquear seu potencial total.\nㅤ\n➤ [❤️] - Usuário ganhou +80.000 de vida.\n➤ [⚡] - Usuário ganhou +200.000 de velocidade.\n➤ [🌀] - Usuário ganhou +100.000 de energia.\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas ataques de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [🔓] - Técnicas desbloqueadas: \"-nezuko6\", \"-nezuko7\", \"-nezuko8\" e \"-nezuko9\".\n➤ [📌] - Usável apenas 1 vez por batalha. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nezuko6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Renzoku Geri](https://c.tenor.com/Tt0gd3V2pD0AAAAd/nezugod-nezuko.gif)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário executa dois chutes poderosos, seguido de um chute giratório logo após.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 3 para saber quantos golpes conseguiu lançar.\n➤ [⛓️] - Adversário deverá usar roll 10. Com um roll de 4 ou abaixo, ficará paralisado por 1 turno. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 75.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🌸] - É necessário usar \"-nezuko5\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nezuko7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Tobikakari Geri](https://media.discordapp.net/attachments/886736221747965982/1003031255606116382/011c8ffca59c7f6bcb2dcb1182384092.gif?ex=66a00da6&is=669ebc26&hm=359f741f81e36ff1c2aea809fb67b7668fb343abf2f69ef39c393923f81121a2&)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário rapidamente se esquiva do ataque adversário e usa do impulso para levá-lo ao chão com um chute poderoso.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário e contra-atacou, causando 15.000 de dano.\n➤ [🩸] - Adversário perde 5.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➤ [🌸] - É necessário usar \"-nezuko5\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nezuko8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Bakketsu - Mōgeki](https://tenor.com/view/bakketsu-nezuko-gif-25102622)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário inflama o sangue derramado no corpo do usuário para criar um ataque poderoso e impossível de ser reagido.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP. Entretanto, esta técnica poderá ser usada apenas quando o usuário for ferido pelo oponente.\n➤ [🔥] - Adversário perde 10.000 de HP adicionais por [2 turnos] pela queimação causada.\n➤ [⭐] - Ao ser utilizado contra um adversário oni, ele terá sua regeneração anulada por 2 turnos.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível reagir. {Dano garantido}.\n➤ [:pushpin:] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo. Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nezuko9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Keri Oroshi](https://tenor.com/view/demon-slayer-nezuko-daki-kick-gif-24436731)\" — Sangue Explosivo.\nㅤ\n➤ [📖] - O usuário avança à velocidades ofuscantes até o alvo antes de executar um poderoso chute com uma perna.\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [⭐] - Em locais com pedras, árvores ou lugares fechados como cidades, o adversário perderá 10.000 de HP adicional.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade e reflexo nível 2 para tentar desviar do golpe.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

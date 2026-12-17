@@ -1,0 +1,212 @@
+{
+  "lua": {
+    "title": "**╭━━━〔 🌙 Respiração da Lua 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-lua1 — Yamidzuki: Yoi no Miya\n-lua3 — Enkidzuki: Tsugari\n-lua4 — Geppaku Saika\n-lua5 — Tokoyo Kogetsu: Muken\n-lua6 — Yakkyō: Dzukibae\n-lua7 — Getsuryū Rinbi\n-lua8 — Kudaridzuki: Renmen\n-lua9 — Senmenzan: Ragetsu\n-lua10 — Kyōhen: Tenman Sengetsu\n-lua11 — Gekkō: Katawaredzuki*\n\n🛡️ **Defesa / Contra-Ataque**\n*-lua1 — Yamidzuki* - ``Defesa.``\n*-lua2 — Shuka no Rōgetsu*\n\n✨ **Suporte**\n*-nichirin-carne1 — Espada de Carne* - ``Modo.``\n*-nichirin-carne2 — Espadas Múltiplas*\n*-nichirin-carne3* — ``Anulação.``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#2f2a3f",
+    "image": "https://c.tenor.com/j9emZZ0sTN0AAAAC/tenor.gif",
+    "footer": "“Assim que eu me livrar de você, o resto será trivial.”"
+  },
+  "agua": {
+    "title": "**╭────〔 🌊 Respiração da Água 〕────╮**",
+    "description": "⚔️ **Formas de Ataque**\n*-agua1 — Minamogiri\n-agua2 — Mizu Guruma\n-agua3 — Ryūryū Mai\n-agua6 — Nejire Uzu\n-agua8 — Takitsubo\n-agua10 — Seisei Ruten.*\n\n🛡️ **Defesa / Contra-Ataque**\n*-agua4 — Uchishio* -  ``Desvio.``\n*-agua6 — Nejire Uzu* - ``Defesa.``\n*-agua7 — Shizuku Hamon Tsuki* - ``Defesa.``\n*-agua11 — Nagi* - ``Anulação.``\n\n✨ **Suporte**\n*-agua4 — Uchishio* - ``Ataque.``\n*-agua9 — Suiryū Shibuki - Ran*\n\n💀 **HIT-KILL**\n*-agua5 — Kanten no Jiu.*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#223E88",
+    "image": "https://c.tenor.com/wg637WCUeQEAAAAC/tenor.gif",
+    "footer": "“Eu não tenho um nome para contar aos demônios.”"
+  },
+  "pedra": {
+    "title": "**╭────〔 🪨 Respiração da Pedra 〕────╮**",
+    "description": "⚔️ **Ataques**\n*-pedra1 — Jamongan - Sōkyoku\n-pedra2 — Tenmen Kudaki\n-pedra4 — Ryūmongan* - ``Ataque.``\n*-pedra5 — Garin Gyōbu*\n\n🛡️ **Defesa / Contra-Ataque**\n*-pedra3 — Ganku no Hadae\n-pedra4 — Ryūmongan* -  ``Defesa.``\n\n✨ **Suporte**\n*-pedra2 — Tenmen Kudaki*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#505050",
+    "image": "https://c.tenor.com/leh_gmlYFvIAAAAC/tenor.gif",
+    "footer": "“Mesmo as vidas mais pequenas e frageis merecem proteção.”"
+  },
+  "vento": {
+    "title": "**╭────〔 🎐 Respiração do Vento 〕────╮**",
+    "description": "⚔️ **Ataques**\n-vento1 — Jin Senpū: Sogi\n-vento2 — Shinato Kaze\n-vento5 — Kogarashi Oroshi\n-vento6 — Kokufū Enran\n-vento7 — Tengu Kaze\n-vento8 — Sho Rekkaza Kiri\n-vento9 — Idaten Taifū\n\n🛡️ **Defesa / Contra-Ataque**\n*-vento3 — Seiran Fūju* - ``Defesa.``\n*-vento4 — Shōjō Sajinran*\n\n✨ **Suporte**\n*-incendiar* — ``Hashira.``\n*-espingarda* — ``Hashira.``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#659D33",
+    "image": "https://c.tenor.com/H8WWWhTzIpEAAAAC/tenor.gif",
+    "footer": "“Exatamente! E esse vento... vai cortar sua cabeça fora.”"
+  },
+  "trovao": {
+    "title": "**╭────〔 ⚡ Respiração do Trovão 〕────╮**",
+    "description": "⚔️ **Ataques**\n*-trovao1 — Hekireki Issen\n-trovao2 — Rokuren\n-trovao3 — Hachiren\n-trovao4 — Shinsoku!*\n\n🛡️ **Defesa / Contra-Ataque**\n*-trovao2 — Rokuren* - ``Esquiva.``\n*-trovao3 — Hachiren* - ``Defesa.``\n\n✨ **Suporte**\n*-trovao4 — Shinsoku* - ``Quebra-Prisões.``\n*-agatsuma* - ``Modo.``\n*-agatsuma2* - ``Hashira.``\n\n💀 **HIT-KILL**\n*-trovao7 — Honoikazuchi no Kami*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#F2CF59",
+    "image": "https://c.tenor.com/WL2_VrCZ6n0AAAAd/tenor.gif",
+    "footer": "“Essa é minha forma. Eu a criei, então é toda minha!”"
+  },
+  "serpente": {
+    "title": "**╭━━━〔 🐍 Respiração da Serpente 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-serpente1 — Idagiri\n-serpente2 — Kyōzu no Dokuga\n-serpente3 — Toguro Jime\n-serpente4 — Keija Sōsei\n-serpente5 — En'en Chōda*\n\n🛡️ **Defesa / Contra-Ataque**\n*-serpente1 — Idagiri * - ``Defesa.``\n*-serpente3 — Toguro Jime* - ``Defesa.``\n\n✨ **Suporte**\n*-serpente3 — Toguro Jime* - ``Stun.``\n\n💀 **HIT-KILL**\n*-serpente5 — En'en Chōda* - ``Chance de HK.``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#78BFAB",
+    "image": "https://c.tenor.com/H5J5BNKhvEIAAAAC/tenor.gif",
+    "footer": "“Temos que ir pelas sombras, ou o demônio não dará as caras.”"
+  },
+  "nevoa": {
+    "title": "**╭━━━〔 🌫️ Respiração da Névoa 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-nevoa1 — Suiten Tōgasumi\n-nevoa2 — Yaekasumi\n-nevoa4 — Iryūgiri\n-nevoa5 — Kaun no Umi*\n\n🛡️ **Defesa / Contra-Ataque**\n*-nevoa3 — Kasan no Shibuki\n-nevoa6 — Tsuki no Kashō*\n\n✨ **Suporte**\n*-nevoa2 — Yaekasumi* - ``Quebra-Prisões.``\n*-nevoa7 — Oboro*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#4F848E",
+    "image": "https://c.tenor.com/_b0YB5iUN0UAAAAd/tenor.gif",
+    "footer": "“Mesmo os ataques mais fortes são inúteis se não acertarem.”"
+  },
+  "som": {
+    "title": "**╭━━━〔 🎵  Respiração do Som 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-som1 — Todoroki\n-som2 — Shi no Oto\n-som3 — Kyōzan Muken\n-som4 — Meigen Sōsō*\n\n🛡️ **Defesa / Contra-Ataque**\n*-som3 — Kyōzan Muken* -  ``Defesa``\n*-som4 — Meigen Sōsō* -  ``Defesa``\n\n✨ **Suporte**\n*-som1 — Todoroki* - ``Estrondo``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#48487A",
+    "image": "https://c.tenor.com/JKN1Y7P1kmUAAAAd/tenor.gif",
+    "footer": "“Eu? Escolhido? Não me vem com essa!”"
+  },
+  "flor": {
+    "title": "**╭━━━〔 🌸 Respiração da Flor 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-flor1 — Mikage Ume\n-flor2 — Beni Hanagoromo\n-flor3 — Ada no Shakuyaku\n-flor4 — Uzumomo\n-flor5 — Hanabira no Umi*\n\n🛡️ **Defesa / Contra-Ataque**\n*-flor1 — Mikage Ume* - ``Defesa``\n*-flor4 — Uzumomo* - ``Desvio``\n\n✨ **Suporte**\n*-flor5 — Hanabira no Umi*\n*-tsuyuri — Higan Shugan* - ``Hashira & Tsuguko``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#C54E71",
+    "image": "https://c.tenor.com/6FqaDl5Bd80AAAAd/tenor.gif",
+    "footer": "“Eu queria protegê-la, eu queria arriscar minha vida por ela.”"
+  },
+  "fera": {
+    "title": "**╭━━━〔 🐗 Respiração da Fera 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-fera1 — Ugachi Nuki\n-fera2 — Kirisaki\n-fera3 — Kuizaki\n-fera4 — Kiri Komazaki\n-fera5 — Kuruizaki\n-fera9 — Shin Unerizaki\n-fera11 — Omoitsuki no Nagesaki*\n\n🛡️ **Defesa / Contra-Ataque**\n*-fera3 — Kuizaki* - ``Defesa``\n*-fera5 — Kuruizaki* - ``Defesa``\n*-fera10 — Enten Senga* - ``Defesa``\n\n✨ **Suporte**\n*-fera7 — Kūkan Shikikaku\n-fera8 — Bakuretsu Mōshin*\n\n💀 **HIT-KILL**\n*-fera6 — Ranguigami*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#D0A477",
+    "image": "https://c.tenor.com/r_iOjiEH9M0AAAAd/tenor.gif",
+    "footer": "“Melhor tomar cuidado! Porque pronto ou não, aqui vou eu!”"
+  },
+  "inseto": {
+    "title": "**╭━━━〔 🦋 Respiração do Inseto 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-inseto1 — Chō no Mai: Tawamure\n-inseto2 — Hōga no Mai: Manabiki\n-inseto3 — Seirei no Mai: Fukugan Rokkaku\n-inseto4 — Gokō no mai: Hyakusoku Jabara*\n\n🛡️ **Defesa / Contra-Ataque**\n*-inseto5 — Hanmyōka no Mai\n-inseto6 — Chō no Mai: Hakana* - ``Desvio``\n\n✨ **Suporte**\n*-inseto1 — Tawamure* - ``Veneno``\n*-inseto3 — Fukugan Rokkaku*\n\n💀 **HIT-KILL**\n*-inseto2 — Manabiki*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#7962AD",
+    "image": "https://c.tenor.com/bmBf4hAubM4AAAAC/tenor.gif",
+    "footer": "“Como você pode perdoar algo que matou humanos?”"
+  },
+  "amor": {
+    "title": "**╭━━━〔 💗 Respiração do Amor 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-amor1 —  Hatsukoi no Wananaki\n-amor2 — Ōnō Meguru Koi\n-amor3 — Koi Neko Shigure\n-amor4 — Yurameku Renjō\n-amor5 — Neko Ashi Koi Kaze*\n\n🛡️ **Defesa / Contra-Ataque**\n*-amor3 — Koi Neko Shigure* - ``Defesa``\n*-amor5 — Neko Ashi* - ``Defesa``\n\n✨ **Suporte**\n*-amor4 — Yurameku Renjō* - ``Em área``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#F5B0C3",
+    "image": "https://c.tenor.com/I9-pjI5SpNcAAAAC/tenor.gif",
+    "footer": "“Meu coração nunca palpitaria para aqueles que machucam os outros!”"
+  },
+  "chamas": {
+    "title": "**╭━━━〔 🔥 Respiração das Chamas 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-chama1 — Shiranui\n-chama2 — Nobori En Ten\n-chama3 — Kien Banshō\n-chama4 — Sei En no Uneri\n-chama5 — Enko*\n\n🛡️ **Defesa / Contra-Ataque**\n*-chama1 — Shiranui* - ``Desvio``\n*-chama2 — Nobori En Ten* - ``Defesa``\n*-chama4 — Sei En no Uneri* - ``Defesa``\n\n✨ **Suporte**\n*-chama2 — Nobori En Ten* - ``Combo``\n\n💀 **HIT-KILL**\n*-chama9 — Rengoku*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#EBB24B",
+    "image": "https://c.tenor.com/z1P4ccPzl9MAAAAd/tenor.gif",
+    "footer": "“Eu cumprirei meu dever!”"
+  },
+  "sol": {
+    "title": "**╭━━━〔 ☀️ Respiração do Sol 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n-sol1 — Enbu\n-sol2 — Heki-ra no Ten\n-sol7 — Yōkotatsu\n-sol8 — Hirin Kagerō\n-sol10 — Kiki Onkō\n-sol11 — Nichiun no Ryū\n-sol12 — Enbu Issen\n\n🛡️ **Defesa / Contra-Ataque**\n*-sol3 — Retsujitsu Kōkyō*\n*-sol4 — Gen'nichi Kō* - ``Desvio``\n*-sol5 — Kasha* - ``Desvio``\n*-sol6 — Shakkotsu En'yō*\n\n✨ **Suporte**\n*-hinokami-kagura — Dança do Deus do Fogo*\n\n💀 **HIT-KILL**\n*-sol9 — Shayō Tenshin*\n*-sol13 — Jū San no Kata*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#6F292A",
+    "image": "https://c.tenor.com/NXJaWuWnskgAAAAC/tenor.gif",
+    "footer": "“Uma vida perdida nunca vai retornar. Ela some pra sempre.”"
+  },
+  "gyutaro": {
+    "title": "**╭━━━〔 🩸 Hematocinese 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-gyutaro1 — Tobi Chigama\n-gyutaro2 — Enzan Senkai\n-gyutaro4 — Chimamire no Nage\n-gyutaro5 — Chigama Rangeki*\n\n🛡️ **Defesa / Contra-Ataque**\n*-gyutaro2 — Enzan Senkai* - ``Defesa``\n*-gyutaro3 — Bakko Chōryō*\n\n✨ **Suporte**\n*-gyutaro6 — Enzan Senkai Zangai* ``Superior 6``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#DABB39",
+    "image": "https://c.tenor.com/Oqbb6C1SEA8AAAAC/tenor.gif",
+    "footer": "“Eu vou cobrar o que você deve!”"
+  },
+  "nakime": {
+    "title": "**╭━━━〔 🎻 Manipulação do Castelo Infinito 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-nakime1 — Joō no Gekido\n-nakime4 — Joō no Sokkō\n-nakime6 — Chekkumeito\n-nakime7 — Joō no Chōsen*\n\n🛡️ **Defesa / Contra-Ataque**\n*-nakime3 — Joō no Kake* - ``Desvio``\n*-nakime5 — Joō no Yoroi*\n\n✨ **Suporte**\n*-nakime2 — Joō no Ketsui* - ``Modo``\n\n💀 **HIT-KILL**\n*-nakime6 — Chekkumeito* - ``Chance de HK``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#A4692E",
+    "image": "https://c.tenor.com/T5AvcIwIWrkAAAAd/tenor.gif",
+    "footer": "“Eu respeitosamente recuso.”"
+  },
+  "daki": {
+    "title": "**╭━━━〔 🎀 Manipulação de Faixas 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n-daki1 — Tsurane Obi\n-daki2 — Yae Obigiri\n-daki3 — Tachi Obi\n-daki5 — Sashi Obi\n\n🛡️ **Defesa / Contra-Ataque**\n*-daki3 — Tachi Obi* - ``Defesa``\n*-daki6 — Kagami Obi\n-daki7 — Karada Obi* - ``Anulação``\n\n✨ **Suporte**\n*-daki4 — Haiden* - ``Modo``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#C12362",
+    "image": "https://c.tenor.com/pTm-297OVFMAAAAC/tenor.gif",
+    "footer": "“Até o sol nascer, nenhum de vocês está seguro!”"
+  },
+  "hairo": {
+    "title": "**╭━━━〔 🌑 Umbracinese 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-hairo2 — Ankoku Heiki\n-hairo3 — Eitō\n-hairo4 — Supekutoru Satsuei\n-hairo7 — Kurai Bakuhatsu\n-hairo8 — Kurai Honō\n-hairo10 — Kishū Shageki*\n\n*-arma-sombra1* - ``Item, Inferior 2``\n*-arma-sombra2* - ``Item, Inferior 2``\n\n🛡️ **Defesa / Contra-Ataque**\n*-hairo6 — Buki Hontai\n-hairo9 — Kurayami o Aruku* - ``Desvio``\n\n✨ **Suporte**\n*-hairo1 — Rokaku-Kō Kagerō* ``Invocação``\n*-hairo5 — Senka Jinrō* - ``Modo``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#1B1B1B",
+    "image": "https://cdn.discordapp.com/attachments/1386799534151172177/1477894637577441290/image.png?ex=69a66c23&is=69a51aa3&hm=80287ca7463bdd5c5707485e912e47dc36db48853e728f2f92db02e2278d82ad&",
+    "footer": "“Sempre deve-se lutar com a cabeça fria.”"
+  },
+  "nezuko": {
+    "title": "**╭━━━〔 🌸 Sangue Explosivo 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-nezuko1 — Midarezaki\n-nezuko3 — Bakketsu\n-nezuko4 — Bakketsu Tsuki\n-nezuko6 — Renzoku Geri\n-nezuko9 — Keri Oroshi*\n\n🛡️ **Defesa / Contra-Ataque**\n*-nezuko4 — Bakketsu* - ``Defesa``\n*-nezuko7 — Tobikakari Geri*\n\n✨ **Suporte**\n*-nezuko2 — Hōka Ma\n-nezuko5 — Uragirimono no Seichō* - ``Modo``\n*-nezuko8 — Bakketsu Mōgeki\n-lamina-carmesim-ignição* - ``Quebra de Maldição.``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#F52C6B",
+    "image": "https://c.tenor.com/Jij8nd1ck2oAAAAC/tenor.gif",
+    "footer": "“Vamos fazer o nosso melhor juntos!”"
+  },
+  "rui": {
+    "title": "**╭━━━〔 🕷️ Fios de Aço 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-rui1 — Ito Bashiri\n-rui2 — Kokushirō Goku\n-rui3 — Ito no Shōheki\n-rui5 — Ayame Kago\n-rui7 — Uchiami*\n\n🛡️ **Defesa / Contra**\n*-rui4 — Kokushirō* - ``Defesa``\n*-rui6 — Kokushi Rinten\n-rui8 — Kumo no Zetsubō* - ``Anulação``\n\n✨ **Suporte**\n*-fios-vermelhos* - ``Modo``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#647783",
+    "image": "https://c.tenor.com/U6IIjptw3FYAAAAd/tenor.gif",
+    "footer": "“Quando mais poderoso me tornava, menos sabia como era ser humano.”"
+  },
+  "doma": {
+    "title": "**╭━━━〔 ❄️ Criocinese 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-doma1 — Hasuhagōri\n-doma2 — Karesono Shizuri\n-doma4 — Tsuru Renge\n-doma6 — Fuyuzare Tsurara\n-doma7 — Chiri Renge*\n\n🛡️ **Defesa / Contra**\n*-doma1 — Hasuhagōri* - ``Defesa``\n*-doma2 — Karesono* - ``Defesa``\n\n✨ **Suporte**\n*-doma5 — Kanretsu no Shirahime\n-doma8 — Kesshō no Miko\n-doma3 — Itegumori\n-doma9 — Muhyō - Suiren Bosatsu\n\n-buddha — Ataques do Bodhisattva*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#ABDACB",
+    "image": "https://c.tenor.com/klOFR0UsOUYAAAAC/tenor.gif",
+    "footer": "“Que triste... esse paraíso não existe.”"
+  },
+  "hantengu": {
+    "title": "**╭━━━〔 🎋 Manifestação de Emoções 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-hantengu2 — Denki no Gekido\n-hantengu4 — Gekirui Shitotsu\n-hantengu5 — Onpa\n-hantengu6 — Fukai Karu-sa\n-hantengu8 — Muken Gōju\n-hantengu9 — Kyōmei Rai Satsu*\n\n🛡️ **Defesa / Contra-Ataque**\n*-hantengu3  — Arashi\n-hantengu7  — Kyōatsu Meiha*\n\n✨ **Suporte**\n*-hantengu1 — Kanjō no Bunretsu* - ``Invocações``\n*-zohakuten — Ninchi Yūgō* - ``Invocação``\n*-urami — Ikidōri* - ``Invocação, Superior 4.``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#5A1D29",
+    "image": "https://c.tenor.com/1xwioJX-XKkAAAAC/tenor.gif",
+    "footer": "“Sou um fracote virtuoso!”"
+  },
+  "muzan": {
+    "title": "**╭━━━〔 🩸 Biocinese 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-muzan1 — Kokketsu: Kikyoku\n-muzan3 — Ō no Ikari\n-muzan7 — Ō no Ken\n-muzan8 — Ō no Zangyaku-sa\n-muzan11 — Ō no Chōsen\n-muzan12 — Ō no Hokaku\n-muzan13 — Ō no Bakuhatsu\n-muzan14 — Ō no Fukujū\n-muzan17 — Ōsama no Fukku*\n\n🛡️ **Defesa / Contra-Ataque**\n*-muzan4 — Ō no Goei*\n\n✨ **Suporte**\n*-muzan2 — Ō no Yoroi*  - ``Modo``\n*-muzan6 — Fujōna Mayu* - ``Casulo``\n*-muzan15 — Ōi o Ubau*\n\n*-auto-divisao*\n*-controle-muzan*\n\n💀 **HIT-KILL**\n*-muzan9 — Ō no Zetsubō\n-muzan16 — Ō no Mezame*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#E10134",
+    "image": "https://c.tenor.com/tGhioX2afs8AAAAC/tenor.gif",
+    "footer": "“Os céus não estão me punindo.”"
+  },
+  "tamayo": {
+    "title": "**╭━━━〔 🌸 Feitiços de Sangue 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-tamayo3 — Niku no Shushi*\n\n🛡️ **Defesa / Contra-Ataque**\n*-tamayo2 — Shikaku Mugen no Kō* - ``Anulação``\n\n✨ **Suporte**\n*-tamayo1 — Hakujitsu no Makō\n-tamayo2 — Shikaku Mugen no Kō\n-gato-tamayo — Chachamaru*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#785B67",
+    "image": "https://c.tenor.com/SjmXCeVN4n4AAAAC/tenor.gif",
+    "footer": "“Eu não preciso ser mais forte que você pra te matar.”"
+  },
+  "gyokko": {
+    "title": "**╭━━━〔 🐠 Vasos de Porcelana 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-gyokko1 — Jigoku no Muchi\n-gyokko2 — Senbonbari Gyosatsu\n-gyokko3 — Takotsubo Jigoku\n-gyokko5 — Ichiman Kakkūnengyo\n-gyokko8 — Jinsatsu Gyorin*\n\n🛡️ **Defesa / Contra-Ataque**\n*-gyokko3 — Takotsubo* - ``Defesa``\n*-gyokko4 — Jiki no Sōsaku* - ``Desvio``\n*-gyokko6 — Suigokubachi*\n\n✨ **Suporte**\n*-gyokko7 — Kirāmāman* - ``Modo``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#55B0C1",
+    "image": "https://c.tenor.com/kG1lcGEb0MIAAAAd/tenor.gif",
+    "footer": "“Hyo hyo! Que provocação infantil!”"
+  },
+  "flute": {
+    "title": "**╭━━━〔 🪈 Feitiços de Flauta 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-flute1 — Flute Wolf Fangs\n-flute2 — Flute Death Song*\n\n🛡️ **Defesa / Contra-Ataque**\n*-flute3 — Flute Dash* - ``Desvio``\n\n✨**Suporte**\n*-flute4 — Death Harmonic*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#D4A13B",
+    "image": "https://cdn.discordapp.com/attachments/1386799534151172177/1478091796679495750/image.png?ex=69a723c1&is=69a5d241&hm=edc8b389d90696c35efd9efed1732bcba4fb8977c7e6f594a7dbc16c80fe5584&",
+    "footer": "“Meus cães vão te devorar, enquanto você se debate como uma minhoca!”"
+  },
+  "swamp": {
+    "title": "**╭━━━〔 🕳️ Domínio do Pântano 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-swamp2 • Numachi no Machibuse\n-swamp3 • Numachi Sokkō\n-swamp7 • Odoroki no Numa*\n\n🛡️ **Defesa / Contra**\n*-swamp4 • Numachi Bōgyo\n-swamp6 • Hayai Numachi* - ``Desvio``\n\n✨ Suporte\n*-swamp1 • Numachi no Seichō\n-swamp5 • Zankokuna Numa* - ``Stun``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#49396E",
+    "image": "https://tenor.com/m0MIUUiTkkE.gif",
+    "footer": "“Não interfira!”"
+  },
+  "susamaru": {
+    "title": "**╭━━━〔 🏐 Bolas Temari 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-susamaru1 — Hiasobi Temari\n-susamaru2 — Kuikkusurōmari\n-susamaru3 — Kyōryokunamari\n-susamaru5 — Rokurenmari\n-susamaru6 — Marikeri\n-susamaru7 — Rasen Kemari*\n\n🛡️ **Defesa / Contra-Ataque**\n*-susamaru3 — Kyōryokunamari* - ``Defesa``\n\n✨ **Suporte**\n*-susamaru4 — Setsuzokushi*\n\n💀 **HIT-KILL**\n*-susamaru1 — Hiasobi Temari*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#99A2A1",
+    "image": "https://c.tenor.com/iYH7ipY5zkMAAAAd/tenor.gif",
+    "footer": "“Vamos continuar jogando até morrer!”"
+  },
+  "akaza": {
+    "title": "**╭━━━〔 👊 Morte Destrutiva 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-akaza2 — Kūshiki\n-akaza3 — Ranshiki\n-akaza4 — Ryūsengunkō\n-akaza6 — Hyūsei Senrin\n-akaza7 — Manyōsen Yanagi\n-akaza8 — Kishinya Eshin\n-akaza9 — Aogin Ranzankō*\n\n🛡️ **Defesa / Contra-Ataque**\n*-akaza1 — Messhiki\n-akaza5 — Kamuro Saki Wari - ``Desvio``\n-akaza8 — Kishinya Eshin* - ``Defesa``\n\n✨ **Suporte**\n*-akaza10 — Rashin* - ``Modo``\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#38AFA5",
+    "image": "https://c.tenor.com/bcnPa1vZe3cAAAAC/tenor.gif",
+    "footer": "“Eu odeio apenas os fracos. Eu cuspo apenas nos fracos.”"
+  },
+  "yahaba": {
+    "title": "**╭━━━〔 🌀 Flechas Kotetsu 〕━━━╮**",
+    "description": "⚔️ **Ataques**\n*-yahaba1 — Ya no Tsuigeki\n-yahaba3 — Bōu no Ya\n-yahaba7 — Kōketsu no Ya - En*\n\n🛡️ **Defesa / Contra-Ataque**\n*-yahaba2 — Uchiotoshi - ``Anulação``\n-yahaba4 — Iwatobashi*\n\n✨ **Suporte**\n*-yahaba5  — Kōketsu no Ya - Tsuiseki\n-yahaba6 — Kōketsu no Ya - Nejire*\n\n**╰───────────── NightVision ─────────────╯**",
+    "color": "#7B0102",
+    "image": "https://c.tenor.com/sFCY9-QDMzIAAAAC/tenor.gif",
+    "footer": "“Sofra mais!”"
+  }
+}

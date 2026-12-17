@@ -1,0 +1,65 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014652178255843428",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "gyutaro1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Tobi Chigama](https://c.tenor.com/JVFJnOhEpOwAAAAC/tenor.gif)\" — Hematocinese.\nㅤ\n➤ [📖] - O usuário lança múltiplas lâminas de sangue solidificado no formato de uma foice.\nㅤ\n➤ [❤️] - Adversário perde 15.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🧪] - Adversário perde 20.000 de HP adicionais pelo veneno injetado.\n➤ [💢] - Com um roll 4 ou mais, torna-se impossível defender.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyutaro2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Enzan Senkai - Tobi Chigama](https://cdn.discordapp.com/attachments/873222931159855115/1441952596540526734/Gyutaro_uses_his_Rotating_Circular_Slashes_-_Flying_Blood_Scythes_technique.webp?ex=6923aa81&is=69225901&hm=1cce7cde71f5daf1585a47fdba43981d775eb267ba8b10dc036201692520707f&)\" — Hematocinese.\nㅤ\n➤ [📖] - O usuário libera ondas circulares de sangue solidificado extremamente afiado de seu corpo. Esta técnica possui alcance massivo e pode ser ativada mesmo quando o usuário estiver sendo decapitado.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [🧪] - Adversário perde 10.000 de HP adicionais durante [2 turnos] pelo veneno injetado.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 40.000 de dano.\n➤ [🧪] - Adversário perde 20.000 de HP adicionais durante [2 turnos] pelo veneno injetado.\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyutaro3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Bakko Chōryō](https://cdn.discordapp.com/attachments/873222931159855115/967054695111729202/blood-demon.gif?ex=669f079e&is=669db61e&hm=ad6633191f18d1e7c230ab57f1101624e6c0ac7b587dc5a49babd1c875df5441&)\" — Hematocinese.\nㅤ\n➤ [📖] - O usuário cria uma cúpula de lâminas de sangue solidificado em formato de foices ao redor de si para se defender de ataques.\nㅤ\n➤ [🛡️] - Usuário bloqueou os ataques adversários e contra-atacou, causando 35.000 de dano em veneno caso o ataque tenha sido à curta distância. {Por ser dano em veneno, esta técnica não soma força!}\n➤ [🌀] - Usuário gastou 45.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyutaro4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Chimamire no Nage](https://tenor.com/view/demon-slayer-demon-slayer-s2-demon-slayer-season-2-kimetsu-no-yaiba-kimetsu-no-yaiba-season-2-gif-17747247925532707308)\" — Hematocinese.\nㅤ\n➤ [📖] - O usuário corre em direção ao oponente enquanto lança múltiplas lâminas de sangue solidificado.\nㅤ\n➤ [❤️] - Adversário perde 15.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🧪] - Adversário perde 5.000 HP adicionais por [2 turnos] pelo veneno injetado. {Para cada corte que o acertar!}\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Caso o adversário tenha um reflexo maior ou igual ao do usuário, o ataque se torna impossível de desviar. Já caso o adversário tenha um reflexo menor, este ataque se torna impossível de defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyutaro5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Chigama Rangeki](https://tenor.com/view/demon-slayer-demon-slayer-fight-kimetsunoyaiba-kimetsu-no-yaiba-fight-gyutaro-gif-24801704)\" — Hematocinese.\nㅤ\n➤ [📖] - O usuário cria uma onda selvagem de cortes de sangue solidificado enquanto corre em direção ao adversário.\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [🧪] - Adversário perde 30.000 de HP adicionais durante [1 turno] pelo veneno injetado.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyutaro6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Enzan Senkai - Tobi Chigama - Zangai](https://cdn.discordapp.com/attachments/873222931159855115/967045764553519134/b98cf63fbdf648ad8a045b5e30ddc9e971ea2c78r1-400-224_hq.gif?ex=669eff4d&is=669dadcd&hm=679b6893045c56d7e3b27825bc191b491c626a7d1d47e1f87455b589879907aa&)\" — Hematocinese.\nㅤ\n➤ [📖] - O usuário libera de seu corpo decapitado diversas lâminas com o que resta de seu sangue para destruir e matar tudo ao seu redor.\nㅤ\n➤ [❤️] - Adversário perde 350.000 de HP.\n➤ [🧪] - Adversário perde 100.000 de HP adicionais a cada 5 minutos pelo veneno injetado. O veneno pode ser anulado pelo <#1004900295425404950> ou pela técnica \"-nezuko2\".\n➤ [⭕] - Acerta todos os adversários no canal, mas acertará aliados também.\n➤ [💢] - Impossível defender ou desviar. A técnica \"-nezuko4\" é capaz de anular este ataque, mas ela deve ser usada em até 40 segundos a partir da execução válida deste comando.\nㅤ\n➤ [🪡] - É necessário ser decapitado e ser a Lua Superior 6 para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

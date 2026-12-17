@@ -1,0 +1,880 @@
+{
+  "soco": {
+    "damage": 20,
+    "cost": 10,
+    "resource": "ambos"
+  },
+  "soco2": {
+    "damage": 35,
+    "cost": 15,
+    "resource": "ambos"
+  },
+  "soco3": {
+    "damage": 40,
+    "cost": 15,
+    "resource": "ambos"
+  },
+  "chute": {
+    "damage": 30,
+    "cost": 10,
+    "resource": "ambos"
+  },
+  "chute2": {
+    "damage": 45,
+    "cost": 30,
+    "resource": "ambos",
+    "uses": 2
+  },
+  "chute3": {
+    "damage": 50,
+    "cost": 100,
+    "resource": "ambos",
+    "uses": 2
+  },
+  "tapa": {
+    "damage": 5,
+    "cost": 1,
+    "resource": "ambos"
+  },
+  "espada": {
+    "damage": 50,
+    "cost": 20,
+    "resource": "Fôlego"
+  },
+  "espada2": {
+    "damage": 70,
+    "cost": 50,
+    "resource": "Fôlego",
+    "cooldown": 2
+  },
+  "soryuu5": {
+    "damage": 70,
+    "cost": 110,
+    "resource": "ambos",
+    "uses": 2
+  },
+  "leque1": {
+    "damage": 50,
+    "cost": 80,
+    "resource": "Energia"
+  },
+  "leque5": {
+    "damage": 70,
+    "cost": 100,
+    "resource": "Energia",
+    "uses": 2,
+    "unblockable": true
+  },
+  "foice3": {
+    "damage": 70,
+    "cost": 60,
+    "resource": "Energia",
+    "uses": 2
+  },
+  "foice4": {
+    "damage": 50,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 1,
+    "unblockable": true
+  },
+  "kendo1": {
+    "damage": 80,
+    "cost": 50,
+    "resource": "Fôlego",
+    "uses": 3
+  },
+  "kendo2": {
+    "damage": 90,
+    "cost": 70,
+    "resource": "Fôlego",
+    "uses": 2
+  },
+  "kendo4": {
+    "damage": 80,
+    "cost": 45,
+    "resource": "Fôlego",
+    "uses": 3
+  },
+  "esgrima-som": {
+    "damage": 45,
+    "cost": 65,
+    "resource": "Fôlego",
+    "uses": 2,
+    "cooldown": 4,
+    "unblockable": true
+  },
+  "chicote": {
+    "damage": 60,
+    "cost": 100,
+    "resource": "Fôlego",
+    "uses": 2,
+    "cooldown": 2,
+    "unblockable": true
+  },
+  "estocada": {
+    "damage": 80,
+    "cost": 120,
+    "resource": "Fôlego",
+    "cooldown": 5,
+    "unblockable": true
+  },
+  "estocada-serpente": {
+    "damage": 80,
+    "cost": 100,
+    "resource": "Fôlego",
+    "cooldown": 5,
+    "unblockable": true
+  },
+  "akaza3": {
+    "damage": 70,
+    "cost": 30,
+    "resource": "Energia",
+    "uses": 3
+  },
+  "akaza6": {
+    "damage": 55,
+    "cost": 30,
+    "resource": "Energia"
+  },
+  "akaza7": {
+    "damage": 100,
+    "cost": 40,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "daki2": {
+    "damage": 100,
+    "cost": 100,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "daki5": {
+    "damage": 120,
+    "cost": 100,
+    "resource": "Energia",
+    "uses": 2,
+    "unavoidable": true
+  },
+  "doma1": {
+    "damage": 50,
+    "cost": 20,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "doma2": {
+    "damage": 70,
+    "cost": 60,
+    "resource": "Energia",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "doma7": {
+    "damage": 90,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "flute2": {
+    "damage": 70,
+    "cost": 60,
+    "resource": "Energia"
+  },
+  "gyokko1": {
+    "damage": 60,
+    "cost": 60,
+    "resource": "Energia",
+    "unblockable": true
+  },
+  "gyokko3": {
+    "damage": 80,
+    "cost": 80,
+    "resource": "Energia",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "gyokko5": {
+    "damage": 150,
+    "cost": 80,
+    "resource": "Energia",
+    "uses": 2
+  },
+  "gyutaro2": {
+    "damage": 100,
+    "cost": 70,
+    "resource": "Energia",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "gyutaro5": {
+    "damage": 90,
+    "cost": 70,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "hairo3": {
+    "damage": 65,
+    "cost": 35,
+    "resource": "Energia"
+  },
+  "hairo4": {
+    "damage": 90,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "hairo7": {
+    "damage": 100,
+    "cost": 70,
+    "resource": "Energia",
+    "uses": 2,
+    "cooldown": 5,
+    "unblockable": true
+  },
+  "hairo8": {
+    "damage": 80,
+    "cost": 60,
+    "resource": "Energia",
+    "uses": 3
+  },
+  "hantengu2": {
+    "damage": 70,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "hantengu5": {
+    "damage": 90,
+    "cost": 30,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "hantengu6": {
+    "damage": 80,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 3
+  },
+  "hantengu9": {
+    "damage": 150,
+    "cost": 200,
+    "resource": "Energia",
+    "uses": 2
+  },
+  "muzan1": {
+    "damage": 70,
+    "cost": 20,
+    "resource": "Energia",
+    "uses": 6,
+    "unblockable": true
+  },
+  "muzan3": {
+    "damage": 120,
+    "cost": 70,
+    "resource": "Energia",
+    "uses": 8
+  },
+  "muzan5": {
+    "damage": 80,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 5,
+    "unavoidable": true
+  },
+  "muzan8": {
+    "damage": 200,
+    "cost": 100,
+    "resource": "Energia",
+    "uses": 6,
+    "unblockable": true
+  },
+  "muzan10": {
+    "damage": 70,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 4,
+    "unblockable": true
+  },
+  "muzan14": {
+    "damage": 350,
+    "cost": 200,
+    "resource": "Energia",
+    "uses": 5,
+    "unavoidable": true
+  },
+  "muzan17": {
+    "damage": 70,
+    "cost": 150,
+    "resource": "Energia",
+    "uses": 3
+  },
+  "nakime4": {
+    "damage": 60,
+    "cost": 80,
+    "resource": "Energia",
+    "unblockable": true
+  },
+  "nakime6": {
+    "damage": 125,
+    "cost": 100,
+    "resource": "Energia",
+    "uses": 4,
+    "unblockable": true
+  },
+  "nakime7": {
+    "damage": 70,
+    "cost": 70,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "nezuko3": {
+    "damage": 50,
+    "cost": 35,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "nezuko8": {
+    "damage": 70,
+    "cost": 100,
+    "resource": "Energia",
+    "uses": 1
+  },
+  "nezuko9": {
+    "damage": 90,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 3
+  },
+  "rui7": {
+    "damage": 90,
+    "cost": 100,
+    "resource": "Energia",
+    "uses": 4,
+    "unblockable": true
+  },
+  "susamaru1": {
+    "damage": 60,
+    "cost": 45,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "susamaru3": {
+    "damage": 80,
+    "cost": 50,
+    "resource": "Energia",
+    "uses": 4,
+    "unblockable": true,
+    "unavoidable": true
+  },
+  "susamaru5": {
+    "damage": 100,
+    "cost": 75,
+    "resource": "Energia",
+    "uses": 3,
+    "unblockable": true
+  },
+  "susamaru6": {
+    "damage": 90,
+    "cost": 55,
+    "resource": "Energia",
+    "uses": 2,
+    "unblockable": true
+  },
+  "swamp3": {
+    "damage": 50,
+    "cost": 30,
+    "resource": "Energia"
+  },
+  "swamp7": {
+    "damage": 70,
+    "cost": 40,
+    "resource": "Energia",
+    "uses": 4,
+    "unavoidable": true
+  },
+  "enmu2": {
+    "damage": 85,
+    "cost": 45,
+    "resource": "Energia",
+    "uses": 2,
+    "unblockable": true
+  },
+  "enmu5": {
+    "damage": 75,
+    "cost": 65,
+    "resource": "Energia",
+    "uses": 4
+  },
+  "enmu6": {
+    "damage": 60,
+    "cost": 65,
+    "resource": "Energia",
+    "uses": 2,
+    "unblockable": true
+  },
+  "enmu7": {
+    "damage": 110,
+    "cost": 140,
+    "resource": "Energia",
+    "cooldown": 8
+  },
+  "enmu10": {
+    "damage": 120,
+    "cost": 120,
+    "resource": "Energia",
+    "uses": 2,
+    "unblockable": true
+  },
+  "agua1": {
+    "damage": 70,
+    "cost": 30,
+    "resource": "Fôlego",
+    "uses": 2
+  },
+  "agua2": {
+    "damage": 50,
+    "cost": 20,
+    "resource": "Fôlego"
+  },
+  "agua3": {
+    "damage": 45,
+    "cost": 40,
+    "resource": "Fôlego",
+    "uses": 3
+  },
+  "agua6": {
+    "damage": 80,
+    "cost": 70,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unblockable": true
+  },
+  "agua8": {
+    "damage": 75,
+    "cost": 35,
+    "resource": "Fôlego",
+    "uses": 4,
+    "unblockable": true
+  },
+  "agua10": {
+    "damage": 130,
+    "cost": 150,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unblockable": true
+  },
+  "amor1": {
+    "damage": 40,
+    "cost": 50,
+    "resource": "Fôlego",
+    "unblockable": true
+  },
+  "amor2": {
+    "damage": 60,
+    "cost": 50,
+    "resource": "Fôlego",
+    "uses": 4,
+    "unavoidable": true
+  },
+  "amor4": {
+    "damage": 70,
+    "cost": 50,
+    "resource": "Fôlego",
+    "uses": 4,
+    "unblockable": true
+  },
+  "chama1": {
+    "damage": 45,
+    "cost": 30,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unblockable": true
+  },
+  "chama2": {
+    "damage": 70,
+    "cost": 100,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "chama3": {
+    "damage": 70,
+    "cost": 45,
+    "resource": "Fôlego",
+    "uses": 4,
+    "unblockable": true
+  },
+  "chama4": {
+    "damage": 70,
+    "cost": 80,
+    "resource": "Fôlego",
+    "uses": 5
+  },
+  "chama5": {
+    "damage": 120,
+    "cost": 90,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unavoidable": true
+  },
+  "chama9": {
+    "damage": 125,
+    "cost": 120,
+    "resource": "Fôlego",
+    "uses": 1,
+    "unavoidable": true
+  },
+  "fera1": {
+    "damage": 60,
+    "cost": 35,
+    "resource": "Fôlego"
+  },
+  "fera2": {
+    "damage": 80,
+    "cost": 20,
+    "resource": "Fôlego",
+    "uses": 3
+  },
+  "fera5": {
+    "damage": 70,
+    "cost": 50,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unblockable": true
+  },
+  "fera9": {
+    "damage": 80,
+    "cost": 60,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "flor1": {
+    "damage": 50,
+    "cost": 55,
+    "resource": "Fôlego",
+    "uses": 4,
+    "unblockable": true
+  },
+  "flor2": {
+    "damage": 95,
+    "cost": 75,
+    "resource": "Fôlego",
+    "cooldown": 5,
+    "unblockable": true
+  },
+  "flor4": {
+    "damage": 80,
+    "cost": 65,
+    "resource": "Fôlego",
+    "uses": 4,
+    "unblockable": true
+  },
+  "inseto2": {
+    "damage": 40,
+    "cost": 45,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "inseto7": {
+    "damage": 60,
+    "cost": 120,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "lua1": {
+    "damage": 40,
+    "cost": 30,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unblockable": true
+  },
+  "lua4": {
+    "damage": 70,
+    "cost": 70,
+    "resource": "Fôlego",
+    "uses": 4,
+    "cooldown": 1,
+    "unblockable": true
+  },
+  "lua6": {
+    "damage": 80,
+    "cost": 100,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unblockable": true
+  },
+  "lua7": {
+    "damage": 80,
+    "cost": 80,
+    "resource": "Fôlego",
+    "cooldown": 1
+  },
+  "lua8": {
+    "damage": 100,
+    "cost": 110,
+    "resource": "Fôlego",
+    "uses": 4,
+    "cooldown": 2,
+    "unavoidable": true
+  },
+  "lua9": {
+    "damage": 150,
+    "cost": 90,
+    "resource": "Fôlego",
+    "uses": 2,
+    "cooldown": 1,
+    "unblockable": true
+  },
+  "lua10": {
+    "damage": 200,
+    "cost": 125,
+    "resource": "Fôlego",
+    "uses": 2,
+    "cooldown": 2,
+    "unblockable": true
+  },
+  "nevoa1": {
+    "damage": 60,
+    "cost": 40,
+    "resource": "Fôlego"
+  },
+  "nevoa4": {
+    "damage": 75,
+    "cost": 40,
+    "resource": "Fôlego",
+    "uses": 5,
+    "unblockable": true
+  },
+  "nevoa5": {
+    "damage": 80,
+    "cost": 60,
+    "resource": "Fôlego",
+    "uses": 3
+  },
+  "pedra1": {
+    "damage": 40,
+    "cost": 25,
+    "resource": "Fôlego",
+    "unblockable": true
+  },
+  "pedra2": {
+    "damage": 100,
+    "cost": 75,
+    "resource": "Fôlego",
+    "uses": 3,
+    "cooldown": 4,
+    "unblockable": true
+  },
+  "pedra5": {
+    "damage": 150,
+    "cost": 120,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unblockable": true
+  },
+  "serpente1": {
+    "damage": 50,
+    "cost": 45,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "serpente3": {
+    "damage": 75,
+    "cost": 70,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unblockable": true,
+    "unavoidable": true
+  },
+  "serpente4": {
+    "damage": 100,
+    "cost": 70,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unblockable": true
+  },
+  "serpente5": {
+    "damage": 130,
+    "cost": 70,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "sol1": {
+    "damage": 60,
+    "cost": 150,
+    "resource": "Fôlego"
+  },
+  "sol2": {
+    "damage": 50,
+    "cost": 350,
+    "resource": "Fôlego",
+    "unblockable": true
+  },
+  "sol7": {
+    "damage": 70,
+    "cost": 200,
+    "resource": "Fôlego",
+    "uses": 2
+  },
+  "sol8": {
+    "damage": 100,
+    "cost": 450,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unblockable": true
+  },
+  "sol10": {
+    "damage": 100,
+    "cost": 750,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unavoidable": true
+  },
+  "som2": {
+    "damage": 50,
+    "cost": 45,
+    "resource": "Fôlego",
+    "unblockable": true
+  },
+  "som4": {
+    "damage": 60,
+    "cost": 90,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unblockable": true
+  },
+  "trovao-negro1": {
+    "damage": 60,
+    "cost": 30,
+    "resource": "Fôlego"
+  },
+  "trovao-negro2": {
+    "damage": 70,
+    "cost": 45,
+    "resource": "Fôlego",
+    "uses": 4,
+    "unavoidable": true
+  },
+  "trovao-negro3": {
+    "damage": 70,
+    "cost": 50,
+    "resource": "Fôlego",
+    "uses": 5
+  },
+  "trovao-negro4": {
+    "damage": 120,
+    "cost": 70,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unblockable": true
+  },
+  "trovao-negro6": {
+    "damage": 200,
+    "cost": 90,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unavoidable": true
+  },
+  "trovao1": {
+    "damage": 50,
+    "cost": 30,
+    "resource": "Fôlego"
+  },
+  "trovao2": {
+    "damage": 50,
+    "cost": 60,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "trovao3": {
+    "damage": 80,
+    "cost": 80,
+    "resource": "Fôlego",
+    "uses": 5,
+    "unblockable": true
+  },
+  "trovao4": {
+    "damage": 100,
+    "cost": 100,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unavoidable": true
+  },
+  "trovao7": {
+    "damage": 200,
+    "cost": 200,
+    "resource": "Fôlego",
+    "uses": 1,
+    "unavoidable": true
+  },
+  "vento1": {
+    "damage": 80,
+    "cost": 60,
+    "resource": "Fôlego",
+    "uses": 3
+  },
+  "vento2": {
+    "damage": 50,
+    "cost": 35,
+    "resource": "Fôlego"
+  },
+  "vento3": {
+    "damage": 90,
+    "cost": 40,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "vento5": {
+    "damage": 60,
+    "cost": 100,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unavoidable": true
+  },
+  "vento6": {
+    "damage": 70,
+    "cost": 50,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unblockable": true
+  },
+  "vento7": {
+    "damage": 80,
+    "cost": 70,
+    "resource": "Fôlego",
+    "uses": 3,
+    "unavoidable": true
+  },
+  "vento8": {
+    "damage": 100,
+    "cost": 50,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unavoidable": true
+  },
+  "vento9": {
+    "damage": 150,
+    "cost": 100,
+    "resource": "Fôlego",
+    "uses": 2,
+    "unblockable": true
+  }
+}

@@ -1,0 +1,101 @@
+# Murata • Night Vision
+
+Bot de RPG para Discord em Python 3.11 ou superior, com comandos de texto, botões e formulários em português. A organização segue o [HatsuTech](https://github.com/viniprati/HatsuTech), com uma pasta por módulo em `cogs/`. O Murata usa `discord.py`, `aiosqlite` e SQLite 3.37 ou superior.
+
+## Início rápido
+
+No Linux ou macOS, abra o terminal na pasta do projeto e execute uma vez.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+cp -n .env.example .env
+```
+
+No Windows com PowerShell, use os comandos abaixo.
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+```
+
+1. Abra a aplicação no [Discord Developer Portal](https://discord.com/developers/applications). Na aba **Bot**, habilite **Message Content Intent** e **Server Members Intent**. O Murata usa esses [intents](https://discordpy.readthedocs.io/en/stable/intents.html#privileged-intents) para ler comandos com prefixo, identificar membros e consultar cargos.
+2. No arquivo local `.env`, defina `DISCORD_TOKEN` com o token do bot. Mantenha o arquivo privado. Para restringir o bot ao seu servidor, preencha `ALLOWED_GUILD_IDS` com o ID dele. O campo aceita vários IDs separados por vírgulas. Vazio permite todos os servidores em que o bot entrar. Mensagens privadas são ignoradas.
+3. Instale o bot no servidor com permissão para ver os canais, enviar mensagens e incorporar links. Para conceder VIP e slots, dê a permissão **Gerenciar cargos** e posicione o cargo do Murata acima dos cargos que ele atribui.
+4. Confira `LOG_CHANNEL_ID` no `.env`. O padrão é o canal de registros da Night Vision. Use `0` para desativá-lo. Confira também os [IDs de cargos](docs/migracao.md#cargos-e-conteúdo) ao usar outro servidor.
+
+Para iniciar com o ambiente virtual ativo, execute `python main.py`. O banco é criado automaticamente em `local/murata.sqlite3`. Em hospedagens, mantenha esse caminho em um volume persistente ou defina `DATABASE_PATH`. Guarde uma cópia do banco com o bot desligado antes de alterar os dados.
+
+**Atualização de uma versão Python anterior** — pare o processo antigo e mantenha o mesmo `DATABASE_PATH`. Na primeira abertura, o Murata faz um backup e converte as quatro tabelas antigas para o [modelo relacional](docs/banco.md). Para trazer os dados do BDFD, use o [importador de fichas](docs/migracao.md).
+
+**Primeiro teste no Discord** — envie `!ajuda`, abra `-status` e clique em **Itens**. Depois consulte `!guia agua`. Os prefixos `!` e `-` funcionam nos mesmos comandos e não requerem sincronização de comandos de barra.
+
+## Comandos
+
+| Objetivo | Exemplos |
+| --- | --- |
+| Consultar jogador | `-status`, `-status @membro`, `!inv`, `!habilidades`, `!top` |
+| Trocar imagem da classe | `!imagemstatus https://exemplo.com/imagem.gif` ou anexe uma imagem à mensagem |
+| Consultar rolls | `!rolls-iniciais`, `!ultimo-roll` |
+| Sortear | `!prodigio`, `!sentido`, `!familia-humano`, `!familia-oni`, `!resp`, `!demon`, `!marca`, `!marechi` |
+| Doar ou usar | `!doar resp @membro 1`, `!doar ts @membro all`, `!usar statusextra 10`, `!usar slotfam` |
+| Consultar habilidades | `!hablist` mostra os 30 IDs e as vagas disponíveis |
+| Consultar famílias disponíveis | `!familias` |
+| Explorar o RPG | `!tecnicas`, `!tecnicas agua`, `-guia agua`, `-guia akaza`, `-lenda vento` |
+| Executar ações | `-agua1`, `-agua 1`, `-soco`, `-desvio2`, `-marca-agua`, `-akaza10` |
+| Lutar em missão | `!luta oni1`, `!luta retomar`, `!luta reset` |
+
+`!marca` consome um roll. `-marca agua` e `-marca-agua` mostram a técnica da marca. Os sorteios da ficha descontam uma tentativa e exibem o resultado. Um registrador continua responsável por aplicar os cargos e os atributos.
+
+## Equipe do servidor
+
+| Permissão do usuário | Comandos |
+| --- | --- |
+| Gerenciar apelidos | `-setar @membro vida 250`, `-setar @membro all + 10`, `!addroll @membro resp +3`, `!setinv @membro ts 2` |
+| Gerenciar apelidos | `!setvip @membro akaza`, `!setvip @membro rui remove` |
+| Gerenciar apelidos | `!setfamilia @membro Kamado`, `!setfamilia @membro Kamado remove` |
+| Gerenciar apelidos | `!historico @membro vida`, `!transacoes @membro`, `!logs @registrador` |
+| Gerenciar apelidos | `!sethab @membro 6`, `!sethab remove mundo transparente @membro`, `!habusuarios 1`, `!registrarhab @membro` |
+| Gerenciar apelidos | `!pvp 10`, `!pvp retomar`, `!pvp reset` |
+| Gerenciar mensagens | `!sethabmax 6 15` |
+| Mencionar todos | `!resetar @membro` |
+| Dono do servidor | `!habsetup` e `!resetartudo` exibem o procedimento de confirmação |
+
+Para ajustes, `10` define o valor, `+10` soma e `- 10` subtrai. Vida, Velocidade, Fôlego, Energia e Status Extra são registrados em milhares. Para 250.000 de vida, use `250`. O ajuste `all` em `-setar` depende do cargo de classe.
+
+**Teste de missão** — um registrador pode usar `-setar @membro vida 150`, `-setar @membro velocidade 30` e `-setar @membro folego 100`. O jogador abre `!luta oni1` e escolhe **Atacar** ou **Técnica**. A opção **Habilidades** mostra os golpes atualmente disponíveis. Consulte as [regras e limitações das batalhas](docs/migracao.md#batalhas).
+
+## Organização
+
+| Caminho | Responsabilidade |
+| --- | --- |
+| `main.py` | Inicialização, carregamento das extensões e tratamento de erros |
+| `config.py`, `.env.example` | IDs, prefixos e variáveis de ambiente |
+| `database/connection.py`, `database/migrate.py` | Conexão SQLite, transações, backup e atualização do banco |
+| `database/migrations/`, `database/catalogos.py` | Definição das tabelas, índices, restrições e carga inicial dos catálogos |
+| `database/repositories/` | Consultas e gravações de fichas, inventário, vínculos, habilidades, batalhas e histórico |
+| `game.py`, `utils.py` | Regras compartilhadas do RPG e funções de interface do Discord |
+| `cogs/ajuda/`, `cogs/ficha/` | Ajuda, ficha, imagem, ranking e navegação |
+| `cogs/administracao/`, `cogs/inventario/` | Ajustes, VIP, resets, sorteios, doações e consumíveis |
+| `cogs/habilidades/` | Cadastro, ocupação de slots e limites globais |
+| `cogs/tecnicas/`, `cogs/batalhas/` | Catálogo, guias, ornamentos, missões e PVP |
+| `data/` | Textos, tabelas de sorteio, cargos e parâmetros do RPG em JSON |
+| `scripts/`, `docs/`, `tests/` | Importador, documentação e testes locais |
+
+Para criar um módulo, siga o exemplo de `cogs/ajuda/`. Cada `__init__.py` exporta `setup` do arquivo `cog.py`. Módulos com botões também têm `views.py`. As regras da luta ficam em `cogs/batalhas/combat.py`.
+
+## Migração e testes
+
+Confira [como importar fichas e editar os dados do RPG](docs/migracao.md). Os scripts BDFD originais estão arquivados localmente em `bdfd/` e ficam fora do Git e do pacote de distribuição. O código Python funciona sem essa pasta.
+
+Com o ambiente virtual ativo, rode os testes locais sem token e sem conexão ao Discord.
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python -m ruff check .
+python -m ruff format --check .
+```

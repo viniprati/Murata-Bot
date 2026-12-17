@@ -1,0 +1,49 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014641312252825681",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "som1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Todoroki](https://tenor.com/bQVbs.gif)\" — Respiração do Som, 1ª Forma.\nㅤ\n➤ [📖] - O usuário levanta ambas as espadas gêmeas acima da cabeça antes de acertar o chão com grande força, gerando um som tão alto que se é comparável ao de um trovão.\nㅤ\n➤ [❤️] - Adversário perdeu 100.000 de HP.\n➤ [⭐] - Adversários sofrerão 50.000 de dano pelo estrondo, enquanto aqueles com audição apurada não poderão usar do sentido por 1 semana e receberão +20.000 de dano adicional.\n➤ [💨] - Usuário gastou 90.000 de fôlego no uso da técnica.\n➤ [⭕️] - A técnica afeta apenas 2 adversário, enquanto o estrondo afetará todos presentes no canal, incluindo seus aliados.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "som2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shi no Oto](https://tenor.com/bPpjC.gif)\" — Respiração do Som, 2ª Forma. (Forma criada).\nㅤ\n➤ [📖] - O usuário executa diversos cortes consecutivos com ambas as espadas.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [💨] - Usuário gastou 45.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "som3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kyōzan Muken](https://tenor.com/view/kimetsu-no-yaiba-entertainment-district-gif-24705169)\" — Respiração do Som, 4ª Forma.\nㅤ\n➤ [📖] - O usuário segura as espadas gêmeas distantes uma da outra e então as gira rapidamente ao seu redor, fazendo as lâminas destruírem tudo que fizerem contanto concedendo poderosa capacidade defensiva e destrutiva ao usuário, lançando várias bombas no processo em perfeitas sincronia.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 10.000 de HP por acerto.\n➤ [🎲] - Utilize roll 6 para ver quantos cortes foram lançados.\n➤ [‼️] - Ao acertar seu oponente, utilize roll 4 para ver quantas bombas foram lançadas contra ele. Cada bomba causa 10.000 de dano.\n➤ [👂] - Adversários com audição apurada tomam +15.000 de dano pelo estrondo causado.\n➤ [💨] - Usuário gastou 90.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Apenas usável 3 vezes por batalha, com cooldawn de 2 turnos.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 15.000 de dano.\n➤ [👂] - Adversários com audição apurada tomam +10.000 de dano pelo estrondo causado.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "som4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Meigen Sōsō](https://tenor.com/view/%EB%AA%85%ED%98%84%EC%A3%BC%EC%A3%BC-gif-7209614121627445163)\" — Respiração do Som, 5ª Forma.\nㅤ\n➤ [📖] - O usuário segura a corrente de suas espadas gêmeas e então rotaciona as lâminas em altíssima velocidade enquanto avança. O giro das lâminas permite cortes contínuos enquanto ainda estiver em movimento.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [🎲] - Usuário deverá usar um roll 20 para saber quantas bombas conseguiu lançar. Cada bomba causará +5.000 de dano adicional.\n➤ [👂] - Adversários com audição apurada tomam +15.000 de dano pelo estrondo causado.\n➤ [💨] - Usuário gastou 90.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Caso caia roll de 10 ou acima, acertará 2 adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡] - Usuário bloqueou todos os ataques adversários.\n➤ [💨] - Usuário gastou 30.000 de fôlego.\n➤ [📌] - Usável 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

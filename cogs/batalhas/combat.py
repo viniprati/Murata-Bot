@@ -1,0 +1,191 @@
+"""Regras de combate sem chamadas à API do Discord."""
+
+import random
+import re
+
+from cogs.tecnicas.catalog import TECHNIQUES, check_access
+from config import ONI
+from game import STATUS_ROLES, GameError, load_data, normalize
+
+FIGHT = load_data("luta")
+MOVES = load_data("golpes_luta")
+
+
+def level(roles, key):
+    return max((i for i, role in enumerate(STATUS_ROLES[key], 1) if int(role) in roles), default=0)
+
+
+def start_fight(player, roles, enemy):
+    if enemy not in FIGHT["enemies"]:
+        raise GameError("Escolha oni1, oni2, oni3, oni4, oni5, oni6 ou oni8.")
+    if min(player["Vida"], player["Velocidade"]) <= 0:
+        raise GameError("Peça a um registrador para preencher Vida e Velocidade antes de lutar.")
+    if ONI in roles:
+        resource = "Energia"
+        recovery = max((FIGHT["recovery"].get(str(r), 70) for r in roles), default=70)
+    else:
+        resource = "Fôlego"
+        control = level(roles, "controle")
+        recovery = (80 + 20 * min(control, 3)) * (2 if control >= 4 else 1)
+    return {
+        "enemy": enemy,
+        "hp": player["Vida"],
+        "maximum": player["Vida"],
+        "enemy_hp": FIGHT["enemies"][enemy]["hp"],
+        "turn": 1,
+        "attack": player["Velocidade"],
+        "resource": resource,
+        "pool": player[resource],
+        "capacity": player[resource],
+        "recovery": recovery,
+        "strength": max(0, level(roles, "forca") - 1) * 10,
+        "used": {},
+        "ready": {},
+        "log": "Um oni apareceu. Escolha sua ação.",
+        "end": "",
+    }
+
+
+def known_abilities(roles, skills):
+    names = [k for k, i in FIGHT["abilities"].items() if i in skills]
+    for key, role in FIGHT["roles"].items():
+        if int(role) in roles and (not key.startswith("marca-") or 20 in skills):
+            names.append(key)
+    return names
+
+
+def verify_move(state, name, uid, roles, moves=MOVES):
+    if name not in moves or name not in TECHNIQUES:
+        raise GameError("Golpe indisponível no modo automático. Consulte o botão Habilidades.")
+    move = moves[name]
+    check_access(TECHNIQUES[name], uid, roles)
+    if move["resource"] not in ("ambos", state["resource"]):
+        raise GameError("Esse golpe usa outro recurso.")
+    if state["pool"] < move["cost"]:
+        raise GameError(f"Você precisa de {move['cost']}K de {state['resource']}.")
+    if "uses" in move and state["used"].get(name, 0) >= move["uses"]:
+        raise GameError("O limite de usos desse golpe foi atingido.")
+    if state["ready"].get(name, 0) > state["turn"]:
+        raise GameError(f"Esse golpe volta na rodada {state['ready'][name]}.")
+    return move
+
+
+def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOVES):
+    if state["end"]:
+        raise GameError("A luta já terminou.")
+    if state["enemy_hp"] == 0:
+        if action != "finalizar":
+            raise GameError("O oni caiu. Finalize a luta.")
+        state.update(end="🏆 Missão cumprida", log="Você venceu a batalha!")
+        return
+    if action == "fugir":
+        state.update(end="🏃 Fuga", log="Você escapou da batalha.")
+        return
+    if action not in ("atacar", "defender", "desviar", "recuperar", "tecnica"):
+        raise GameError("Ação inválida para esta rodada.")
+    move = {}
+    power = state["attack"]
+    if action == "tecnica":
+        move = verify_move(state, technique, uid, roles, moves)
+        power = move["damage"] + state["strength"]
+        state["used"][technique] = state["used"].get(technique, 0) + 1
+        state["ready"][technique] = state["turn"] + move.get("cooldown", 0) + 1
+        state["pool"] -= move["cost"]
+    if action == "recuperar":
+        if state["pool"] == state["capacity"]:
+            raise GameError("Seu recurso já está no máximo.")
+        state["pool"] = min(state["capacity"], state["pool"] + state["recovery"])
+
+    choice, defense, reaction = dice or (random.randint(1, 10) for _ in range(3))
+    enemy_action = "atacar" if choice <= 6 else "defender" if choice <= 8 else "desviar"
+    damage = FIGHT["enemies"][state["enemy"]]["attack"] if choice <= 6 else 0
+    hit = 0
+    if action in ("atacar", "tecnica"):
+        hit = power
+        if enemy_action == "defender" and not move.get("unblockable"):
+            hit = 0 if defense >= 6 else (power + 1) // 2
+        if enemy_action == "desviar" and defense >= 7 and not move.get("unavoidable"):
+            hit = 0
+    elif action == "defender":
+        damage = 0 if reaction >= 6 else (damage + 1) // 2
+    elif action == "desviar" and damage and reaction >= 7:
+        damage = 0
+        hit = (power + 1) // 2
+    state["enemy_hp"] = max(0, state["enemy_hp"] - hit)
+    state["hp"] = max(0, state["hp"] - damage)
+    state["log"] = (
+        f"Você escolheu **{technique or action}** e o oni escolheu **{enemy_action}**. Dano causado **{hit}K** • recebido **{damage}K**."
+    )
+    if state["enemy_hp"] == 0:
+        state["hp"] = max(1, state["hp"])
+        state["log"] += " O oni caiu! Use **Decapitar** para finalizar."
+    elif state["hp"] == 0:
+        state["end"] = "☠️ Derrota"
+    else:
+        state["turn"] += 1
+
+
+def number(value, minimum=0, maximum=9999999):
+    if not re.fullmatch(r"[0-9]{1,7}", value) or not minimum <= int(value) <= maximum:
+        raise GameError(f"Use um inteiro entre {minimum} e {maximum}.")
+    return int(value)
+
+
+def add_fighter(state, name, maximum, hp):
+    fighters = state["fighters"]
+    if len(fighters) >= 6:
+        raise GameError("O painel já tem seis combatentes.")
+    if not name or len(name) > 60:
+        raise GameError("Informe o nome de um NPC ou uma menção.")
+    if any(f["name"] == name for f in fighters.values()):
+        raise GameError("Esse combatente já está no painel.")
+    slot = next(str(i) for i in range(1, 7) if str(i) not in fighters)
+    maximum = number(maximum, 1)
+    current = number(hp, 0, maximum) if hp else maximum
+    fighters[slot] = {"name": name, "hp": current, "maximum": maximum, "skills": {}}
+
+
+def update_pvp(state, action, values):
+    fighters = state["fighters"]
+    if action == "proximo":
+        state["turn"] += 1
+        for fighter in fighters.values():
+            for skill in fighter["skills"].values():
+                for field in ("cooldown", "active"):
+                    skill[field] = max(0, skill[field] - 1)
+        return
+    if action == "fim":
+        state["end"] = True
+        return
+    slot = values["slot"]
+    if slot not in fighters:
+        raise GameError("Escolha o número de um combatente da lista.")
+    fighter = fighters[slot]
+    if action == "remover":
+        del fighters[slot]
+    elif action == "vida":
+        change = values["change"]
+        if not re.fullmatch(r"[+-]?[0-9]{1,7}", change):
+            raise GameError("Use -30 para dano ou +30 para cura.")
+        delta = int(change) if change.startswith("+") else -abs(int(change))
+        fighter["hp"] = min(fighter["maximum"], max(0, fighter["hp"] + delta))
+    elif action == "habilidade":
+        name = normalize(values["name"])
+        if not re.fullmatch(r"[\w -]{1,24}", name):
+            raise GameError("Use até 24 letras, números, espaços ou traços no nome.")
+        skills = fighter["skills"]
+        current = skills.get(name, {})
+        if current.get("cooldown"):
+            raise GameError("A habilidade está em recarga.")
+        if name not in skills and len(skills) >= 10:
+            raise GameError("O painel comporta dez habilidades por combatente.")
+        limit = current.get("limit", number(values["uses"] or "0", maximum=999))
+        used = current.get("used", 0)
+        if limit and used >= limit:
+            raise GameError("Sem usos restantes.")
+        skills[name] = {
+            "limit": limit,
+            "used": used + 1,
+            "cooldown": number(values["cooldown"] or "0", maximum=9),
+            "active": number(values["active"] or "0", maximum=9),
+        }

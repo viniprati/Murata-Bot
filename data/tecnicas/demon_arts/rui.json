@@ -1,0 +1,94 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014650739064328223",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "rui1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ito Bashiri](https://tenor.com/bVbJ4.gif)\" — Manipulação de Fios.\nㅤ\n➤ [📖] - O usuário cria diversos fios cortantes da ponta de seus dedos e os balança para atingir seu adversário.\nㅤ\n➤ [❤️] - Adversário perde 15.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado. {Para cada fio que o acertar!}\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "rui2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kokushirō - Goku](https://media.discordapp.net/attachments/886736221747965982/903786759886876732/89bd8a131b554ed31b63d168fcc13d29e56db8b1r1-540-304_hq.gif?ex=669eea83&is=669d9903&hm=dd69383312797078e7088f940d2c4583a020e1d7d746217e8f11040148beaac7&)\" — Manipulação de Fios.\nㅤ\n➤ [📖] - O usuário criou diversos fios para ferir e tentar prender seu adversário.\nㅤ\n➤ [❤️] - Adversário perde 10.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 12 para saber quantos golpes conseguiu lançar.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [⛓️] - Adversário ficará preso por 1 turno caso seja atingido pelo golpe, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "rui3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ito no Shōheki](https://media.discordapp.net/attachments/886736221747965982/903786771370881024/130d94fd10bb92a6bec18e1f844efae6.gif?ex=669eea85&is=669d9905&hm=b58d2f46b37a6ee8cb18dba6244f349c2833c9810c0a2315930073658712543f&)\" — Manipulação de Fios.\nㅤ\n➤ [📖] - O usuário rapidamente cria teias gigantes que caem na direção do adversário.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 2 para saber quantos golpes conseguiu lançar.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "rui4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kokushirō](https://tenor.com/view/rui-kimetsu-no-yaiba-demon-slayer-blood-demon-art-anime-gif-17889022)\" — Manipulação de Fios.\nㅤ\n➤ [📖] - O usuário cria uma linha em formato de teia que completamente cerca o oponente para cortá-lo em pedaços.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 50.000 de dano.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🕷️] - É necessário usar \"-fios-vermelho\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "rui5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ayame Kago](https://tenor.com/view/rui-kimetsu-no-yaiba-demon-slayer-gif-22155198)\" — Manipulação de Fios.\nㅤ\n➤ [📖] - O usuário cria uma jaula esférica de fios que se fecha continuamente para partir o adversário em pedaços.\nㅤ\n➤ [❤️] - Adversário perde 10.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 15 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 55.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 550.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n➤ [🕷️] - É necessário usar \"-fios-vermelhos\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "rui6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kokushi Rinten](https://tenor.com/view/fight-anime-boy-manga-attack-gif-20556096)\" — Manipulação de Fios.\nㅤ\n➤ [📖] - O usuário cria uma rotação de fios que cortam o alvo em pedaços ao alcançá-lo.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 40.000 de dano.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 650.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🕷️] - É necessário usar \"-fios-vermelhos\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "rui7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Uchiami](https://tenor.com/view/rui-gif-20455709)\" — Manipulação de Fios.\nㅤ\n➤ [📖] - O usuário cria diversos fios cortantes por todo o caminho do oponente enquanto se distancia.\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [🩸] - Adversário perde 15.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➤ [🕷️] - É necessário usar \"-fios-vermelhos\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "rui8": {
+      "requires": [
+        {
+          "roles": [
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ],
+          "message": "Para utilizar a técnica, é necessário ser da família Ayaki e ter a kekkijutsu da manipulação de fios."
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kumo no Zetsubō](https://drunkenanimeblog.com/wp-content/uploads/2019/08/Demon-Slayer-ep20-1-6.png)\" — Manipulação de Fios.\nㅤ\n➤ [📖] - O usuário rapidamente decepa a própria cabeça voluntáriamente para se esquivar de um ataque do adversário.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário usando dos próprios fios para cortar a própria cabeça. Esta técnica pode ser usada para impedir ataques HK e \"-decapitar\".\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n➤ [🕷️] - Para utilizar a técnica, é necessário ser da família Ayaki e ter a kekkijutsu da manipulação de fios.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

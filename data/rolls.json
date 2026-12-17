@@ -1,0 +1,475 @@
+{
+  "rolls-iniciais": [
+    {
+      "weight": 1,
+      "title": "【🎲】 - Rolls Iniciais!",
+      "description": "**━━━━━━━━━━━━━━━━━━━━━━━━━━\nㅤ\n↳〘🧠〙 — ``!prodigio`` (2x)\n↳〘👃〙 — ``!sentido`` (3x)\n↳〘🧬〙 — ``!familia-humano`` | ``!familia-oni`` (3x)\n↳〘🎐〙 — ``!resp`` | ``!demon`` (3x)\n## Humanos:\n↳〘🔥〙 — ``!marca`` (1x)\n↳〘🩸〙 — ``!marechi`` (2x)\nㅤ\n〘``⚠️``〙 - É permitido usar os rolls pra ambas as raças e escolher a que mais gostar de acordo com o que cair.\n〘``📚``〙 - Confira o canal de <#1555696636074926232>!\nㅤ\n━━━━━━━━━━━━━━━━━━━━━━━━━**",
+      "color": "#6497EE",
+      "image": "https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/0/08/Manga_Slide.png",
+      "footer": "🌙 Night Vision — Rolls."
+    }
+  ],
+  "prodigio": [
+    {
+      "weight": 5,
+      "title": "**⋆ ˚₊‧ Um Prodígio Nasceu! ‧₊˚ ⋆**",
+      "description": "➜ {autor} despertou um talento raro com uma chance de 5%! Muito bem! 🍀",
+      "color": "#66a64f",
+      "image": "https://c.tenor.com/eDyPoVxbo2gAAAAd/tenor.gif",
+      "footer": "Sistemas Night Vision, Prodígios."
+    },
+    {
+      "weight": 11,
+      "title": "**⋆ ˚₊‧ Um Jovem Talentoso Nasceu. ‧₊˚ ⋆**",
+      "description": "➜ {autor} despertou um talento natural com uma chance de 10%! Muito bem! ✨️",
+      "color": "#f1c40f",
+      "image": "https://c.tenor.com/NXJaWuWnskgAAAAC/tenor.gif",
+      "footer": "Algo que chama a atenção. — Sistemas Night Vision, Prodígios."
+    },
+    {
+      "weight": 84,
+      "title": "**⋆ ˚₊‧ Uma pessoa comum. . . ‧₊˚ ⋆**",
+      "description": "➜ {autor} não possui nenhum talento natural... não foi dessa vez. 💤",
+      "color": "#641313",
+      "image": "https://c.tenor.com/YLmHiX2zyk0AAAAd/tenor.gif",
+      "footer": "Isso ainda não te impede de sonhar! — Sistemas Night Vision, Prodígios."
+    }
+  ],
+  "sentido": [
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `🦻` Sentido: Audição Apurada ✦══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ** ❰  `🧠` ❱ ⌑ Sentido Despertado!**\n\n**➫ Seu corpo desenvolveu a <@&1115076903523590185>!**\n\n> **Veja <#1555696705259839498> Para mais informações.**\n\n**╰═══════════✦ `⚔️`  Night Vision RP ✦═══════════╯**",
+      "color": "#F5D774",
+      "image": "https://c.tenor.com/QSVWbMmxQT8AAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `✋` Sentido: Tato Apurado ✦══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ** ❰  `🧠` ❱ ⌑ Sentido Despertado!**\n\n**➫ Seu corpo desenvolveu o <@&1115077430307196999>!**\n\n> **Veja <#1555696705259839498> Para mais informações.**\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#AA806A",
+      "image": "https://c.tenor.com/wMubv-f3fYoAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `👁️` Sentido: Visão Apurada ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ** ❰  `🧠` ❱ ⌑ Sentido Despertado!**\n\n**➫ Seu corpo desenvolveu a <@&1115076901770363011>!**\n\n> **Veja <#1555696705259839498> Para mais informações.**\n\n**╰════════════✦ `⚔️`  Night Vision RP ✦════════════╯**",
+      "color": "#BFA7BC",
+      "image": "https://c.tenor.com/WRo5g32OZ_0AAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `👃` Sentido: Olfato Apurado ✦══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}\n\n> ** ❰  `🧠` ❱ ⌑ Sentido Despertado!**\n\n**➫ Seu corpo desenvolveu o <@&1115076902294650962>!**\n\n> **Veja <#1555696705259839498> Para mais informações.**\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#E0A5A5",
+      "image": "https://c.tenor.com/qwV5FiMzU-EAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `👅` Sentido: Paladar Apurado ✦══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}\n\n> ** ❰  `🧠` ❱ ⌑ Sentido Despertado!**\n\n**➫ Seu corpo desenvolveu o <@&1115076903926247444>!**\n\n> **Veja <#1555696705259839498> Para mais informações.**\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#EA596E",
+      "image": "https://cdn.discordapp.com/attachments/979141953478348862/993312770399420416/tanjiro-kamado-genya-shinazugawa.gif?ex=69b2091b&is=69b0b79b&hm=ed400013632f57d719355bb858c03c4f7223eccc5a2f7c91c612e98160598d5b&"
+    },
+    {
+      "weight": 10,
+      "title": "**╭══════ ✦ `🗑️` Nenhum Sentido ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}\n\n**➫ O destino não revelou nenhum sentido especial desta vez**\n\n**╰═════════✦ `⚔️`  Night Vision RP ✦═════════╯**",
+      "image": "https://c.tenor.com/CLDk90SmNwEAAAAC/tenor.gif"
+    }
+  ],
+  "resp": [
+    {
+      "weight": 12,
+      "title": "**╭══════ ✦ `🗑️` Nenhuma Respiração ✦ ══════╮**",
+      "description": "** ➜ Mais sorte na próxima,** {autor}. . .\n\n**➫  Infelizmente não ganhou nenhuma respiração. . .**\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#1D1D21",
+      "image": "https://cdn.discordapp.com/attachments/886736221747965982/1477031128455184515/Genya_unable_to_cut_Hantengu27s_head.webp?ex=69a347ee&is=69a1f66e&hm=9968784c096f2e49519e2904e6497755c07df80dc67ea279f8a43e3fabdf52c4&"
+    },
+    {
+      "weight": 4,
+      "title": "**╭══════ ✦ `🌷` Respiração da Flor ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Comum__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-flor1\" — \"-flor5\", veja mais em ( !comandos-flor ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555722843176702012>\n\n**╰══════✦ `⚔️`  Night Vision RP ✦══════╯**",
+      "color": "#C54E71",
+      "image": "https://c.tenor.com/h8kvXLmjXFAAAAAC/tenor.gif"
+    },
+    {
+      "weight": 4,
+      "title": "**╭══════ ✦ `🔊` Respiração do Som ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Comum__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-som1\" — \"-som4\", veja mais em ( !comandos-som ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555722573617045565>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#15313E",
+      "image": "https://c.tenor.com/C1NxLF-Nrg8AAAAC/tenor.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `🦋` Respiração do Inseto ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Incomum__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-inseto1\" — \"-inseto6\", veja mais em ( !comandos-inseto ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555722295908237453>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#7962AD",
+      "image": "https://cdn.discordapp.com/attachments/1041443384339992596/1106734716788428910/ea7f7f28666dd9e3341b44f984c211f2.gif?ex=69b15b46&is=69b009c6&hm=eccc83d6386e8aa9a2c94c2f1223404cfada45c341f97b572fa7282938e201b9&"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `🐍` Respiração da Serpente ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Incomum__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-serpente1\" — \"-serpente5\", veja mais em ( !comandos-serpente ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555722089015672842>\n\n**╰═══════════✦ `⚔️`  Night Vision RP ✦═══════════╯**",
+      "color": "#78BFAB",
+      "image": "https://c.tenor.com/o3CyBRq4idUAAAAC/tenor.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `🐗` Respiração da Fera ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Incomum__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-fera1\" — \"-fera11\", veja mais em ( !comandos-fera ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555721787596218490>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#D0A477",
+      "image": "https://c.tenor.com/y3zBXxlUcJIAAAAC/tenor.gif"
+    },
+    {
+      "weight": 2,
+      "title": "**╭══════ ✦ `🔥` Respiração das Chamas ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Raro__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-chama1 — -chama5\", veja mais em ( !comandos-chamas ).**\n\n> ***❰ `🔥` ❱ ⌑ Técnica de Família***\n\n> Família <@&1014642768242552842> libera:*\n**➫ \"-chama9\".**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555721464102256770>\n\n**╰═══════════✦ `⚔️`  Night Vision RP ✦═══════════╯**",
+      "color": "#C14235",
+      "image": "https://c.tenor.com/z1P4ccPzl9MAAAAC/tenor.gif"
+    },
+    {
+      "weight": 2,
+      "title": "**╭══════ ✦ `🌊` Respiração da Água ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Raro__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-agua1\" — \"-agua10\", veja mais em ( !comandos-agua ).**\n\n> ***❰ `🔵` ❱ ⌑ Técnica de Família***\n\n> Família <@&1014644551752888372> libera:\n**➫ \"-agua11\".**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555721228738756689>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#223E88",
+      "image": "https://c.tenor.com/udph86W0h98AAAAC/tenor.gif"
+    },
+    {
+      "weight": 2,
+      "title": "**╭══════ ✦ `⚡` Respiração do Trovão ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Raro__***\n\n** ➜ Desbloqueado por:** {autor}\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-trovao1\" — \"-trovao4\", veja mais em ( !comandos-trovao )**\n\n> ***❰ `🌩️` ❱ ⌑ Técnica de Família***\n\n> Família <@&1014723187231170641> libera:\n**➫ \"-trovao7\".**\n\n> ***❰ `🌩️` ❱ ⌑ Híbrido***\n**➫  Caso possua a família <@&1083146904055058452>, sua respiração será substituída pela <@&1014644405686239323>! Veja mais em <#878679780134907924>.**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555720337235247114>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#F2CF59",
+      "image": "https://c.tenor.com/tQxAG_QLMVYAAAAC/tenor.gif"
+    },
+    {
+      "weight": 2,
+      "title": "**╭══════ ✦ `❤️` Respiração do Amor ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Raro__***\n\n** ➜ Desbloqueado por:** {autor}\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-amor1\" — \"-amor5\", veja mais em ( !comandos-amor ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555720970067771504>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#F5B0C3",
+      "image": "https://c.tenor.com/gBZaQYfCgd8AAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `🍃` Respiração do Vento ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Lendário__***\n\n** ➜ Desbloqueado por:** {autor}\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-vento1\" — \"-vento9\", veja mais em ( !comandos-vento ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555719961148919888>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#96F57B",
+      "image": "https://c.tenor.com/uPGoJumDh5cAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `🪨` Respiração da Pedra ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Lendário__***\n\n** ➜ Desbloqueado por:** {autor}\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ pedra1 — pedra5, veja mais em ( !comandos-pedra )**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555719683393458206>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#505050",
+      "image": "https://64.media.tumblr.com/178ffcea92d6f6ad6f44f14e62803188/e1806311d9dc3b33-10/s1280x1920/66102628e0b494b0d8209b8d7519cd89272457cd.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `☁️` Respiração da Névoa ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Lendário__***\n\n** ➜ Desbloqueado por:** {autor}\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-nevoa1\" — \"-nevoa6\", veja mais em ( !comandos-nevoa ).**\n\n> ***❰ `🌫️` ❱ ⌑ Técnica de Família***\n\n> Família <@&1014644040962158732> libera:*\n**➫ \"-nevoa7\"**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555719061265063946>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#505050",
+      "image": "https://c.tenor.com/fIEj9xXFvRcAAAAC/tenor.gif"
+    }
+  ],
+  "demon": [
+    {
+      "weight": 5,
+      "title": "**╭══════ ✦ `🗑️` Nenhuma Kekkijutsu ✦ ══════╮**",
+      "description": "** ➜ Mais sorte na próxima,** {autor}. . .\n\n**➫  Infelizmente não ganhou nenhuma demon art. . .**\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#1D1D21",
+      "image": "https://c.tenor.com/eIEg0paCNgMAAAAC/tenor.gif"
+    },
+    {
+      "weight": 4,
+      "title": "**╭══════ ✦ `🕳️` Kekkijutsu: Pântano ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Comum__***\n\n** ➜ Desbloqueado por:** {autor}\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-swamp1\" — \"-swamp7\", veja mais em ( !comandos-swamp ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#453364",
+      "image": "https://c.tenor.com/lahAewMkuYoAAAAC/tenor.gif"
+    },
+    {
+      "weight": 4,
+      "title": "**╭════ ✦ `📿` Kekkijutsu: Flechas Koketsu ✦ ════╮**",
+      "description": "> ***✰ °.• — __Raridade: Comum__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-yahaba1\" — \"-yahaba7\", veja mais em ( !comandos-yahaba )**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#EF8331",
+      "image": "https://c.tenor.com/Sq2F7l-bgycAAAAC/tenor.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `🎀` Kekkijutsu: Faixas Obi ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Incomum__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-daki1\" — \"-daki6\", veja mais em ( !comandos-daki ).**\n\n> ***❰ `🧬` ❱ ⌑ Técnica de Família***\n\n> Família <@&1082402874375557250> libera:*\n**➫ \"-daki7\".**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#B41749",
+      "image": "https://c.tenor.com/PKy6y1-itP0AAAAC/tenor.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭════ ✦ `🏐` Kekkijutsu: Hiasobi Temari ✦ ════╮**",
+      "description": "> ***✰ °.• — __Raridade: Incomum__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-susamaru1\" — \"-susamaru7\", veja mais em ( !comandos-susamaru ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#1B354A",
+      "image": "https://c.tenor.com/_ohqivgnlVUAAAAC/tenor.gif"
+    },
+    {
+      "weight": 2,
+      "title": "**╭══════ ✦ `🔪` Kekkijutsu: Hematocinese ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Raro__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ gyutaro1 — gyutaro5, veja mais em ( !comandos-gyutaro )**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#BC1E24",
+      "image": "https://c.tenor.com/vhqW_dkrtzcAAAAC/tenor.gif"
+    },
+    {
+      "weight": 2,
+      "title": "**╭══════ ✦ `🕸️` Kekkijutsu: Fios de Aço ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Raro__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-rui1\" — \"-rui7\" & \"-fios-vermelhos\", veja mais em ( !comandos-rui ).**\n\n> ***❰ `🕷️` ❱ ⌑ Técnica de Família***\n\n> *Família <@&1083109410240479313> libera:*\n**➫ \"-rui8\".**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#262E39",
+      "image": "https://64.media.tumblr.com/1a6425806413652c473b188e18fa69ec/6348179b4828097a-97/s540x810/a9b6b5db01b3bcafd4115f2b28f1dc122f07040f.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `🌸` Kekkijutsu: Sangue Explosivo ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Lendária!__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-nezuko1\" — \"-nezuko9\", veja mais em ( !comandos-nezuko ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#B16888",
+      "image": "https://c.tenor.com/9hBVzL3u1eQAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `🌒` Kekkijutsu: Umbracinese ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Lendária!__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-hairo1\" — \"-hairo10\", veja mais em ( !comandos-hairo ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#1A1A1A",
+      "image": "https://cdn.discordapp.com/attachments/1463540017409298526/1481413661758066838/image.png?ex=69b3397c&is=69b1e7fc&hm=e20b413b16cfb8fa941ffb8ee6fa3f7fe243e3db9e0c806b1a215712c61752f4&"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `🐟` Kekkijutsu: Vasos de Porcelana ✦ ══════╮**",
+      "description": "> ***✰ °.• — __Raridade: Lendário__***\n\n** ➜ Desbloqueado por:** {autor}!\n\n> *** ❰  `🗡️` ❱ ⌑ Técnicas***\n**➫ \"-gyokko1\" — \"-gyokko8\", veja mais em ( !comandos-gyokko ).**\n\n> ***❰  `📜` ❱ ⌑ Requerimentos:***\n<#1555696765083066430>\n\n**╰══════════✦ `⚔️`  Night Vision RP ✦══════════╯**",
+      "color": "#A5E0D3",
+      "image": "https://media.discordapp.net/attachments/873221988661989376/928301195708227674/legiao_bw3mZEYMvQC1.jpg-1.jpeg?ex=69b2d45c&is=69b182dc&hm=9b1fd4e52402fc21287dbf1bae6ef82df0b5efaed0cc46e6d3f871c0d0dbb608&"
+    }
+  ],
+  "familia-humano": [
+    {
+      "weight": 5,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Comum.__***\n\n> ** ❰ `⚒️` ❱ ⌑ `Haganezuka`**\n\n*__➫ • Conhecido por sua personalidade explosiva e obsessão com perfeição. Dedicado à arte do nichirin, ele leva seu ofício tão a sério que ignora ameaças, ferimentos e até demônios, desde que possa criar a lâmina ideal.__*\n\n> **➜ «`❤️`» ** = 40.000\n> **➜ «`⚡`» ** = 30.000\n> **➜ «`💨`» ** = 30.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ O tempo para reparar ou obter sua nichirin será cortado pela metade.**\n\n**✑ O roll necessário para um oni danificar sua nichirin é aumentado em 2.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#A5E0D3",
+      "image": "https://c.tenor.com/lOz5WkVEKQcAAAAC/tenor.gif"
+    },
+    {
+      "weight": 5,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Comum.__***\n\n> ** ❰ `🌺` ❱ ⌑ `Tsuyuri`**\n\n*__➫ • Kanao Tsuyuri é uma espadachim silenciosa e habilidosa da Demon Slayer Corps. Treinada pelas irmãs Kocho, ela se destaca por sua precisão, agilidade e calma em combate, mesmo carregando traumas do passado.__*\n\n> **➜ «`❤️`» ** = 40.000\n> **➜ «`⚡`» ** = 50.000\n> **➜ «`💨`» ** = 40.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Obtem a <@&1115076901770363011>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#C54E71",
+      "image": "https://c.tenor.com/Pl4HIxb8aNgAAAAC/tenor.gif"
+    },
+    {
+      "weight": 5,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Comum.__***\n\n> ** ❰ `🌾` ❱ ⌑ `Inadama`**\n\n*__➫ • Apresentado como um antigo discípulo de um Ex-Pilar do Trovão, Kaigaku se tornou um demônio após sucumbir ao desespero e à inveja, buscando poder a qualquer custo.__*\n\n> **➜ «`❤️`» ** = 50.000\n> **➜ «`⚡`» ** = 45.000\n> **➜ «`💨`» ** = 60.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Reduz pela metade o tempo de aprendizagem para a <@&1014644686134181898>.**\n\n**✑ Ganha inicialmente um up de reflexo, não podendo este alcançar os <@&1115074146846658631>.**\n\n**✑ Ao se tornar um <@&1115072994411298946>, ganhará a <@&1014644405686239323>, mais informações em <#1555696717721247794>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#242425",
+      "image": "https://c.tenor.com/tQxAG_QLMVYAAAAC/tenor.gif"
+    },
+    {
+      "weight": 4,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Incomum.__***\n\n> ** ❰ `🦋` ❱ ⌑ `Kocho`**\n\n*__➫ • Shinobu Kocho é a Hashira dos Insetos, conhecida por sua aparência serena e letalidade precisa. Incapaz de decapitar demônios com força bruta, ela usa venenos especiais para eliminá-los, combinando graça, inteligência e uma fúria contida sob seu sorriso calmo.__*\n\n> **➜ «`❤️`» ** = 45.000\n> **➜ «`⚡`» ** = 80.000\n> **➜ «`💨`» ** = 50.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Reduz pela metade o tempo de aprendizagem para a <@&1014645129673457724>. Caso não tenha a conseguido no roll inicial, pode tentar obtê-la através de um choose: `+choose Inseto, Não, Não`.**\n\n**✑ Ganha inicialmente um up de reflexo, não podendo este alcançar os <@&1115074146846658631>. Além disto, 2 rolls de prodígio.**\n\n**✑ No level 15, torna-se capaz de aprender as <@&1115084734607917086>, fazendo o treinamento descrito em <#1555696726562709597>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#7962AD",
+      "image": "https://c.tenor.com/IK51_P49dK0AAAAC/tenor.gif"
+    },
+    {
+      "weight": 4,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Incomum.__***\n\n> ** ❰ `🐍` ❱ ⌑ `Iguro`**\n\n*__➫ • Obanai Iguro é o Hashira da Serpente, conhecido por seus movimentos imprevisíveis e lealdade inabalável ao Corpo de Caçadores. Reservado e rigoroso, combate com precisão ofídica ao lado de sua fiel serpente Kaburamaru.__*\n\n> **➜ «`❤️`» ** = 40.000\n> **➜ «`⚡`» ** = 60.000\n> **➜ «`💨`» ** = 45.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Ganha a <@&1014714305045872690> caso não a tenha. Seu tempo de aprendizagem é reduzido pela metade.**\n\n**✑ Com essa família, o nível 40 e essa respiração ainda em posse, ganhará a Kaburamaru.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#78BFAB",
+      "image": "https://c.tenor.com/o3CyBRq4idUAAAAC/tenor.gif"
+    },
+    {
+      "weight": 4,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Incomum.__***\n\n> ** ❰ `🧊` ❱ ⌑ `Douma`**\n\n*__➫ • Visto pela primeira vez no arco do Distrito da Luz Vermelha, Douma é a Lua Superior Dois dos Doze Kizuki, conhecido por sua aparência serena e sorriso constante, que escondem sua natureza sádica e cruel..__*\n\n> **➜ «`❤️`» ** = 50.000\n> **➜ «`⚡`» ** = 45.000\n> **➜ «`💨`» ** = 40.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Caso seja transformado em oni, ganhará um up de regeneração, 50k em todos os status e poderá despertar seus olhos arco-iris sem a necessidade de um roll.**\n\n**✑ Ganha inicialmente um up de reflexo, não podendo este alcançar os <@&1115074146846658631>.**\n\n**✑ Ganhará a <@&882639615243194409>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#ABDACB",
+      "image": "https://c.tenor.com/eAl-BWjpww8AAAAC/tenor.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Raro!__***\n\n> ** ❰ `⚡` ❱ ⌑ `Agatsuma`**\n\n*__➫ • Zenitsu Agatsuma é um Caçador do Trovão, covarde por natureza, mas incrivelmente poderoso quando adormece. Apesar de seu medo constante, revela uma técnica veloz e letal, surpreendendo aliados e inimigos com sua verdadeira força.__*\n\n> **➜ «`❤️`» ** = 60.000\n> **➜ «`⚡`» ** = 80.000\n> **➜ «`💨`» ** = 60.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Ganha a <@&1014644686134181898> caso não a tenha. Seu tempo de aprendizagem é reduzido em 75%.**\n\n**✑ Se for um usuário da <@&1014644686134181898> e atingir o nível 15, poderá usar de \"-agatsuma\" e \"-trovao7\" caso tenha todas as formas desbloqueadas.**\n\n**✑ Ganhará a <@&1115076903523590185>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#F2CF59",
+      "image": "https://c.tenor.com/MNtqvOEE5Z0AAAAC/tenor.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Raro!__***\n\n> ** ❰ `🔥` ❱ ⌑ `Rengoku`**\n\n*__➫ • Kyojuro Rengoku, o Hashira Flamejante é conhecido por seu espírito vibrante, honra inabalável e poder devastador. Com um coração ardente e sorriso constante, ele enfrenta o mal com bravura até o fim.__*\n\n> **➜ «`❤️`» ** = 50.000\n> **➜ «`⚡`» ** = 60.000\n> **➜ «`💨`» ** = 70.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Ganha a <@&1014647922102653008> caso não a tenha. Seu tempo de aprendizagem é reduzido pela metade.**\n\n**✑ Ao alcançar o nível 15, poderá usar de \"-chama9\" caso tenha todas as formas desbloqueadas.**\n\n**✑ Obtém <@&1349808212404211713>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#C14235",
+      "image": "https://c.tenor.com/L-Iqwwtx0EsAAAAC/tenor.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Raro!__***\n\n> ** ❰ `🐮` ❱ ⌑ `Hashibira`**\n\n*__➫ • Visto pela primeira vez no arco da Mansão Tsuzumi, Inosuke Hashibira é um dos aliados de Tanjiro Kamado, conhecido por usar uma máscara de javali e por seu temperamento explosivo. Criado nas montanhas e guiado por seus instintos selvagens, esconde uma surpreendente sensibilidade por trás de sua agressividade e sede de combate.__*\n\n> **➜ «`❤️`» ** = 70.000\n> **➜ «`⚡`» ** = 75.000\n> **➜ «`💨`» ** = 65.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Ganha a <@&1014721009171050496> caso não a tenha. Seu tempo de aprendizagem é reduzido pela metade.**\n\n**✑ Ao alcançar o level 15, pode-se obter o <@&1115212849342591097>.**\n\n**✑ Ganhará a <@&882639615243194409>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#D0A477",
+      "image": "https://c.tenor.com/09ZOZmAJEPQAAAAC/tenor.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Raro!.__***\n\n> ** ❰ `👊` ❱ ⌑ `Soyama`**\n\n*__➫ • Hakuji, antes de se tornar o demônio Akaza, era um jovem marcado pela tragédia, mas com um forte senso de justiça. Lutador talentoso, buscava proteger os que amava, até que a perda e o desespero o levaram ao caminho sombrio da demonificação.__*\n\n> **➜ «`❤️`» ** = 65.000\n> **➜ «`⚡`» ** = 70.000\n> **➜ «`💨`» ** = 75.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 20.000 em golpes físicos, e de 10.000 em estilos de luta.**\n\n**✑ Ao alcançar o level 15, pode-se obter o <@&1115212846628872232>.**\n\n**✑ Em treinos de <#1555696695118004345>, a família Soyama terá redução no requisito em 3 níveis, bem como o tempo reduzido em 15%.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#3E5A7B",
+      "image": "https://c.tenor.com/eH8NQAO_VHEAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `💗` ❱ ⌑ `Kanroji`**\n\n*__➫ • Mitsuri Kanroji é a Pilar do Amor, conhecida por sua força sobre-humana e coração gentil. Apesar de seu jeito doce e emotivo, ela demonstra incrível coragem e poder em batalha, movida por um profundo desejo de proteger os outros.__*\n\n> **➜ «`❤️`» ** = 90.000\n> **➜ «`⚡`» ** = 70.000\n> **➜ «`💨`» ** = 80.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano nos ataques da <@&1014647836937293915>. Também a recebe automaticamente. Seu tempo de aprendizagem é reduzido em 75%.**\n\n**✑ Ganha inicialmente um up de força, não podendo este alcançar a <@&1115072852891287592>.**\n\n**✑ Utilize um \"+roll 1000\". Com 750 ou acima, obterá a Flexibilidade Avançada. Mais informações em <#1561545844589862923>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#F5B0C3",
+      "image": "https://c.tenor.com/WrCTYoH8C-kAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `⛩️` ❱ ⌑ `Uzui`**\n\n*__➫ • Tengen Uzui, o Hashira do Som, é um guerreiro extravagante e poderoso, conhecido por seu estilo único e técnicas explosivas. Com carisma e força implacável, ele protege seus companheiros com uma mistura de bravura e extravagância.__*\n\n> **➜ «`❤️`» ** = 80.000\n> **➜ «`⚡`» ** = 90.000\n> **➜ «`💨`» ** = 80.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano nos ataques da <@&1014641312252825681>. Também a recebe automaticamente. Seu tempo de aprendizagem é reduzido em 75%.**\n\n**✑ Poderá se tornar um <@&1317970820441571348> caso cumpra os requisitos de <#1561538384684388442>.\n\n**✑ Poderá obter da <@&1010183363983847556> e da <@&1115084736591843368>. Mais informações em <#1561538384684388442>.**\n\n**✑ Poderá obter o <@&1115073535447150672>, sendo necessário manter essa família.**\n\n**✑ Ganhará a <@&1115076903523590185>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#48487A",
+      "image": "https://c.tenor.com/Exi_TpZVtQsAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `🌊` ❱ ⌑ `Tomioka`**\n\n*__➫ • Giyu Tomioka, o Hashira da Água, é um espadachim calmo e reservado, conhecido por sua habilidade impecável e senso de justiça firme. Sua determinação silenciosa o torna um protetor incansável contra os demônios.__*\n\n> **➜ «`❤️`» ** = 90.000\n> **➜ «`⚡`» ** = 75.000\n> **➜ «`💨`» ** = 85.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano nos ataques da <@&1014642555020906516>. Também a recebe automaticamente. Seu tempo de aprendizagem é reduzido em 75%.**\n\n**✑ Ao alcançar o nível 25, poderá usar de \"-agua11\" caso tenha todas as formas desbloqueadas. Ainda é necessário treinar para obtê-la.**\n\n**✑ Em treinos de <#1555696696481153057>, a família Tomioka terá redução no requisito de 5 níveis, bem como o tempo reduzido em 15%.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#223E88",
+      "image": "https://c.tenor.com/oIAd61VnB7wAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `🌫️` ❱ ⌑ `Tokito`**\n\n*__➫ • Muichiro Tokito, o jovem Hashira da Névoa, é um prodígio reservado e indiferente, cuja habilidade com a espada é surpreendentemente poderosa. Apesar da sua aparência distante, carrega um passado doloroso que molda sua determinação.__*\n\n> **➜ «`❤️`» ** = 70.000\n> **➜ «`⚡`» ** = 65.000\n> **➜ «`💨`» ** = 95.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano nos ataques da <@&1014647828515131535>. Também a recebe automaticamente. Seu tempo de aprendizagem é reduzido em 75%.**\n\n**✑ Caso tenha a <@&1014647828515131535> poderá usar de \"-nevoa7\" caso tenha todas as formas desbloqueadas. Ainda é necessário treinar para obtê-la.**\n\n**✑ Ganha inicialmente um up de reflexo, não podendo este alcançar os <@&1115074146846658631>.**\n\n**✑ Ganhará 3 rolls de prodígio.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#4F848E",
+      "image": "https://c.tenor.com/X3aHTD8G1kEAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `⛰️` ❱ ⌑ `Himejima`**\n\n*__➫ • Gyomei Himejima, o Hashira da Rocha, é o mais forte e gentil dos caçadores. Guiado por sua fé e compaixão, ele luta com força imensa e sabedoria profunda, protegendo seus companheiros com um coração puro.__*\n\n> **➜ «`❤️`» ** = 90.000\n> **➜ «`⚡`» ** = 55.000\n> **➜ «`💨`» ** = 85.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano nos ataques da <@&1014643667857846343>. Também a recebe automaticamente. Seu tempo de aprendizagem é reduzido em 75%.**\n\n**✑ Em treinos de <#1555696695118004345>, a família Himejima terá redução no requisito em 5 níveis, bem como o tempo reduzido em 25%.**\n\n**✑ Utilize o choose \"+choose cegueira, não, não, não\". Caso nasça cego, utilize \"+choose nada, 1 olho, ambos, nada\". Se nascer completamente cego, todos os seus outros 4 sentidos se tornam apurados, mas apenas um pode ser aprimorado.**\n\n**✑ Poderá atingir um <@&1115074821110386688> caso cumpra os requisitos de <#1561538384684388442>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#505050",
+      "image": "https://c.tenor.com/QVPI0YkGf9IAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `😈` ❱ ⌑ `Shinazugawa`**\n\n*__➫ • Sanemi Shinazugawa, o Hashira do Vento, é impetuoso, feroz e movido por um ódio profundo contra os demônios. Por trás de sua agressividade, esconde uma dor silenciosa e um forte senso de proteção pelos que ama.__*\n\n> **➜ «`❤️`» ** = 90.000\n> **➜ «`⚡`» ** = 80.000\n> **➜ «`💨`» ** = 90.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano em golpes físicos e nos ataques da <@&1014646290585497630>. Também a recebe automaticamente. Seu tempo de aprendizagem é reduzido em 75%.**\n\n**✑ Utilize um \"+roll 1000\". Com 700 ou acima, obterá a Digestão Especial e o <@&1115076903926247444>. Mais informações em <#1561538384684388442>.**\n\n**✑ Ganhará 3 rolls de Sangue Marechi, habilidade que é potencializada por essa família, assim como descrito em <#1561538384684388442>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696708753694860>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#57495D",
+      "image": "https://c.tenor.com/J55bWLK05Q8AAAAC/tenor.gif"
+    }
+  ],
+  "familia-oni": [
+    {
+      "weight": 5,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Comum__***\n\n> ** ❰ `🌳` ❱ ⌑ `Numa`**\n\n*__➫ • Visto pela primeira vez durante a primeira missão de Tanjiro, o Demônio do Pântano possuía a habilidade única de se dividir em múltiplos corpos e se mover livremente por um domínio pantanoso, permitindo ataques furtivos e sequestros rápidos.__*\n\n> **➜ «`❤️`» ** = 30.000\n> **➜ «`⚡`» ** = 35.000\n> **➜ «`🌀`» ** = 45.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Torna-se capaz de usar todas as técnicas da <@&1031348447946743888> imediatamente, pulando seus requisitos.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#49396E",
+      "image": "https://media.discordapp.net/attachments/1287825884459307144/1419456231239585902/1000.png?ex=68d324a1&is=68d1d321&hm=8d3aaf0c0596aa2966b503f71392424996b6184af908763b1028ac93a79cdcd2&=&format=webp&quality=lossless&width=822&height=463"
+    },
+    {
+      "weight": 5,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Comum.__***\n\n> ** ❰ `🏐` ❱ ⌑ `Maru`**\n\n*__➫ • Vista pela primeira vez em Asakusa ao lado de Yahaba, Susamaru era uma demônio feroz que lutava utilizando temari — bolas de jogo tradicional japonês — que lançava com força e precisão destrutivas.__*\n\n> **➜ «`❤️`» ** = 35.000\n> **➜ «`⚡`» ** = 50.000\n> **➜ «`🌀`» ** = 45.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Torna-se capaz de usar todas as técnicas da <@&1014652161650610297> imediatamente, pulando seus requisitos.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#99A2A1",
+      "image": "https://c.tenor.com/_ohqivgnlVUAAAAC/tenor.gif"
+    },
+    {
+      "weight": 5,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Comum.__***\n\n> ** ❰ `🔺` ❱ ⌑ `Yahaba`**\n\n*__➫ • Visto pela primeira vez em Asakusa ao lado de Susamaru, Yahaba era um demônio que utilizava olhos com setas nas palmas das mãos para manipular a direção e o movimento de objetos e inimigos à distância.__*\n\n> **➜ «`❤️`» ** = 40.000\n> **➜ «`⚡`» ** = 40.000\n> **➜ «`🌀`» ** = 40.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Torna-se capaz de usar todas as técnicas da <@&1014652258560000131> imediatamente, pulando seus requisitos.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#7B0101",
+      "image": "https://c.tenor.com/Sq2F7l-bgycAAAAC/tenor.gif"
+    },
+    {
+      "weight": 4,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Incomum.__***\n\n> ** ❰ `👻` ❱ ⌑ `Tamio`**\n\n*__➫ • Visto pela primeira vez como subordinado direto de Muzan Kibutsuji, Enmu era a Lua Inferior Um e o principal antagonista do arco do Trem Infinito.__*\n\n> **➜ «`❤️`» ** = 40.000\n> **➜ «`⚡`» ** = 45.000\n> **➜ «`🌀`» ** = 35.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Em treinos de <#1555696696481153057> e <#926520181679853569>, a família Tamio terá redução no requisito de 2 níveis.**\n\n**✑ Obtém <@&1349808212404211713>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#7B0101",
+      "image": "https://c.tenor.com/3v_YrHeyVKkAAAAC/tenor.gif"
+    },
+    {
+      "weight": 4,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Incomum.__***\n\n> ** ❰ `🌑` ❱ ⌑ `Hairo`**\n\n*__➫ • Visto pela primeira vez em Rengoku: Gaiden, Hairō era um ex-samurai que, após cair na escuridão, ascendeu à posição de Lua Inferior Dois.__*\n\n> **➜ «`❤️`» ** = 45.000\n> **➜ «`⚡`» ** = 45.000\n> **➜ «`🌀`» ** = 45.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Caso possua a <@&1032072279129067562>, ganhará um usável extra em \"-hairo6\" e \"-hairo9\".**\n\n**✑ O requisito mínimo de HP para ativar \"-hairo5\" aumentará em 10%.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#A1A1A1",
+      "image": "https://preview.redd.it/do-you-think-we-can-see-hairo-former-lower-moon-2-in-season-v0-14kukbuq4glc1.jpg?width=800&format=pjpg&auto=webp&s=4d96e25f074a297645a7110238df15d01f26633f"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Raro!__***\n\n> ** ❰ `🕷️` ❱ ⌑ `Ayaki`**\n\n*__➫ • Visto pela primeira vez na Montanha Natagumo, Rui Ayaki era um dos Doze Kizuki, ocupando a posição de Lua Inferior Cinco. Com aparência frágil e comportamento infantil, ele escondia um poder brutal, manipulando fios cortantes com extrema precisão e crueldade.__*\n\n> **➜ «`❤️`» ** = 70.000\n> **➜ «`⚡`» ** = 65.000\n> **➜ «`🌀`» ** = 70.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Obtém um up de regeneração.**\n\n**✑ Caso tenha a <@&1014650739064328223> poderá usar de \"-rui8\" caso tenha todas as formas desbloqueadas.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#647783",
+      "image": "https://media.tenor.com/OAnF4c-Pfr8AAAAC/kimetsu-no-yaiba-kny.gif"
+    },
+    {
+      "weight": 3,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Raro!__***\n\n> ** ❰ `🐮` ❱ ⌑ `Hashibira`**\n\n*__➫ • Visto pela primeira vez no arco da Mansão Tsuzumi, Inosuke Hashibira é um dos aliados de Tanjiro Kamado, conhecido por usar uma máscara de javali e por seu temperamento explosivo. Criado nas montanhas e guiado por seus instintos selvagens, esconde uma surpreendente sensibilidade por trás de sua agressividade e sede de combate.__*\n\n> **➜ «`❤️`» ** = 70.000\n> **➜ «`⚡`» ** = 75.000\n> **➜ «`💨`» ** = 65.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Utilize um \"+roll 1000\". Com 750 ou acima, obterá a Flexibilidade Avançada. Mais informações em <#1561545844589862923>.**\n\n**✑ Ao alcançar o level 15, pode-se obter o <@&1115212849342591097>.**\n\n**✑ Ganhará a <@&882639615243194409>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#D0A477",
+      "image": "https://c.tenor.com/09ZOZmAJEPQAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `🧊` ❱ ⌑ `Douma`**\n\n*__➫ • Visto pela primeira vez no arco do Distrito da Luz Vermelha, Douma é a Lua Superior Dois dos Doze Kizuki, conhecido por sua aparência serena e sorriso constante, que escondem sua natureza sádica e cruel.__*\n\n> **➜ «`❤️`» ** = 90.000\n> **➜ «`⚡`» ** = 70.000\n> **➜ «`🌀`» ** = 80.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano nos ataques da <@&1014651149183357020>.**\n\n**✑ No nível 35, utilize um \"+roll 1000\". Com 750 ou acima, obterá os Olhos Arco-Íris. Mais informações em <#1561541158688137277>.**\n\n**✑ Obtém <@&882639615243194409>.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#ABDACB",
+      "image": "https://c.tenor.com/klOFR0UsOUYAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `🍂` ❱ ⌑ `Kanji`**\n\n*__➫ • Introduzido no arco da Vila dos Ferreiros, Hantengu é o demônio que ocupa a posição de Lua Superior Quatro, conhecido por sua habilidade incomum de fragmentar sua alma em várias entidades distintas.__*\n\n> **➜ «`❤️`» ** = 80.000\n> **➜ «`⚡`» ** = 85.000\n> **➜ «`🌀`» ** = 90.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano nos ataques da <@&1014649625707298847>.**\n\n**✑ Utilize um \"+roll 1000\". Com 750 ou acima, você poderá obter a Ocultação de Presença. Mais informações em <#1561541158688137277>.**\n\n**✑ Obtém um up de regeneração.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#5A1D29",
+      "image": "https://c.tenor.com/6v2LcLiGb34AAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `👊` ❱ ⌑ `Soyama`**\n\n*__➫ • Visto pela primeira vez no trem infinito, Akaza possuía destreza excepcional em combate corpo a corpo e artes marciais, tanto como humano quanto como demônio.__*\n\n> **➜ «`❤️`» ** = 65.000\n> **➜ «`⚡`» ** = 70.000\n> **➜ «`🌀`» ** = 75.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Buff de 10.000 de dano nos ataques da <@&1014651158150783039>.**\n\n**✑ Utilize um \"+roll 1000\". Com 750 ou acima, você torna-se apto a elevar ainda mais o seu Espírito de Luta. Mais informações em <#1561541158688137277>.**\n\n**✑ Ao alcançar o level 15, pode-se obter o <@&1115212846628872232>, sendo necessário manter essa família.**\n\n**✑ Em treinos de <#978611155398451231>, a família Soyama terá redução no requisito em 5 níveis.\n\n**✑ Obtém +1 \"nível de força\".**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#5A1D29",
+      "image": "https://c.tenor.com/v99PweTjqtgAAAAC/tenor.gif"
+    },
+    {
+      "weight": 1,
+      "title": "**╭══════ ✦ `⚔️` Night Vision ✦ ══════╮**",
+      "description": "** ➜ Desbloqueado por:** {autor}!\n\n> ***✰ °.• — __Raridade: Lendário!!__***\n\n> ** ❰ `🎻` ❱ ⌑ `Otakawa`**\n\n*__➫ • Conhecida por sua presença enigmática e controle absoluto sobre a Fortaleza Infinita, Nakime possuía a habilidade singular de manipular o espaço ao tocar seu biwa, alterando instantaneamente a estrutura do castelo e transportando aliados ou inimigos através de seus corredores intermináveis. Sua percepção ampliada e domínio dimensional faziam dela uma peça indispensável entre as Luas Superiores, capaz de vigiar e controlar o campo de batalha à distância.__*\n\n> **➜ «`❤️`» ** = 50.000\n> **➜ «`⚡`» ** = 120.000\n> **➜ «`🌀`» ** = 80.000\n\n> **❰ `🧬` ❱ ⌑ Benefícios:**\n\n**✑ Em treinos de ⁠<#1555696696481153057>, a família Otakawa terá redução no requisito em 7 níveis.**\n\n**✑ Obtém <@&1349808212404211713>. Com um +roll 1000, é substituído por <@&1014637833409024081> com um resultado de 800 ou acima.**\n\n> **❰  `📜` ❱ ⌑ Mais em:**\n<#1555696750138892298>\n\n**╰════════ ✦ `⚔️`  Night Vision ✦ ════════╯**",
+      "color": "#EA81DB",
+      "image": "https://media.tenor.com/M_k9Is-0_P8AAAAC/nakime.gif"
+    }
+  ],
+  "marca": [
+    {
+      "weight": 3,
+      "title": "> ⸻  ⚫   ’ *A Marca de Nascença ressoou em você!*",
+      "description": "> ' *{autor} foi agraciado pelo mundo e nasceu com a Marca de Nascença!*",
+      "color": "ef1414",
+      "image": "https://cdn.discordapp.com/attachments/1483584376108220679/1561047168620437584/89f65b9b23d12c7fd48780892a92d56a.jpg?ex=6ad4edf7&is=6ad39c77&hm=eb8c40d8622e6c708ce85816645ac4e8f71c96eabfa3db29f7e697579ee81dc7&",
+      "footer": "A probabilidade de nascer com a Marca Nascença é de 3%!"
+    },
+    {
+      "weight": 97,
+      "title": "> ⸻  ⚫   ’ *Tentou nascer com a Marca Nascença e...*",
+      "description": "> ' *{autor}, Infelizmente, você não nasceu abençoado com a marca.*",
+      "color": "ef1414",
+      "image": "https://cdn.discordapp.com/attachments/1483584376108220679/1561051801669603338/a4f9811e1355d0154d5bed2ed619798d.jpg?ex=6ad4f248&is=6ad3a0c8&hm=5a84d416caddd65c6448549ef86feb721d3ce6283c1c4b63152dc0f3290126ec&",
+      "footer": "A probabilidade de nascer com a Marca Nascença é de 3%!"
+    }
+  ],
+  "marechi": [
+    {
+      "weight": 10,
+      "title": "> ⸻  🩸   ’ *Nasceu com o Sangue Marechi*",
+      "description": "> ' *{autor} nasceu com o Sangue raro!*",
+      "color": "20ff00",
+      "image": "https://c.tenor.com/0UP3Cq8E7BsAAAAd/tenor.gif",
+      "footer": "A probabilidade de nascer com o Sangue Marechi é de 10%!"
+    },
+    {
+      "weight": 90,
+      "title": "> ⸻  ⚫   ’ *Não conseguiu o Sangue raro.*",
+      "description": "> ' *{autor} Seu sangue é um sangue comum.*",
+      "color": "20ff00",
+      "image": "https://cdn.discordapp.com/attachments/1555696551416832020/1563586972788985886/bf3d1885040bda5f8e95dc08cb97bfda.gif?ex=6ade2b58&is=6adcd9d8&hm=ed58e878aa9243fba55a5a9d75eff73a11a952f062c3b12a2cbd77a3c60de841&",
+      "footer": "A probabilidade de nascer com o Sangue Marechi é de 10%!"
+    }
+  ]
+}

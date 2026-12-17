@@ -1,0 +1,439 @@
+{
+  "commands": {
+    "regenerar1": {
+      "requires": [
+        {
+          "roles": [
+            "1115072847258333227",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Regenerou](https://tenor.com/view/akaza-lick-akaza-demon-slayer-kimetsu-no-yaiba-rengoku-vs-akaza-gif-23710644) parte dos danos feitos ao seu corpo.\nㅤ\n➤ [❤️] - Usuário ganha +15.000 de HP.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "regenerar2": {
+      "requires": [
+        {
+          "roles": [
+            "1115071654155014215",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Regenerou](https://tenor.com/view/regeneration-temple-oni-tanjiro-demon-slayer-gif-24466612) parte dos danos feitos ao seu corpo, agora, mais rapidamente.\nㅤ\n➤ [❤️] - Usuário ganha +20.000 de HP.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "regenerar3": {
+      "requires": [
+        {
+          "roles": [
+            "1115071652699578449",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Regenerou](https://tenor.com/view/doumal2-gif-14091445145143788412) parte dos danos feitos ao seu corpo, agora, com grande precisão e velocidade.\nㅤ\n➤ [❤️] - Usuário ganha +25.000 de HP.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "regenerar-inferior": {
+      "requires": [
+        {
+          "roles": [
+            "1014652407059320842",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Regenerou danos em seu corpo, usando da regeneração mais [elevada](https://tenor.com/view/enmu-demon-slayer-gif-24653149) de uma lua inferior.\nㅤ\n➤ [❤️] - Usuário ganha +30.000 de HP.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "regenerar-kizuki1": {
+      "requires": [
+        {
+          "roles": [
+            "1003013955335225476",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Regenerou danos em seu corpo rapidamente, ao nível de uma [lua superior](https://cdn.discordapp.com/attachments/979141953478348862/1208915169619611648/Daki_regrowing_her_severed_foot.gif?ex=66b4007c&is=66b2aefc&hm=95d778c04483731c5c1e86e1eba6eaa8103a9c58234368d19fb8fb6a7e7d2b58&) ainda de baixo calibre.\nㅤ\n➤ [❤️] - Usuário ganha +40.000 de HP.\n➤ [🛡️] - Com este nível de regeneração, o usuário poderá ter até 15.000 de resistência.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "regenerar-kizuki2": {
+      "requires": [
+        {
+          "roles": [
+            "1003013955335225476",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Regenerou danos em seu corpo rapidamente, ao nível de uma lua superior de [altíssimo nível.](https://media.discordapp.net/attachments/979141953478348862/1208915542014951494/Akaza_regrowing_his_arms.gif?ex=66b400d5&is=66b2af55&hm=2aed037f0c68e2afcadb4e8d3763e4cc266c77c5c6060fae56a384d93e9ee465&)\nㅤ\n➤ [❤️] - Usuário ganha +45.000 de HP.\n➤ [🛡️] - Com este nível de regeneração, o usuário poderá ter até 10.000 de resistência.\n➤ [🩹] - Neste nível, o usuário não receberá danos por sangramento.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "regenerar-muzan": {
+      "requires": [
+        {
+          "roles": [
+            "1115080264704598076",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou a regeneração [absoluta](https://tenor.com/view/regeneration-extreme-healing-factor-healing-skull-muscles-gif-13240951989574525483) do rei demônio.\nㅤ\n➤ [❤️] - Usuário ganha +70.000 de HP.\n➤ [⭐] - Nenhum efeito, habilidade ou modo, poderá reduzir esta regeneração.\n➤ [🛡️] - Ataques HK e \"-decapitar\" não farão efeito contra o usuário.\n➤ [🩹] - Neste nível, o usuário não receberá danos por sangramento.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "regenerar-traidor": {
+      "requires": [
+        {
+          "roles": [
+            "1064919111307640872",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou a regeneração superior de um [oni traidor.](https://tenor.com/view/nezuko-regeneration-gif-25739986)\nㅤ\n➤ [❤️] - Usuário ganha +35.000 de HP.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doar-sangue": {
+      "requires": [
+        {
+          "roles": [
+            "1115080264704598076",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Deu uma parte do próprio sangue para um humano ou oni.\nㅤ\n➤ [⭐] - Este comando pode ser utilizado tanto para fortalecer um Oni quanto transformar um caçador em __Oni / Híbrido__.\n➤ [⭐] - O Kibutsuji [não tem](https://tenor.com/view/muzanhesperus-muzan-hesperus-hesperusmuzan-gif-19335989) um limite determinado para doação de sangue! Mas, caso ultrapasse os limites do sistema de <#971965989732384778> o oni ou caçador morrerá.\n➤ [🩸] - Cada porcentagem de sangue oferecerá 5.000 all status, {Ex: 1%: 5.000, 2%: 10.000...}.\n➤ [❗] - Este comando pode ser utilizado para __qualquer__ oni independente de sua posição na hierarquia.\n➤ [📌] - Usável apenas 1 vez por dia para cada oni.\nㅤ\n➤ [👑] - Apenas o Rei Demônio pode utilizar disto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sangue-inferior": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Deu uma parte de seu próprio sangue ao oni ou humano.\nㅤ\n➤ [⭐] - Este comando pode ser utilizado tanto para fortalecer um oni quanto transformar um caçador em Oni.\n➤ [🩸] - Cada porcentagem de sangue oferecerá 5.000 all status, {Ex: 1%: 5.000, 2%: 10.000...}.\n➤ [❗] - Pode-se dar até no máximo 30% de sangue por dia.\nㅤ\n➤ [😈] - Apenas a [Lua Inferior 1](https://tenor.com/view/rui-kimetsu-no-yaiba-demon-slayer-spider-demon-gif-21023904) pode utilizar disto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sangue-luas": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Deu o próprio sangue para [fortalecer seu aliado.](https://imgur.com/a/cRzv2rc)\nㅤ\n➤ [⭐] - Este comando pode ser utilizado tanto para fortalecer um Oni quanto transformar um caçador em Oni.\n➤ [🩸] - Cada porcentagem de sangue oferecerá 5.000 all status, {Ex: 1%: 5.000, 2%: 10.000...}.\n➤ [❗] - Este comando pode ser utilizado somente para fortalecer um Oni de até no máximo nível Lua Inferior. {A Lua Superior 1 poderá doar seu sangue para, no máximo, a Lua Superior 4}.\n➤ [❗] - A quantidade possível para a doação aumentará em 10% para cada rank superior, começando nos 50% com a Lua Superior 6. {Ex: LS5 = 60%, LS4 = 70%...}.\n➤ [📌] - Usável apenas 2 vezes por dia para cada oni.\nㅤ\n➤ [😈] - Apenas as Luas Superiores podem fazer o uso deste comando.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "kit-medico": {
+      "requires": [
+        {
+          "roles": [
+            "1115084734607917086",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou [Kit-Médico](https://tenor.com/view/shinobu-kocho-gif-24785242) para tratar de seus ferimentos\nㅤ\n➤ [❤️] - Usuário ganhou +80.000 de HP.\n➤ [⭐] - Após o uso disto, o usuário ganhará uma bandagem.\n➤ [❗] - O kit trata <#1025088618081030274> até no máximo nível médio. Após isto, será necessário ir até o <#1004900295425404950>.\n➤ [📌] - Usável apenas 1 vez em batalha. Após isto, o usuário precisará buscar outro kit no hospital.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "bandagem": {
+      "requires": [
+        {
+          "roles": [
+            "1289966644311101471",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Fez uma [bandagem](https://media.discordapp.net/attachments/886736221747965982/1352406953015509116/stark-sousou-no-frieren.gif?ex=67dde6a0&is=67dc9520&hm=aa0710247f78420ba1b7c032d439a8973819cdf6a0b05c314a16ff9187d6761b&=) em seus ferimentos.\nㅤ\n➤ [❤️] - Usuário ganhou +25.000 de HP.\n➤ [📌] - Usável apenas em seu turno de ataque, sem perdê-lo. Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "obter-sangue": {
+      "requires": [
+        {
+          "roles": [
+            "1115084733139918898",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Obteve](https://tenor.com/view/shinobu-kocho-gif-24785242) o sangue do inimigo!\nㅤ\n➤ [🩸] - Usuário extraiu o sangue da Lua Superior após decapitá-la ou tê-la enganado para lhe dar o sangue.\n➤ [❗] - Só é possível pegar o sangue de Luas Superiores.\n➤ [📌] - Após usar este comando, não será possível reutilizar o frasco. O tempo limite para extrair o sangue é de 5 minutos.\nㅤ\n➤ [❗] - É necessário ter um 〘💉〙• Frasquinho Vazio. Ele se tornará um 〘🧫〙Frasco Com Sangue.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "ponto": {
+      "requires": [
+        {
+          "roles": [
+            "1115084733538381884",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Costurou](https://media.discordapp.net/attachments/981973338836586546/983053969020575814/Screenshot_20220604-162343_Chrome.jpg?width=556&height=492) seus ferimentos abertos, interrompendo o sangramento.\nㅤ\n➤ [🩹] - Levará 10 minutos a mais para que o usuário venha a óbito caso esteja com lesão preocupante ou mortal. {<#1025088618081030274>}\n➤ [⭐] - A quantidade de turnos necessários para que o efeito da lesão atual entre em vigor são dobrados. {<#1025088618081030274>}\n➤ [📌] - Usável apenas em seu turno de ataque, e irá perdê-lo. Usável apenas 1 vez em batalha.\nㅤ\n➤ [❗] - É necessário ter inteligência acima da média para fazer uso deste comando. { <#926605039185829948>}\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "segurar-ferimentos": {
+      "requires": [
+        {
+          "roles": [
+            "1115067113103691777",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Conteve](https://cdn.discordapp.com/attachments/910564946511810592/1340525829092020296/5bettit9r6ub1.png?ex=67b2ad77&is=67b15bf7&hm=aee67f954361c5857ac15f67840599bd408c0d99b64f9d8f04ab912fb072a89c&) seus ferimentos por intermédio de sua respiração.\nㅤ\n➤ [🩹] - Levará 20 minutos a mais para que morra por lesão preocupante e 10 minutos a mais para que morra por lesão mortal. {<#1025088618081030274>}\n➤ [🏥] - Uma vez que utilize esse comando, a concentração total não reduzirá os tratamentos de lesão no pós-batalha.\n➤ [💥] - A partir de agora, todo o dano de sangramento ou veneno contra o usuário será cortado pela metade.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo. Usável apenas 1 vez em batalha. Não poderá ser usado após \"-digestão-especial\".\nㅤ\n➤ [❗] - É necessário ter a <#1048669003771555840> para fazer uso deste comando.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "kakushi": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Enviou seu corvo kasugai chamar um [kakushi!](https://media.discordapp.net/attachments/919665780289855508/1269513170972839976/eff4ac63-4b62-4b09-9859-a9003be373e9.png?ex=66b055c6&is=66af0446&hm=9fc73428debe93840cc65c846fefaa3e49df36f99e54cb11a966a8d9d2daa2a2&=&format=webp&quality=lossless&width=831&height=467)\nㅤ\n➤ [❗] - Após o uso deste comando, o kakushi demorará 10 minutos para chegar e outros 10 para sair do canal.\n➤ [⭐] - Após o kakushi chegar no canal, o tempo da lesão atual para de correr imediatamente.\n➤ [📌] - O usuário será levado até o <#1004900295425404950> e seguirá o tratamento de acordo com sua lesão. {<#1025088618081030274>}\nㅤ\n➤ [❗] - Usável somente uma vez, e apenas após o adversário for morto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "criar-anti-muzan1": {
+      "requires": [
+        {
+          "roles": [
+            "1014651270801391687",
+            "930999068623261696",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 3,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n➥ — {autor} - Conseguiu criar a droga de [conversão humana.](https://media.discordapp.net/attachments/970393479312191578/1005147392678572122/unknown.png)\nㅤ\n➤ [🧬] - Ao ser aplicada, reverte a transformação de um humano em oni.\n➤ [❗] - A chance de sucesso na criação é de 30%.\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 7,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n➥ — {autor} - [Não conseguiu](https://cdn.discordapp.com/attachments/970393479312191578/1005307644434722956/unknown.png) obter sucesso...\nㅤ\n➤ [❗] - A chance de sucesso na criação é de 30%. Ao tentar a fabricação com o oni medicinal, ganha-se mais uma chance.\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        }
+      ]
+    },
+    "criar-anti-muzan2": {
+      "requires": [
+        {
+          "roles": [
+            "1014651270801391687",
+            "930999068623261696",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 4,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n➥ — {autor} - Conseguiu criar a droga de [envelhecimento.](https://cdn.discordapp.com/attachments/970393479312191578/1009498653997670571/unknown.png)\nㅤ\n➤ [⏳] - Ao ser aplicado, os ataques do rei demônio terão seu dano reduzido em 35.000.\n➤ [❗] - A chance de sucesso na criação é de 40%.\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 6,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n➥ — {autor} - [Não conseguiu](https://cdn.discordapp.com/attachments/970393479312191578/1005307644434722956/unknown.png) obter sucesso...\nㅤ\n➤ [❗] - A chance de sucesso na criação é de 30%. Ao tentar a fabricação com o oni medicinal, ganha-se mais uma chance.\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        }
+      ]
+    },
+    "criar-anti-muzan3": {
+      "requires": [
+        {
+          "roles": [
+            "1014651270801391687",
+            "930999068623261696",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 4,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n➥ — {autor} - Conseguiu criar a droga de [divisão celular.](https://cdn.discordapp.com/attachments/970393479312191578/1005159207332479016/unknown.png)\nㅤ\n➤ [📉] - Ao ser aplicado, impede o uso do comando \"-auto-divisao\".\n➤ [❗] - A chance de sucesso na criação é de 40%.\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 6,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n➥ — {autor} - [Não conseguiu](https://cdn.discordapp.com/attachments/970393479312191578/1005307644434722956/unknown.png) obter sucesso...\nㅤ\n➤ [❗] - A chance de sucesso na criação é de 30%. Ao tentar a fabricação com o oni medicinal, ganha-se mais uma chance.\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        }
+      ]
+    },
+    "criar-anti-muzan4": {
+      "requires": [
+        {
+          "roles": [
+            "1014651270801391687",
+            "930999068623261696",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 2,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n➥ — {autor} - Conseguiu criar a droga de [destruição celular.](https://cdn.discordapp.com/attachments/970393479312191578/1009496819845316690/unknown.png)\nㅤ\n➤ [📉] - Ao ser aplicado, o rei demônio perderá metade de seus status. A aplicação desta droga exige a aplicação de todas as anteriores.\n➤ [❗] - A chance de sucesso na criação é de 20%.\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 8,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n➥ — {autor} - [Não conseguiu](https://cdn.discordapp.com/attachments/970393479312191578/1005307644434722956/unknown.png) obter sucesso...\nㅤ\n➤ [❗] - A chance de sucesso na criação é de 30%. Ao tentar a fabricação com o oni medicinal, ganha-se mais uma chance.\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        }
+      ]
+    },
+    "aplicar-anti-muzan": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Aplicou um [anti-muzan](https://cdn.discordapp.com/attachments/970393479312191578/1008552730131976262/unknown.png) em seu adversário!\nㅤ\n➤ [🎲] - Usuário deverá usar um roll 100 para cada vez que tentar aplicar. Roll de 50 ou abaixo, o frasco se quebra e sua aplicação não ocorrerá.\n➤ [❗] - Após a aplicação bem sucedida, deve-se criar um lembrete de 10 minutos para que o <#972993673132392488> faça efeito.\n➤ [📌] - Usável até que o frasco se quebre.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "controle-muzan": {
+      "requires": [
+        {
+          "roles": [
+            "1115080264704598076",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou seu controle sob os onis para controlá-lo!\nㅤ\n➤ [🃏] - O Kibutsuji pode forçar um oni sob seu controle a lutar, paralisar o seu corpo, cancelar suas transformações ou efeitos de kekkijutsu, causar qualquer quantia de dano, explodir sua cabeça ou corpo, etc.\n➤ [⭐] - Nenhum efeito, habilidade ou modo, poderá anular isso. Se um oni sob o seu controle disser \"Kibutsuji\", sua maldição se ativará automaticamente para matar o oni, a não ser que o rei impeça.\n➤ [📌] - Sem limites para uso, mas é necessário que o oni seja amaldiçoado.\nㅤ\n➤ [👑] - Apenas o [Rei Demônio](https://tenor.com/view/akaza-muzan-muzan-points-at-akaza-gif-24421789) pode utilizar disto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

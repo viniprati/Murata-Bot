@@ -1,0 +1,356 @@
+{
+  "1": {
+    "name": "Constituição Muscular Especial",
+    "group": "Humano",
+    "emoji": "🥋",
+    "extra": false,
+    "limit": 5,
+    "aliases": [
+      "constituicao muscular especial",
+      "constituicao",
+      "muscular especial",
+      "const"
+    ]
+  },
+  "2": {
+    "name": "Digestão Especial",
+    "group": "Humano",
+    "emoji": "🍽️",
+    "extra": false,
+    "limit": 5,
+    "aliases": [
+      "digestao especial",
+      "digestao"
+    ]
+  },
+  "3": {
+    "name": "Ecolocalização",
+    "group": "Humano",
+    "emoji": "🦇",
+    "extra": false,
+    "limit": 8,
+    "aliases": [
+      "ecolocalizacao",
+      "eco",
+      "ecolocali"
+    ]
+  },
+  "4": {
+    "name": "Estado Altruísta",
+    "group": "Humano",
+    "emoji": "😶‍🌫️",
+    "extra": false,
+    "limit": 2,
+    "aliases": [
+      "estado altruista",
+      "altruista",
+      "estado"
+    ]
+  },
+  "5": {
+    "name": "Físico Perfeito",
+    "group": "Humano",
+    "emoji": "🏋️",
+    "extra": false,
+    "limit": 3,
+    "aliases": [
+      "fisico perfeito",
+      "fisico"
+    ]
+  },
+  "6": {
+    "name": "Mundo Transparente",
+    "group": "Humano",
+    "emoji": "👁️",
+    "extra": false,
+    "limit": 15,
+    "aliases": [
+      "mundo transparente",
+      "transparente",
+      "mundo"
+    ]
+  },
+  "7": {
+    "name": "Partitura",
+    "group": "Humano",
+    "emoji": "🎼",
+    "extra": false,
+    "limit": 3,
+    "aliases": [
+      "partitura"
+    ]
+  },
+  "8": {
+    "name": "Flexibilidade Avançada",
+    "group": "Neutra",
+    "emoji": "🤸",
+    "extra": false,
+    "limit": 14,
+    "aliases": [
+      "flexibilidade avancada",
+      "flexibilidade",
+      "flexi"
+    ]
+  },
+  "9": {
+    "name": "Espírito de Luta",
+    "group": "Oni",
+    "emoji": "⚔️",
+    "extra": false,
+    "limit": 7,
+    "aliases": [
+      "espirito de luta",
+      "espirito",
+      "luta"
+    ]
+  },
+  "10": {
+    "name": "Fisiologia Demoníaca",
+    "group": "Oni",
+    "emoji": "🍖",
+    "extra": false,
+    "limit": 6,
+    "aliases": [
+      "fisiologia demoniaca",
+      "fisiologia demonica",
+      "demoniaca",
+      "demonica",
+      "fisiologia"
+    ]
+  },
+  "11": {
+    "name": "Imunidade a Decapitação",
+    "group": "Oni",
+    "emoji": "🪓",
+    "extra": false,
+    "limit": 4,
+    "aliases": [
+      "imunidade a decapitacao",
+      "decapitacao",
+      "imunidade"
+    ]
+  },
+  "12": {
+    "name": "Ocultação de Presença",
+    "group": "Oni",
+    "emoji": "🌫️",
+    "extra": false,
+    "limit": 8,
+    "aliases": [
+      "ocultacao de presenca",
+      "ocultacao",
+      "presenca"
+    ]
+  },
+  "13": {
+    "name": "Olhos Arco-Íris",
+    "group": "Oni",
+    "emoji": "🌈",
+    "extra": false,
+    "limit": 9,
+    "aliases": [
+      "olhos arco iris",
+      "arco iris",
+      "olhos"
+    ]
+  },
+  "14": {
+    "name": "Presença Ameaçadora",
+    "group": "Oni",
+    "emoji": "☠️",
+    "extra": true,
+    "limit": 7,
+    "aliases": [
+      "presenca ameacadora",
+      "ameacadora",
+      "presenca"
+    ]
+  },
+  "15": {
+    "name": "Fisiologia Venenosa",
+    "group": "Humano",
+    "emoji": "🐍",
+    "extra": true,
+    "limit": 3,
+    "aliases": [
+      "fisiologia venenosa",
+      "venenosa",
+      "corpo"
+    ]
+  },
+  "16": {
+    "name": "Hinokami Kagura",
+    "group": "Humano",
+    "emoji": "🔥",
+    "extra": true,
+    "limit": 1,
+    "aliases": [
+      "hinokami kagura",
+      "hinokami",
+      "kagura"
+    ]
+  },
+  "17": {
+    "name": "Kaburamaru",
+    "group": "Humano",
+    "emoji": "🐍",
+    "extra": true,
+    "limit": 10,
+    "aliases": [
+      "kaburamaru"
+    ]
+  },
+  "18": {
+    "name": "Lâmina Carmesim",
+    "group": "Humano",
+    "emoji": "🟥",
+    "extra": true,
+    "limit": 10,
+    "aliases": [
+      "lamina carmesim",
+      "carmesim",
+      "lamina"
+    ]
+  },
+  "19": {
+    "name": "Lâmina Carmesim (Colisão)",
+    "group": "Humano",
+    "emoji": "💥",
+    "extra": true,
+    "limit": 10,
+    "aliases": [
+      "lamina carmesim colisao",
+      "carmesim colisao",
+      "colisao"
+    ]
+  },
+  "20": {
+    "name": "Marca do Caçador",
+    "group": "Humano",
+    "emoji": "✨",
+    "extra": true,
+    "limit": 55,
+    "aliases": [
+      "marca do cacador",
+      "marca cacador",
+      "cacador",
+      "marca"
+    ]
+  },
+  "21": {
+    "name": "Marca Primordial",
+    "group": "Humano",
+    "emoji": "🌟",
+    "extra": true,
+    "limit": 15,
+    "aliases": [
+      "marca primordial",
+      "primordial",
+      "nascenca",
+      "nascença"
+    ]
+  },
+  "22": {
+    "name": "Olho Escarlate Equinocial",
+    "group": "Humano",
+    "emoji": "🌹",
+    "extra": true,
+    "limit": 10,
+    "aliases": [
+      "olho escarlate equinocial",
+      "escarlate",
+      "equinocial",
+      "tsuyuri"
+    ]
+  },
+  "23": {
+    "name": "Sangue Marechi",
+    "group": "Humano",
+    "emoji": "🩸",
+    "extra": true,
+    "limit": 10,
+    "aliases": [
+      "sangue marechi",
+      "marechi"
+    ]
+  },
+  "24": {
+    "name": "Shinobi",
+    "group": "Humano",
+    "emoji": "🥷",
+    "extra": true,
+    "limit": 10,
+    "aliases": [
+      "shinobi"
+    ]
+  },
+  "25": {
+    "name": "Manipulação Corporal",
+    "group": "Neutra",
+    "emoji": "🫀",
+    "extra": true,
+    "limit": 6,
+    "aliases": [
+      "manipulacao corporal",
+      "manipulacao",
+      "corporal"
+    ]
+  },
+  "26": {
+    "name": "Despertar Oni",
+    "group": "Oni",
+    "emoji": "👹",
+    "extra": true,
+    "limit": 5,
+    "aliases": [
+      "despertar oni",
+      "despertar"
+    ]
+  },
+  "27": {
+    "name": "Ornamento Demoníaco",
+    "group": "Oni",
+    "emoji": "🎭",
+    "extra": true,
+    "limit": 15,
+    "aliases": [
+      "ornamento demoniaco",
+      "ornamento"
+    ]
+  },
+  "28": {
+    "name": "Resistência Solar",
+    "group": "Oni",
+    "emoji": "☀️",
+    "extra": true,
+    "limit": 1,
+    "aliases": [
+      "resistencia solar",
+      "solar"
+    ]
+  },
+  "29": {
+    "name": "Sede de Sangue",
+    "group": "Oni",
+    "emoji": "🩸",
+    "extra": true,
+    "limit": 15,
+    "aliases": [
+      "sede de sangue",
+      "sede sangue",
+      "sede"
+    ]
+  },
+  "30": {
+    "name": "Transformação Demoníaca",
+    "group": "Oni",
+    "emoji": "👹",
+    "extra": true,
+    "limit": 1,
+    "aliases": [
+      "transformacao demoniaca",
+      "transformacao demonica",
+      "transformacao"
+    ]
+  }
+}

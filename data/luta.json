@@ -1,0 +1,99 @@
+{
+  "enemies": {
+    "oni1": {
+      "name": "Oni Normal",
+      "hp": 30,
+      "attack": 25
+    },
+    "oni2": {
+      "name": "Oni Especial",
+      "hp": 50,
+      "attack": 35
+    },
+    "oni3": {
+      "name": "Oni Mutante",
+      "hp": 70,
+      "attack": 45
+    },
+    "oni4": {
+      "name": "Oni Poderoso",
+      "hp": 75,
+      "attack": 55
+    },
+    "oni5": {
+      "name": "Oni Destrutivo",
+      "hp": 200,
+      "attack": 90
+    },
+    "oni6": {
+      "name": "Oni Monstruoso",
+      "hp": 225,
+      "attack": 120
+    },
+    "oni8": {
+      "name": "Ex-Lua Inferior",
+      "hp": 375,
+      "attack": 180
+    }
+  },
+  "recovery": {
+    "1014639660158423080": 70,
+    "1014638884069580890": 80,
+    "1014662186871828624": 80,
+    "1014654841232044064": 90,
+    "987065745018060860": 90,
+    "873644944177373206": 200,
+    "873644889664028713": 200,
+    "873644779416731699": 220,
+    "873644725121478687": 220,
+    "873644681957875723": 240,
+    "873644607441870918": 240,
+    "1115076689060438016": 260,
+    "1115076542394019943": 260,
+    "1115076403273146368": 280,
+    "1115076220309229568": 280,
+    "1115075980122411068": 300,
+    "1115075795141005374": 300
+  },
+  "abilities": {
+    "digestao-especial": 2,
+    "estado-altruista": 4,
+    "mundo-transparente": 6,
+    "partitura": 7,
+    "espirito-de-luta": 9,
+    "fisiologia-demon": 10,
+    "olhos-arco-iris": 13,
+    "hinokami-kagura": 16,
+    "kaburamaru": 17,
+    "lamina-carmesim": 18,
+    "lamina-carmesim-colisao": 19,
+    "marca-nascenca": 21,
+    "tsuyuri": 22,
+    "sangue-marechi": 23,
+    "manipulacao-corporal": 25,
+    "despertar-oni": 26,
+    "sede-de-sangue": 29
+  },
+  "roles": {
+    "agatsuma": "1014723187231170641",
+    "agatsuma2": "1115067674108624976",
+    "vontade-indomavel": "930995596393852929",
+    "furia": "1014674770052268073",
+    "flashback-hinokami": "1115082204888956939",
+    "lamina-carmesim-ignicao": "1115071659863461949",
+    "marca-agua": "1014642555020906516",
+    "marca-amor": "1014647836937293915",
+    "marca-chamas": "1014647922102653008",
+    "marca-fera": "1014721009171050496",
+    "marca-flor": "1014645428794425344",
+    "marca-inseto": "1014645129673457724",
+    "marca-lua": "1014649065859993661",
+    "marca-nevoa": "1014647828515131535",
+    "marca-pedra": "1014643667857846343",
+    "marca-serpente": "1014714305045872690",
+    "marca-sol": "1014649135997132922",
+    "marca-som": "1014641312252825681",
+    "marca-trovao": "1014644686134181898",
+    "marca-vento": "1014646290585497630"
+  }
+}

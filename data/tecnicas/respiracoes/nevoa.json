@@ -1,0 +1,88 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014647828515131535",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "nevoa1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Suiten Tōgasumi](https://cdn.discordapp.com/attachments/886736221747965982/1112854184757305444/Low_Clouds_Distant_Haze_Anime.gif?ex=669c2b39&is=669ad9b9&hm=e1ef52f7a10e667ccb26fe442f97aea8474bfd629e957f160a6748c5d7d24265&)\" — Respiração da Névoa, 1ª Forma.\nㅤ\n➤ [📖] - O usuário executa uma única porém poderosa estocada frontal.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 200.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nevoa2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Yaekasumi](https://i.redd.it/oiqlqxyna4ib1.gif)\" — Respiração da Névoa, 2ª Forma.\nㅤ\n➤ [📖] - O usuário executa oito cortes em rápida sucessão.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 15.000 de HP para cada corte que o atingir.\n➤ [🎲] - Usuário deverá usar um roll 8 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 250.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Sem limite para uso.\nㅤ\n➥ — Forma de Prisão:\nㅤ\n➤ [💥] - Usuário escapou da prisão inimiga.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [📍] - Esta técnica não pode ser utilizada para fugir de combates e do \"-segurar\".\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nevoa3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kasan no Shibuki](https://cdn.discordapp.com/attachments/979141953478348862/1115438753268383856/Muichiro_using_Scattering_Mist_Splash.gif?ex=669c57ca&is=669b064a&hm=b300275baf22b3d12fce5c703ececf05c3bc1de400d1701195dbee7172af931d&)\" — Respiração da Névoa, 3ª Forma.\nㅤ\n➤ [📖] - O usuário executa um golpe circular poderoso e veloz que pode afastar projéteis em sua direção.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nevoa4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Iryūgiri](https://tenor.com/view/demon-slayer-gif-13228222277329477741)\" — Respiração da Névoa, 4ª Forma.\nㅤ\n➤ [📖] - O usuário assume uma postura baixa antes de avançar até o alvo e cortá-lo.\nㅤ\n➤ [❤️] - Adversário perde 75.000 de HP.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 400.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nevoa5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kaun no Umi](https://c.tenor.com/A2_kmYWaAxQAAAAC/tenor.gif)\" — Respiração da Névoa, 5ª Forma.\nㅤ\n➤ [📖] - O usuário avança até o alvo à velocidades ofuscantes num movimento de zigue-zague enquanto executa uma barragem de cortes contínuos ao seu redor ou pela frente.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP. Caso desvie, receberá metade do dano total.\n➤ [💨] - Usuário gastou 60.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Caso o usuário tenha um reflexo maior que o do adversário, este ataque se torna impossível de defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nevoa6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Tsuki no Kashō](https://c.tenor.com/JNnrTRVw7RQAAAAC/tenor.gif)\" — Respiração da Névoa, 6ª Forma.\nㅤ\n➤ [📖] - O usuário salta e executa múltiplos cortes no movimento de uma cambalhota, dizimando múltiplos alvos de uma vez.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário e contra-atacou, causando 20.000 de dano.\n➤ [💨] - Usuário gastou 60.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nevoa7": {
+      "requires": [
+        {
+          "roles": [
+            "1014644040962158732",
+            "1115067112659099689",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ],
+          "message": "Para utilizar a forma, é necessário ter aprendido todas as formas da respiração da névoa e ser da família Tokito."
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Oboro](https://cdn.discordapp.com/attachments/1555696558614380694/1563309279111291010/egfxvbjpa4ib1.gif?ex=6add28b9&is=6adbd739&hm=e1c7b668f31c7d01c7657907e8d5b7e461589e498d06a4fea3929b493b0105d2&)\" — Respiração da Névoa, 7ª Forma.\nㅤ\n➤ [📖] - Uma técnica baseada em movimento feita para desorientar totalmente o alvo ao constantemente flutuar seu ritmo. Quando o usuário aparece diante do adversário, ele se move de forma incrivelmente lenta, antes de acelerar à velocidades ofuscantes antes de o golpear, o fazendo parecer como se desaparecesse numa nuvem de névoa. Quando feito repetidamente, isso pode desorientar o alvo de forma a fazê-lo pensar estar dentro de uma grossa camada de névoa.\nㅤ\n➤ [💢] - Adversário não poderá desviar ou defender do próximo ataque. {Lua Superior 1 pode usar sua marca do caçador ou mundo transparente para ignorar este efeito. Técnicas HK ou Stun não poderão ser usadas.}\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [⭐] - Ativando a \"-marca-nevoa\", esta técnica pode ser usada como reação, fazendo o usuário desviar de todos os golpes por 2 turnos.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

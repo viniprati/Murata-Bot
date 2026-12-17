@@ -1,0 +1,484 @@
+{
+  "commands": {
+    "defesa-rapida": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Rapidamente bloqueou o golpe inimigo utilizando de sua agilidade e reflexos [básicos.](https://cdn.discordapp.com/attachments/866742752427769866/1046844833769209906/57f.gif)\nㅤ\n➤ [🛡️] - Usuário bloqueia o ataque adversário caso seu dano total seja de 50.000 ou abaixo.\n➤ [💨] - Usuário gastou 10.000 de fôlego no uso da técnica.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "defesa-rapida2": {
+      "requires": [
+        {
+          "roles": [
+            "1115073538886467664",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Rapidamente bloqueou o golpe inimigo com maior maestria graças aos seus reflexos [aprimorados.](https://66.media.tumblr.com/0e3a0276fa1fcafa0008dc100aba9cc1/tumblr_pq9sejBUzN1tndn6wo2_r1_400.gif)\nㅤ\n➤ [🛡️] - Usuário bloqueia o ataque adversário caso seu dano total seja de 65.000 ou abaixo.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "defesa-rapida3": {
+      "requires": [
+        {
+          "roles": [
+            "1115074146846658631",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Rapidamente bloqueou o golpe inimigo com maior maestria graças aos seus reflexos aprimorados ao [extremo.](https://tenor.com/view/tanjiro-tanjiro-kamado-daki-tanjiro-vs-daki-tanjiro-kamado-vs-daki-gif-24521118)\nㅤ\n➤ [🛡️] - Usuário bloqueia o ataque adversário caso seu dano total seja de 80.000 ou abaixo.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "defesa-rapida4": {
+      "requires": [
+        {
+          "roles": [
+            "1346260122346983434",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Rapidamente bloqueou o golpe inimigo com maior maestria graças aos seus reflexos aprimorados ao [máximo.](https://c.tenor.com/b6U8HuqAUX8AAAAC/tenor.gif)\nㅤ\n➤ [🛡️] - Usuário bloqueia o ataque adversário.\n➤ [💨 / 🌀] - Usuário gastou 60.000 de fôlego ou energia.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 5 turnos para usar novamente. O cooldown é compartilhado com o desvio rápido.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "desvio-rapido": {
+      "requires": [
+        {
+          "roles": [
+            "1346260122346983434",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Rapidamente desviou do golpe com maior maestria graças aos seus reflexos aprimorados ao máximo.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [💨 / 🌀] - Usuário gastou 60.000 de fôlego ou energia.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 5 turnos para usar novamente. [O cooldown é compartilhado com a defesa rápida.](https://c.tenor.com/BO1n1UzhAAAAAAAC/tenor.gif)\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fio-de-abertura": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} -  Foi capaz de detectar o [fio de abertura](https://tenor.com/view/demonslayer-opening-thread-kimetsu-no-yaiba-tanjiro-gif-15523265) do seu adversário!\nㅤ\n➤ [📖] - O fio da abertura é uma habilidade que guia o usuário até uma abertura do oponente utilizando-se meramente do olfato dele. Ela auxilia o usuário a guiar sua lâmina até o pescoço de um demônio e define o melhor lugar para golpear de forma a decapitar o adversário num único golpe.\nㅤ\n➤ [🎲] - Usuário deverá usar um roll 10. Roll de 7 ou acima, conseguirá decapitar seu adversário de forma instantânea.\n➤ [❗] - Para utilizar-se disto, o adversário precisará estar com, no mínimo, 80.000 de HP, aumentando em 20.000 para cada <#876315895390167081> que o caçador subir. {Ex: Mizunoto = 80.000, Kanoto = 100.000...}.\n➤ [😈] - Isto pode ser usado em onis de rank até, no máximo, Lua Inferior 1. {<#878679658835636225>}.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n➤ [🐽] - Apenas caçadores com o olfato apurado podem utilizar disto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "dormir": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Começou a repousar para conseguir recuperar sua energia; [ficando mais poderoso ao dormir!](https://cdn.discordapp.com/attachments/1028970588334735390/1065041278510837810/865c2f941c09a86cdb839c8bc72b5bb6.gif)\nㅤ\n➤ [🧠] - Usuário consegue recuperar toda sua energia e começa a ficar mais poderoso ganhando 5000 all status a cada ``40 minutos``.\n➤ [💨] - Limite máximo de ganho em status é de somente 12h por dia! Isso não se aplica caso queira subir de rank.\nㅤ\n➤ [📌] - Somente onis com <#995735510473515069> podem utilizar disto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "esgrima-som": {
+      "requires": [
+        {
+          "roles": [
+            "930999386006257714",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou Estilo de Esgrima : [Cutelos](https://tenor.com/view/tengen-uzui-demon-slayer-season2-kimetsu-no-yaiba-anime-fight-gif-24798334) Nichirin.\nㅤ\n➤ [📖] - O usuário utiliza de sua maestria shinobi com seus enormes cutelos nichirin unidos por uma corrente capazes de criarem imensos impactos explosivos com seu peso.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 45.000 de HP. As bombas arremessadas no campo explodem e causarão 25.000 de dano, anulando a regeneração de um oni por 2 turnos. Caso a técnica acerte parcialmente, o dano das bombas é reduzido pela metade assim como a efetividade da anulação.\n➤ [⭐] - Caso o adversário possua audição apurada, ele receberá 25.000 de dano adicional.\n➤ [💨] - Usuário gastou 65.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes por batalha, mas deve-se esperar 4 turnos para usar novamente.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 35.000 de dano e anulando a regeneração de um oni por 1 turno.\n➤ [⭐] - Caso o adversário possua audição apurada, ele receberá 25.000 de dano adicional.\n➤ [💨] - Usuário gastou 65.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes por batalha, mas deve-se esperar 3 turnos para usar novamente.\nㅤ\n➤ [🎧] - Técnica exclusiva do Hashira do Som.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enviar-corvo": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Enviou seu [corvo kasugai](https://tenor.com/view/crow-crow-cry-demon-slayer-crow-cry-demon-slayer-cry-demon-slayer-crow-gif-23826085) para uma determinada pessoa.\nㅤ\n➤ [⭐] - Pode ser utilizado para enviar mensagens ou pedir ajuda.\n➤ [🐦] - O corvo demora 5 minutos para chegar até o destinatário em outro canal, e 15 minutos para alcançá-lo em outra categoria.\n➤ [❗] - Será necessário que o usuário conheça o destinatário dentro do RP, e que ela seja marcada após o uso deste comando. Quando o corvo chegar, ela fará uma ação recebendo a mensagem. Caso o destinatário esteja no \"limbo\", este comando falhará.\n➤ [📌] - Usável apenas 1 vez por batalha e apenas aos 40% de HP ou abaixo.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "matar-corvo": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\n\n➥ — {autor} - [Atacou](https://cdn.discordapp.com/attachments/847604408387633172/1040446787086987305/b6b9b51972391427547507ac22f22adc.jpg?ex=66b03314&is=66aee194&hm=3d55c93f8bc1391446e8f92557ce150958abd321fc0ad88d32f6c62129bf2bf9&) o corvo kasugai de um adversário na intenção de matá-lo.\nㅤ\n➤ [🎲] - Usuário deverá usar um roll 10 para saber se conseguiu matar o corvo do adversário. Roll de 6 ou acima, obteve sucesso. {Kibutsuji e as 3 primeiras luas superiores não precisam do roll, ou seja, obterão sucesso garantidamente}.\n➤ [⛓️] - Caso falhe no roll, o usuário ficará com a guarda aberta e, por isto, não poderá defender ou desviar do próximo ataque adversário. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [📌] - Usável apenas 1 vez para o corvo de cada caçador na batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "danificar-nichirin": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Golpeou a nichirin de seu oponente com a intenção de [quebrá-la!](https://imgur.com/a/Jb1CyRf)\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário com o punho, buscando quebrar a espada de seu oponente.\n➤ [🎲] - Usuário terá que dar um roll 10 e terá um resultado diferente de acordo com a qualidade da nichirin do adversário.\n➤ [⚪] - Nichirin Comum\n• De 5 a 7 você lasca a nichirin.\n• De 8 a 10 você quebra a nichirin.\n➤ [🟠] - Nichirin Superior\n• De 7 a 8 você lasca a nichirin.\n• De 9 a 10 você quebra a nichirin.\n➤ [📉] - Nichirin lascada causará -10.000 de dano.\n➤ [📉] - Nichirin quebrada causa -20.000 de dano e, caso o adversário tenha uma força menor ou igual ao do usuário, ele terá de usar um roll 100. Roll acima de 75 conseguirá decapitar o usuário. {Caso não consiga, poderá tentar novamente assim que seu adversário acordar.}\n➤ [📌] - É necessário força de nível desumana para utilizar disto. Caso não consiga sequer lascar a nichirin de seu oponente, receberá metade do total da técnica dele. {<#978611155398451231>}\nㅤ\n➤ [📌] - Usável apenas 1 vez para cada caçador na batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "defesa-flexivel": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Através da flexibilidade sobre-humana, conseguiu [bloquear](https://cdn.discordapp.com/attachments/1213197254714724382/1360392523876532264/tenor.gif?ex=67faf3c4&is=67f9a244&hm=54dbda070847c8f644599e6b2fcff2b8217211c5e61551f4e48b2093a9961d4b&) o golpe adversário e contra-atacar!\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 40.000 de dano.\n➤ [💨 / 🌀] - Usuário gastou 80.000 de fôlego ou energia no uso da técnica.\n➤ [⚡️] - É necessário ter 400.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "esgrima-fera": {
+      "requires": [
+        {
+          "roles": [
+            "985201543512985630",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou Estilo de Esgrima : Nichirin [Serrada.](https://tenor.com/bCzXE.gif)\nㅤ\n➤ [📖] - O usuário utiliza ambas as espadas para golpear os adversários.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 30.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 3 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 400.000 de velocidade para tentar desviar.\n➤ [⭕] - Acerta até 2 oponentes em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 3 turnos para usar novamente.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueia todos os golpes dos adversários e contra-ataca, causando 40.000 de dano.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n➤ [🐗] - Técnica exclusiva do Hashira da Fera.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "chicote": {
+      "requires": [
+        {
+          "roles": [
+            "1014843459020013629",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou Estilo de Esgrima: Nichirin [Chicote.](https://cdn.discordapp.com/attachments/1092418335557304452/1117186584089993237/Mitsuri_deflects_the_dragons.gif?ex=669d6d95&is=669c1c15&hm=d01cef6d754ee8ca31f7987eea5e9d4c1208f1430deb39ba361748f614a05fd5&)\nㅤ\n➤ [📖] - O usuário rodopia criando golpes rápidos através de sua katana flexível.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 2 turnos para usar novamente.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário desviou ou bloqueou o ataque adversário e contra-atacou, causando 40.000 de dano.\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 400.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n➤ [💟] - Técnica exclusiva do Hashira do Amor.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "estocada": {
+      "requires": [
+        {
+          "roles": [
+            "930999068623261696",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou Estilo de Esgrima: Nichirin [Ferrão.](https://imgur.com/a/1D5pgwh)\nㅤ\n➤ [📖] - O usuário utiliza de sua alta velocidade e do impulso para ganhar força e acertar uma estocada veloz com sua espada modificada.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [🧪] - Adversário perde 20.000 de HP adicionais por [2 turnos] e seu turno de ataque pelo veneno injetado.\n➤ [💨] - Usuário gastou 120.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 750.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limites para uso, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n➤ [🦋] - Técnica exclusiva do Hashira do Inseto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "estocada-serpente": {
+      "requires": [
+        {
+          "roles": [
+            "1015052296071168050",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou Estilo de Esgrima: Nichirin [Retorcida.](https://cdn.discordapp.com/attachments/1028970588334735390/1198662269073104956/5654902.jpg?ex=669ddcfb&is=669c8b7b&hm=fd928af106dcb96e37f2b6c164522f39e6f37696283aa20247c56ff70993847e&)\nㅤ\n➤ [📖] - O usuário utiliza de sua nichirin modificada para executar golpes sinuosos e aparentemente impossíveis normalmente.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [🩸] - Adversário perde 30.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [⭐] - Caso o adversário seja atingido 3 vezes por golpes diretos, o sangramento aumenta por mais um turno. {Este efeito não é acumulativo}.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 600.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limites para uso, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n➤ [🐍] - Técnica exclusiva do Hashira da Serpente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "corrente-espada": {
+      "requires": [
+        {
+          "roles": [
+            "1115067673550790667",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou Estilo de Esgrima: [Machado e Mangual Nichirin.](https://media.discordapp.net/attachments/919665780289855508/1264631828665466971/0d03d6103327364d99c6abe2fd6885f3.jpg?ex=669e93ab&is=669d422b&hm=12bd1b82bfce1474c18843a7c214c465dc92eb0f635613d58d2fe0ab04c6f6df&=&format=webp&width=426&height=468)\nㅤ\n➤ [📖] - O usuário utiliza a corrente de sua arma para prender o adversário e destruir uma de suas armas.\nㅤ\n➤ [⛓️] - Usuário deverá usar um roll 10 para saber se obteve sucesso em prender o adversário, com roll de 6 ou acima, o adversário não poderá reagir aos próximos ataques. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [📉] - Opcionalmente, o usuário poderá usar outro roll 10 para saber se conseguiu quebrar a nichirin, foice, leque ou revólver do adversário. Roll de 7 ou acima passou, e o adversário receberá uma redução de -20.000 de dano nas técnicas que usem tais armas.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "corrente-espada2": {
+      "requires": [
+        {
+          "roles": [
+            "1115067673550790667",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou Estilo de Esgrima: [Machado e Mangual Nichirin.](https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/9/9c/Kokushibo_evades_Gyomei%27s_flail_CH169.png)\nㅤ\n➤ [📖] - O usuário lança seu machado para tentar decapitar o oponente e lança seu mangual em seguida após seu oponente reagir ao ataque\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP para cada acerto.\n➤ [⭐] - É necessário reagir duas vezes.\n➤ [💢] - O segundo ataque com o mangual é impossível de defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "corrente-espada3": {
+      "requires": [
+        {
+          "roles": [
+            "1115067673550790667",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou Estilo de Esgrima: [Machado e Mangual Nichirin.](https://cdn.read-demonslayer.com/images/demon-slayer-kimetsu-no-yaiba-manga-in-colored/chapter-170/0064d35385b04fa8478ce50889860e4b.jpg)\nㅤ\n➤ [📖] - O usuário utiliza a corrente de sua arma para defender rapidamente o ataque inesperado do oponente.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "arma-sombra": {
+      "requires": [
+        {
+          "roles": [
+            "1032072279129067562",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Fez uma [pistola](https://media.discordapp.net/attachments/919665780289855508/1269523172806361098/hairo-appreciation-post-v0-noim7sgg9lra1.png?ex=66b05f16&is=66af0d96&hm=366f893aaf52acec606b48230580358dcde1872aeac98fd80a164ddeb72cac1f&=&format=webp&quality=lossless) com sua sombra, atirando na direção de seu adversário.\nㅤ\n➤ [❤️] - Adversário perde 20.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 4 para saber quantos golpes conseguiu lançar.\n➤ [🩸] - Adversário perde 15.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 750.000 de velocidade para tentar desviar do golpe.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Com um roll acima de 2, se tornará impossível defender.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "arma-sombra2": {
+      "requires": [
+        {
+          "roles": [
+            "1032072279129067562",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor}  - Fez uma [metralhadora](https://media.discordapp.net/attachments/919665780289855508/1269524451796455434/oezz7oiozolb1.png?ex=66b06047&is=66af0ec7&hm=7a332eaa30ae4896c1c5edfb558b23711fd12bd8ee6d69dc939083bf330cd2f4&=&format=webp&quality=lossless&width=315&height=468) com sua sombra, dando diversos tiros no adversário.\nㅤ\n➤ [❤️] - Adversário perde 30.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 8 para saber quantos tiros conseguiu acertar.\n➤ [🌀] - Usuário gastou 150.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível desviar. Caso o oponente se defenda da técnica, levará metade do dano total.\n➤ [📌] - Usável apenas 3 vez em batalha, com um cooldown de 6 turnos.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nocautear": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Tentou [nocautear](https://c.tenor.com/zUMrgUZlQ10AAAAC/tenor.gif) seu adversário!\nㅤ\n➤ [🎲] - Usuário deverá usar um roll 100 para saber se conseguirá ou não desmaiar seu adversário. Roll de 65 ou acima, terá sucesso. O roll não deve ser utilizado caso o alvo se permita ser atingido pelo golpe.\n➤ [❗] - O desmaio não funcionará contra onis. O afetado deve esperar 10 minutos para acordar.\n➤ [💪] - O roll necessário para suceder aumentará em 20 para cada nível de força que houver entre o usuário e o adversário. {Ex: Se o usuário tiver força sobrenatural e o adversário desumana, será necessário tirar 85. O inverso também se aplica.}\n➤ [📌] - Usável apenas 1 vez em batalha, mas apenas se o seu adversário estiver com seu HP abaixo dos 50%.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "dar-espada": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Arremesou sua espada para um [aliado!](https://c.tenor.com/WyYsWsSu8sQAAAAC/tenor.gif)\nㅤ\n➤ [⭐] - Isto poderá ser usado em qualquer momento de um combate para arremessar uma lâmina extra para um aliado que não a tenha {Respiração da Fera}, ou que esteja com a sua espada quebrada. Isso não funcionará para trocar itens.\n➤ [📌] - Usável apenas 1 vez em batalha. As trocas não podem ser permanentes.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "cacar-boss-humano": {
+      "responses": [
+        {
+          "weight": 6,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🐗``」 [Hashibira Inosuke](https://tenor.com/view/kimetsu-no-yaiba-demon-slayer-inosuke-hashibira-kamaboko-gonpachiro-gif-16083160) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🐗〙・Respiração da Fera (-fera1 a -fera11);*\n> *➙ Buff de 10.000 de dano da Respiração da Fera;*\n> *➙ Estilo de luta: Animal!*\nㅤ\n*● Info\n➙ 750.000 em __Todos__ os status!\n➙ Força __Especial__ e Reflexos Nível __3__.\n➙ Nichirin Comum.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🕷️〙• Aranhas do Rui (+roll 10, +7 para obter).*\n> *〘🎀〙• Faixa Obi da Daki (+roll 10, +6 Para obter).*\nㅤ\n***「``⚪``」• __Comum!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 6,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``⚡``」 [Agatsuma Zenitsu](https://tenor.com/view/zenitsu-zenitsu-agatsuma-demon-slayer-kimetsu-no-yaiba-gif-14668491) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘⚡〙・Respiração Do Trovão (-trovao1 a -trovao4);*\n> *➙ Buff de 10.000 de dano da Respiração do Trovão;*\n> *➙ Modo da Família: Agatsuma!*\nㅤ\n*● Info\n➙ 750.000 em __Todos__ os status!\n➙ Força __Especial__ e Reflexos Nível __3__.\n➙ Nichirin Comum.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🕷️〙• Aranhas de Rui (+roll 10, +7 para pegar).*\n> *〘🎀〙• Faixa Obi (+roll 10, +8 para pegar).*\n> *〘⚡〙• Katana de Kaigaku (+roll 10, +7 para pegar).*\nㅤ\n***「``⚪``」• __Comum!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 5,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🎵``」 [Uzui Tengen](https://tenor.com/view/tengen-uzui-tengen-demon-slayer-demon-slayer-season2-tengen-spinning-gif-25723012) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🎵〙・Respiração Do Som (-som1 a -som4);*\n> *➙ Buff de 10.000 de dano da Respiração do Som;*\n> *➙ Partitura Musical!*\nㅤ\n*● Info\n➙ 950.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Superior;\n➙ Aprimoramento de Luta.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🎀〙• Faixa Obi da Daki (+roll 10, +6 para pegar).*\n> *〘🩸〙• Braceletes de Gyutaro (+roll 10, +7 para pegar).*\nㅤ\n***「``🟢``」• __Incomum!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 5,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🦋``」 [Kocho Shinōbu](https://tenor.com/view/shinobu-kocho-shinobu-gif-25289298) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🦋〙・Respiração do Inseto (-inseto1 a -inseto6);*\n> *➙ Buff de 10.000 de dano da Respiração do Inseto;*\n> *➙ Perícias Medicinais!*\nㅤ\n*● Info\n➙ 1.000.000 em __Todos__ os status!\n➙ Força __Especial__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Superior.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🧿〙• Chapéu de Douma (+roll 10, +6 para pegar).*\n> *〘🕷️〙• Aranhas do Rui (+roll 10, +6 para pegar).*\nㅤ\n***「``🟢``」• __Incomum!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 4,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🐗``」 [Hashibira Inōsuke](https://tenor.com/view/demon-slayer-inosuke-running-season2-kimetsu-no-yaiba-gif-24710606) (Distrito do Entretenimento) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🐗〙・Respiração da Festa (-fera1 a -fera11);*\n> *➙ Buff de 10.000 De dano da Respiração da Fera;*\n> *➙ Estilo de Luta: Animal;*\n> *➙ Possui Resistência a Venenos;\n> *➙ Possui Aprimoramento de Luta.*\nㅤ\n*● Info\n➙ 1.100.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Superior.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🧿〙• Chapéu de Douma (+roll 10, +8 para pegar).*\n> *〘🎀〙• Faixas Obi da Daki (+roll 10, +7 para pegar).*\nㅤ\n***「``🔵``」• __Raro!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 4,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🔥``」 [Kyōjuro Rengoku](https://tenor.com/view/kyojuro-gif-22433486) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🔥〙・Respiração das Chamas (-chama1 a -chama5 e -chama9);*\n> *➙ Buff de 10.000 de dano na Respiração das Chamas.*\nㅤ\n*● Info\n➙ 1.350.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Superior.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🥊〙• Faixas de Luta (+roll 10, +6 para pegar).*\n> *〘🪖〙• Chapéu do Hairo (+roll 10, +7 para pegar).*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Poderá ativar o modo \"-vontade-indomavel\" após chegar a 30% de sua vida máxima.*\nㅤ\n***「``🔵``」• __Raro!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``💘``」 [Kanroji Mitsuri](https://tenor.com/view/mitsuri-vs-hantengu-gif-4733380590642221078) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘❤〙・Respiração Do Amor (-amor1 a -amor5 + -chicote1);*\n> *➙ Marca do Caçador: Amor.*\n> *➙ Buff de 10.000 de dano da Respiração do Amor.*\nㅤ\n*● Info\n➙ 1.500.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Nichirin Superior;\n➙ Concentração Total;\n➙ Flexibilidade Avançada.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🥁〙• Tambores de Hantengu (+roll 10, +8 para pegar).*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``☁️``」 [Tokito Muichiro](https://tenor.com/view/demon-slayer-tokito-muichiro-muichiro-tokito-kimetsu-no-yaiba-gif-225104623374340447) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘☁️〙・Respiração Da Névoa (-nevoa1 a -nevoa6 + -nevoa7);*\n> *➙ Marca do Caçador: Névoa*.\n> *➙ Buff de 10.000 De dano da Respiração da Névoa.*\nㅤ\n*● Info\n➙ 1.450.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Nichirin Superior\n➙ Concentração Total*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🌙〙• Katana Tsugikuni (+roll 10, +8 para pegar).*\n> *〘🐟〙• Vaso do Gyokko (+roll 10, +6 para pegar).*\n> *〘🥁〙• Tambores de Hantengu (+roll 10, +7 para pegar).*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``💊``」 [Lady Tamayo](https://tenor.com/view/demon-slayer-hashira-training-arc-tamayo-muzan-cool-gif-5348472101236761214) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘💊〙・❰Tamayo Demon Art❱ (-tamayo1 a -tamayo3);*\n> *➙ tamayo3 não tem mais limite de usável, mas agora tem cooldown de 2 turnos;*\n> *➙ Seus golpes comuns não podem ser esquivados com flexibilidade avançada;*\n> *➙ Todos os ataques acertarão em, no minimo, 2 adversários;*\n> *➙ Buff de 10.000 de dano na Kekkijutsu Tamayo.*\nㅤ\n*● Info\n➙ 1.350.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Regeneração nível traidor (30.000).*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘📿〙• Colar do Yahaba (+roll 10, +8 para pegar).*\n> *〘🏐〙• Temari de Susamaru (+roll 10, +6 para pegar).*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🐍``」 [Iguro Obanai](https://tenor.com/view/ig-gif-21049652) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🐍〙・Respiração Da Serpente (-serpente1 a -serpente5);*\n> *➙ Marca do Caçador: Serpente;*\n> *➙ Buff de 10.000 de dano da Respiração da Serpente;*\n> *➙ Possui Kaburamaru.*\nㅤ\n*● Info\n➙ 1.500.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Nichirin Superior;\n➙ Concentração Total.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘⚔️〙• Braceletes de Gyutaro (+roll 10, +7 para pegar).*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🌷``」 [Tsuyuri Kanao (Castelo Infinito)](https://tenor.com/view/kanao-demon-slayer-gif-26304683) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🌸〙・Respiração Da Flor (-flor1 a -flor5 + -tsuyuri).*\n> *➙ Buff de 10.000 de dano da Respiração da Flor.*\nㅤ\n*● Info\n➙ 1.450.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Nichirin Superior;\n➙ Concentração Total.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🧿〙• Chapéu do Douma (+roll 10, +8 para pegar).*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Quando atingir 50% da vida, Kanao poderá ativar a habilidade \"-furia\".*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``💧``」 [Tomioka Giyū](https://tenor.com/view/tomioka-giyuu-demon-slayer-anime-angry-kimetsu-no-yaiba-gif-18416288) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘💧〙・Respiração Da Água (-agua1 a -agua10 + -agua11).*\n> *➙ Buff de 10.000 de dano na Respiração da Água.*\nㅤ\n*● Info\n➙ 1.800.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Superior;\n➙ Marca do caçador: Água.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🥊〙• Faixas do Akaza (+roll 10, +7 para pegar).*\n> *〘🕷️〙• Aranhas do Rui (+roll 10, +7 para pegar).*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 2,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``⚡``」 [Agatsuma Zenitsu (Castelo Infinito)](https://tenor.com/view/demon-slayer-gif-18156014) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘⚡〙・Respiração Do Trovão (-trovao1 a -trovao4 e -trovao7)*\n> *➙ Modo de Família: Agatsuma*\nㅤ\n*● Info\n➙ 1.800.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Superior.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🕷️〙• Aranhas do Rui (+roll 10, +6 para pegar).*\n> *〘⚡〙• Katana de Kaigaku (+roll 10, +7 para pegar).*\nㅤ\n***「``🟡``」• __Lendário!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 2,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🔴``」 [Kamado Nezuko + Tanjiro](https://tenor.com/view/demon-slayer-demon-slayer2-nezuko-tanjiro-nezuko-and-tanjiro-gif-24032573) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘💧〙・Respiração Da Água (-agua a -agua10);*\n> *➙ Marca do Caçador: Água.*\n> *● 乡〘🌸〙・❰Nezuko Demon Art❱ (-Nezuko1 a -Nezuko9);*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Nezuko;*\n> *➙ Poderá usar \"-lamina-carmesim-ignição\";*\n> *➙ Terá fisiologia demoníaca.*\nㅤ\n● Info\n➙ 1.450.000 em __Todos__ os Status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Concentração total;\n➙ Nichirin Superior;\n➙ Regeneração nível traidor (30.000).\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🩸〙• Braceletes do Gyotaro (+roll 10, +7 para pegar).*\n> *〘🎀〙• Faixa obi da Daki (+roll 10, +7 para pegar).*\n> *〘🕳️〙• Claw do Swamp (+roll 10, +8 para pegar).*\n> *〘📿〙• Colar do Yahaba (+roll 10, +7 para pegar).*\n> *〘🏐〙• Temari da Susamaru (+roll 10, +8 para pegar).*\n> *〘🕷️〙• Aranhas do Rui (+roll 10, +7 para pegar).*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Aos 50% de vida do Boss Tanjiro, A Oni quebra Nezuko sairá da caixa e lutará ao lado do seu irmão ! (Com 1.200.000 de vida!).*\nㅤ\n***「``🟡``」• __Lendária!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 2,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🪨``」 [Himejima Gyōmei](https://tenor.com/view/gyomei-demon-slayer-lynx-shadow-gif-26832221) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🪨〙・Respiração Da Pedra (-pedra1 a -pedra5);*\n> *➙ Marca do caçador: Pedra;*\n> *➙ Possui Mundo Transparente;*\n> *➙ Possui Físico Perfeito.*\nㅤ\n*● Info\n➙ 1.450.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Era Sengoku.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘👘〙• Manto de Tamayo (+roll 10, +7 para pegar).*\n> *〘⚡〙• Katana de Kaigaku (+roll 10, +7 para pegar).*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Após ativar a Marca do caçador, Gyōmei irá morrer em uma hora (01:30) devido a sua idade elevada!*\nㅤ\n***「``🟡``」• __Lendário!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 1,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``💨``」 [Shinazugawa Sanemi](https://tenor.com/view/sanemi-killed-nezuko-gif-19643404) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘💨〙・Respiração Do Vento (-vento1 a -vento9);*\n> *➙ Marca do caçador: Vento;*\n> *➙ Possui Sangue Marechi.*\nㅤ\n*● Info\n➙ 1.550.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Superior.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🎋〙• Bambú da Nezuko (+roll 10, +7 para pegar).*\n> *〘🧿〙• Chapéu de Douma (+roll 10, +7 para pegar).*\nㅤ\n***「``🟡``」• __Lendário!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 1,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``☀️``」 [Kamado Tanjirō (Amanhecer)](https://tenor.com/view/manga-tanjiro-kny-demon-slayer-gif-26003206) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘☀️〙・Respiração Do Sol (-sol1 a -sol12);*\n> *➙ Marca do Caçador: Água;*\n> *➙ Possui Mundo Transparente.*\nㅤ\n*● Info\n➙ 1.800.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Nichirin Era Sengoku.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🎉〙• Item a Escolha!*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Tanjirō conseguirá desbloquear a habilidade \"Estado Altruísta\" assim que atingir 50% de seu hp!*\nㅤ\n***「``🔴``」• __Mítico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        }
+      ]
+    },
+    "cacar-boss-oni": {
+      "responses": [
+        {
+          "weight": 6,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🏐``」 [Susāmaru](https://tenor.com/view/susamaru-arrow-demon-kimetsu-no-yaiba-gif-25628422) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘⚾〙・❰Susamaru Demon Art❱ (-susamaru1 a -susamaru7);*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Susamaru.*\nㅤ\n*● Info\n➙ 700.000 em __Todos__ os status!\n➙ Força __Especial__ e Reflexos Nível __3__.\n➙ Regeneração Nível 3.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘💧〙• Katana do Tomioka (+roll 10, +8 para pegar).*\n> *〘🎋〙• Bambu da Nezuko (+roll 10, +9 para pegar).*\n> *〘👘〙• Manto da Tamayo (+roll 10, +7 para pegar).*\nㅤ\n***「``⚪``」• __Comum!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 6,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🔺``」 [Yahaba](https://tenor.com/view/exultant-demon-slayer-eye-arrow-gif-16881915) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘🔺〙・❰Yahaba Demon Art❱  (-yahaba1 a -yahaba7);*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Yahaba.*\nㅤ\n*● Info\n➙ 700.000 em __Todos__ os status!\n➙ Força __Especial__ e Reflexos Nível __3__.\n➙ Regeneração Nível 3.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘💧〙• Katana do Tomioka (+roll 10, +7 para pegar).*\n> *〘👘〙• Manto da Tamayo (+roll 10, +7 para pegar).*\nㅤ\n***「``⚪``」• __Comum!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 5,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🐺``」 [Hairō](https://cdn.discordapp.com/attachments/1028970588334735390/1036398715927265321/unknown-1.png?ex=6609dc85&is=65f76785&hm=66e90e5e4a4f482c05e2cd408b427903377cc74055ac2ab4f09f2899d1b497ab&) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘🐺〙・❰Hairo Demon Art❱ (-hairo1 a -hairo10);*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Hairo.*\nㅤ\n*● Info\n➙ 1.100.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Regeneração nível inferior (30.000).*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🩷〙• Katana da Mitsuri (+roll 10, +7 para pegar).*\n> *〘🔥〙• Katana do Rengoku (+roll 10, +8 para pegar).*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Caso o Adversário seja do ranking \"Tsuguku\", o boss dropará o item \"Chapéu de Hairo\" garantidamente.*\nㅤ\n***「``🟢``」• __Incomum!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 5,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🕸️``」 [Ayaki Rui](https://tenor.com/view/rui-demon-slayer-rui-demon-kimetsu-no-yaiba-rui-kimetsu-no-yaiba-gif-20143595) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘🕸️〙・❰Rui Demon Art❱ (-rui1 a -rui7 + -rui8);*\n> *➙ Todos os ataques acertarão em, no minimo, 2 adversários;*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Rui.*\nㅤ\n*● Info\n➙ 1.000.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Regeneração nível inferior (30.000).*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🐗〙• Katana do Inosuke (+roll 10, +7 para pegar).*\n> *〘⚡〙• Katana do Zenitsu (+roll 10, +8 para pegar).*\nㅤ\n***「``🟢``」• __Incomum!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 4,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🐟``」 [Managi Gyokko](https://tenor.com/view/muichiro-gyokko-kimetsu-no-yaiba-demon-slayer-muichiro-tokito-gif-10407085847263039682) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘🐟〙・❰Gyokko Demon Art❱ (-gyokko1 a -gyokko8);*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Gyokko;*\n> *➙ Tem acesso ao comando \"-peixe1\";*\n> *➙ Pode utilizar \"-gyokko7\" com 50% da vida total (1.000.000).*\nㅤ\n*● Info\n➙ 2.000.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Regeneração Nível Kizuki (40.000)*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘☁️〙• Katana de Muichiro (+roll 10, +7 para pegar).*\n> *〘⚔️〙• Nichirin Superior (+roll 10, +6 para pegar).*\nㅤ\n***「``🔵``」• __Raro!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 4,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🩸``」 [Shabana Gyūtaro](https://tenor.com/view/kny-demon-slayer-skinny-mantis-gyuutaro-gyutaro-gif-25052414) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘🩸〙・❰Gyotaro Demon Art❱ (-gyutaro1 a -gyutaro5);*\n> *➙ Todos os ataques acertam em, no minimo, 2 adversários;*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Gyotaro;*\n> *➙ Estilo de Luta: Kusarigamajutsu.*\nㅤ\n*● Info\n➙ 1.850.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Regeneração nível kizuki (40.000).*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🎵〙• Katanas do Uzui (+roll 10, +7 para pegar).*\n> *〘🐍〙• Katana do Obanai (+roll 10, +8 para pegar).*\nㅤ\n***「``🔵``」• __Raro!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``⚡``」 [Inadama Kaigaku](https://tenor.com/view/kaigaku-gif-16513546531031015343) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘⚡〙・❰Trovões Negros Demon Art❱  (-trovao-negro1 a -trovao-negro6);*\n> *➙ Aplicará o efeito \"descascar\" após acertar 3 ataques (acertos parciais contam!)*\nㅤ\n*● Info\n➙ 1.950.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Regeneração Nível Kizuki (40.000);\n➙ Concentração total;\n➙ Nichirin Superior.*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘⚡〙• Katana de Zenitsu (+roll 10, +8 para pegar).*\n> *〘🌪️〙•  Katana do Sanemi (+roll 10, +8 para pegar).*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🎻``」 [Otakawa Nakime](https://tenor.com/view/nakime-gif-21540075) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘🎻〙・❰Nakime Demon Art❱ (-nakime1 a -nakime7);*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Nakime;*\n> *➙ Levará a luta para o castelo infinito!*\n> *➙ Ornamento Demoníaco.*\nㅤ\n*● Info\n➙ 1.200.000 em __Todos__ os status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Regeneração nível kizuki (40.000)*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🐍〙• Katana do Obanai (+roll 10, +7 para pegar).*\n> *〘🩷〙• Katana da Mitsuri (+roll 10, +8 para pegar).*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Caso o boss seja derrotado, o Castelo infinito será destruído! Então o(s) desafiante(s) terá que usar o comando \"+choose 150.000, 250.000, 350.000, 400.000\" para decidir quanto dano tomou na queda!*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🧬``」 [Shabana Daki + Gyūtaro](https://tenor.com/view/gyutaro-demon-slayer-kimetsu-no-yaiba-daki-daki-demon-slayer-gif-24563543) ) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘🧣〙・❰Daki Demon Art❱ (-daki1 a -daki7)*\n> *➙ Buff de 10.000 De dano no Kekkijutsu Daki*\nㅤ\n*● Info\n➙ 1.350.000 em __Todos__ Status!\n➙ Força __Sobrenatural__ e Reflexos Nível __3__.\n➙ Regeneração Nível Kizuki (40.000)*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🐗〙• Katanas do Inosuke (+roll 10, +7 para pegar).*\n> *〘⚡〙• Katana do Zenitsu (+roll 10, +7 para pegar).*\n> *〘🎵〙• Katanas do Uzui(+roll 10, +7 para pegar).*\n> *〘🐍〙• Katana do Obanai (+roll 10, +8 para pegar).*\n> *〘🎋〙• Bambu da Nezuko (+roll 10, +9 para pegar).*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Após decapitar Daki, o desafiante terá que enfrentar o boss Gyūtaro! (Com 1.350.000 de vida!).*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 3,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🍁``」 [Kanji Hantēngu](https://tenor.com/view/hantengu-hantengu-demon-slayer-upper-moon-4-gif-6429760987159646091) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘🎋〙・❰Hantengu Demon Art❱  (-hantengu1 a -hantengu9 + -zohakuten)*\n> *➙ Zohakuten possuirá 750.000 de vida.*\n> *➙ Possui ocultação de presença!*\nㅤ\n*● Info\n➙ 1.850.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Regeneração nível kizuki (40.000).*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🩷〙• Katana da Mitsuri (+roll 10, +7 para pegar).*\n> *〘☁️〙• Katana do Tokito (+roll 10, +8 para pegar).*\n> *〘🔫〙• Arma (+roll 10, +6 para pegar).*\n> *〘🎋〙• Bambu da Nezuko (+roll 10, +7 para pegar).*\nㅤ\n***「``🟣``」• __Épico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 2,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``❄️``」 [Akāza](https://tenor.com/view/akaza-side-eye-akaza-season-3-gif-5082340556556815375) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘👊〙・❰Akaza Demon Art❱  (-akaza1 a -akaza10);*\n> *➙ Habilidade: Imunidade a Decapitação;*\n> *➙ Possui o estilo de luta Soryuu;*\n> *➙ Pode tentar liberar a Sede de Sangue!*\n> *➙ Possui Aprimoramento de Luta.*\nㅤ\n*● Info\n➙ 2.500.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Regeneração nível nizuki (45.000).*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘💧〙• Katana do Tomioka (+roll 10, +8 para pegar).*\n> *〘🔥〙• Katana do Rengoku (+roll 10, +7 para pegar).*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Caso seja derrotado por Akaza e tenha retirado 50% ou mais da vida do mesmo, poderá optar por se tornar um demônio ao invés de morrer!*\nㅤ\n***「``🟡``」• __Lendário!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 2,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``❄️``」[Dōma](https://tenor.com/view/douma-gear-demon-slayer-gif-22874357) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te devorar!__*\nㅤ\n> *● 乡〘❄️〙・❰Doma Demon Art❱  (-doma1 a -doma9 + -buddha)*\n> *➙ Habilidade de Olhos Arco Íris;*\n> *➙ Buddha terá 500.000 de vida;*\n> *➙ Ambos Clones terão 100.000 de vida;*\n> *➙ Possui Resistência a Venenos;*\n> *➙ Estilo de Luta: Tessenjutsu.*\nㅤ\n*● Info\n➙ 2.500.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Regeneração nível kizuki (45.000).*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🦋〙• Katana da Shinobu (+roll 10, +8 para pegar).*\n> *〘🌸〙• Katana da Kanao (+roll 10, +7 para pegar).*\n> *〘🐗〙• Katanas do Inosuke (+roll 10, +8 para pegar).*\nㅤ\n***「``🟡``」• __Lendário!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━"
+        },
+        {
+          "weight": 1,
+          "text": "*** ━━━━━・━━━━━━━━・━━━━━\n>\n> 「``🌙``」[Kokushibō](https://tenor.com/view/kokushibo-gif-26136267) Boss!\n>\n━━━━━・━━━━━━━━・━━━━━***\n*「``📖``」*\n★ *__Esse é um npc de missão, logo, ele pode te decapitar!__*\nㅤ\n> *● 么〘🌙〙・Respiração Da Lua (-lua1 a -lua11);*\n> *➙ Nichirin de Carne;*\n> *➙ Possui Mundo Transparente;*\n> *➙ Possui Luas Caóticas.*\nㅤ\n*● Info\n➙ 2.800.000 em __Todos__ os status!\n➙ Força __Desumana__ e Reflexos Nível __3__.\n➙ Concentração Total;\n➙ Regeneração nível kizuki (45.000).*\nㅤ\n> ***● __Possíveis Drops:__***\n> *〘🎉〙• Item a Escolha!*\nㅤ\n***『🌟』• Fenômeno Histórico!***\n*➙ Ao ser derrotado pelo boss, o usuário  poderá optar por se tornar um demônio. Caso aceite, iniciará com uma kill.*\nㅤ\n***「``🔴``」• __Mítico!__***\nㅤ\n━━━━━・━━━━━━━━・━━━━━***"
+        }
+      ]
+    }
+  }
+}

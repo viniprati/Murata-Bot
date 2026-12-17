@@ -1,0 +1,63 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014643667857846343",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "pedra1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jamongan - Sōkyoku](https://media.discordapp.net/attachments/919665780289855508/1264359867184058478/latest.png?ex=669d9663&is=669c44e3&hm=d47a2dec1cfab656da542eaff96517a935e620194dd71d6aef6fc45fec653b7c&=&format=webp&quality=lossless&width=640&height=467)\" — Respiração da Pedra, 1ª Forma.\nㅤ\n➤ [📖] - O usuário joga o mangote e o machado até o alvo e manipula a corrente ao rotacionar a mesma fazendo o machado e o mangote também girarem para atravessarem e triturarem através do alvo.\nㅤ\n➤ [❤️] - Adversário perde 40.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [💨] - Usuário gastou 25.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limites para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "pedra2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Tenmen Kudaki](https://media.discordapp.net/attachments/910564946511810592/1264363815223431269/latest.png?ex=669d9a10&is=669c4890&hm=ba9fc0281637b8f4f6b7f309689e3ccba8e44b7787c5cc71bbb279c859aa311c&=&format=webp&quality=lossless&width=302&height=467)\" — Respiração da Pedra, 2ª Forma.\nㅤ\n➤ [📖] - O usuário arremessa o machado e o mangote espinhento num movimento de pinça antes de pisar na corrente para criar um rebote e esmagar o oponente de longe.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [⛓️] - Adversário ficará acorrentado por 1 turno caso seja atingido pelo golpe, não podendo reagir aos próximos ataques. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [💨] - Usuário gastou 75.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha, deve-se esperar 4 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "pedra3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ganku no Hadae](https://tenor.com/ifjvvg1OEL0.gif)\" — Respiração da Pedra, 3ª Forma.\nㅤ\n➤ [📖] - O usuário rapidamente gira e balança a corrente para executar uma onda de ataques omnidirecionais com o mangote e o machado. Esta técnica também pode ser usada para bloquear e contra-atacar de todas as direções de uma vez.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário. Caso o ataque tenha sido à curta distância, o inimigo receberá 25.000 de dano.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "pedra4": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://media.discordapp.net/attachments/910564946511810592/1264374030086049812/latest.png?ex=669da393&is=669c5213&hm=098dd47def33e2ed90a6ae079509e571e1b491da1b05f368548036787a82fd4f&=&format=webp&quality=lossless&width=640&height=467",
+              "https://media.discordapp.net/attachments/919665780289855508/1264692370365091940/ETp7n8DXQAEO2qM.png?ex=669ecc0d&is=669d7a8d&hm=8bc0bb448c675ae1238044eb664b421bea227d8d4ec33572fe48b2cd34c9ce06&=&format=webp&quality=lossless&width=641&height=468"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ryūmongan - Sokusei]({opcao1})\" — Respiração da Pedra, 4ª Forma.\nㅤ\n➤ [📖] - O usuário manipula o mangote e o machado em ambos os lados da corrente ao balançar ambos os lados da corrente para golpear seus oponentes usando um ataque prolongado de longo alcance.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 2 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⭕] - Caso caia roll 2, acertará 2 adversários.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 3 turnos para usar novamente.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 50.000 de dano.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "pedra5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Garin Gyōbu](https://media.discordapp.net/attachments/910564946511810592/1264376251921989702/latest.png?ex=669da5a5&is=669c5425&hm=85406cf84f73fc0ff0ea605cc1e86c708bbf0478227f4804ca9266702e297a4d&=&format=webp&quality=lossless&width=394&height=468)\" — Respiração da Pedra, 5ª Forma.\nㅤ\n➤ [📖] - O usuário executa uma poderosa onda de ataques com o machado e o mangual, causando grandes danos. O machado é destinado a acertar primeiro com a trajetória do mangual seguindo pelo lado oposto e esmagando o adversário.\nㅤ\n➤ [❤️] - Adversário perde 150.000 de HP.\n➤ [💨] - Usuário gastou 120.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

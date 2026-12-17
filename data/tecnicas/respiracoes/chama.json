@@ -1,0 +1,81 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014647922102653008",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "chama1": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://tenor.com/bKTw0.gif",
+              "https://cdn.discordapp.com/attachments/873222931159855115/1427502076312813578/Kimetsu_No_Yaiba_Demon_Slayer_GIF_-_Kimetsu_No_Yaiba_Demon_Slayer_Rengoku_Kyojuro_-_Discover__Share_GIFs.gif?ex=68ef1868&is=68edc6e8&hm=98c828cdeabdfb5383a02e2190852e6ef1fc7086b15b1fa8e61f9028a5ea0ccc&"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shiranui]({opcao1})\" — Respiração das Chamas, 1ª Forma.\nㅤ\n➤ [📖] - O usuário avança até o alvo numa velocidade extraordinária, logo antes de executar um único corte horizontal que mira no pescoço do alvo para decapita-lo.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 45.000 de HP.\n➤ [🔥] - Adversário perde 10.000 de HP adicionais por [1 turno] pela queimação causada.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 100.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n➥ — Forma de Esquiva:\nㅤ\n➤ [🛡️] - Usuário desviou do golpe do adversário e contra-atacou, causando 40.000 de dano.\n➤ [🔥] - Adversário perde 10.000 de HP adicionais por [1 turno] pela queimação causada.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "chama2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Nobori En Ten](https://media.discordapp.net/attachments/919665780289855508/1263958065556750407/Kyojuro_uses_Second_Form_against_a_demon.gif?ex=669c202e&is=669aceae&hm=cc421df340f3ba6129c483cd2f9b76162ccccf4285ba869f07f63280884bdf10&=&width=550&height=309)\" — Respiração das Chamas, 2ª Forma.\nㅤ\n➤ [📖] - O usuário executa um corte arqueado vertical em movimento ascendente.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [⭐] - Caso acerte seu adversário, o usuário poderá usar outra forma da respiração das chamas em seguida.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 30.000 de dano.\n➤ [🔥] - Adversário perde 10.000 de HP adicionais por [1 turno] pela queimação causada.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "chama3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kien Banshō](https://c.tenor.com/mIcfBuPabN0AAAAd/tenor.gif)\" — Respiração das Chamas, 3ª Forma.\nㅤ\n➤ [📖] - O usuário executa um corte vertical descendente e arqueado, normalmente usado com uma guarda alta.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [🔥] - Adversário perde 20.000 de HP adicionais por [1 turno] pela queimação causada.\n➤ [💨] - Usuário gastou 45.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "chama4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Sei En no Uneri](https://tenor.com/bClLd.gif)\" — Respiração das Chamas, 4ª Forma.\nㅤ\n➤ [📖] - O usuário executa um único golpe ou múltiplos se necessário, num movimento circular fluido para se defender de ataques e decapitar múltiplos alvos.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [🔥] - Adversário perde 10.000 de HP adicionais por [1 turno] pela queimação causada.\n➤ [💨] - Usuário gastou 80.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "chama5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Enko](https://media.discordapp.net/attachments/873221988661989376/889115364041048124/1dede376421814912e09f6810695675e.gif?ex=669ba3b5&is=669a5235&hm=7f1a5fa8adffd10661aa3dc4321cc8bbf68b59e406ab13351964d1fdd69607a1&)\" — Respiração das Chamas, 5ª Forma.\nㅤ\n➤ [📖] - O usuário avança, levantando a lâmina até uma guarda alta antes de executar uma série de cortes que tomam a forma de um tigre flamejante\nㅤ\n➤ [❤️] - Adversário perde 120.000 de HP.\n➤ [🔥] - Adversário perde 10.000 de HP adicionais por [2 turnos] pela queimação causada.\n➤ [💨] - Usuário gastou 90.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível desviar. Ao defender, o adversário receberá metade do dano total do golpe.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "chama9": {
+      "requires": [
+        {
+          "roles": [
+            "1014642768242552842",
+            "930995596393852929",
+            "1046456972326731846"
+          ],
+          "message": "Para utilizar a forma, é necessário ter 500.000 de velocidade, ser da família Rengoku e ter todas as formas da respiração das chamas desbloqueadas."
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Rengoku](https://imgur.com/a/9TeKGxY)\" — Respiração das Chamas, 9ª Forma.\nㅤ\n➤ [📖] - O usuário assume uma postura elevada antes de avançar até o oponente em altíssima velocidade até o alvo executando um único golpe devastador. A técnica aparentemente toma a forma de um dragão japonês em chamas que envolve o usuário enquanto este avança até o alvo.\nㅤ\n➤ [💔] - Adversário perde todo seu HP.\n➤ [⭐] - Caso o usuário esteja com 15% de seu HP total ou abaixo, o dano desta forma é duplicado.\n➤ [💨] - Usuário gastou 120.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar independente de qual habilidade use. Ao defender, o adversário perde 125.000 de HP. {Dano garantido}.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

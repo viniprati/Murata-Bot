@@ -1,0 +1,88 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014649625707298847",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "hantengu1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kanjō no Bunretsu](https://media.discordapp.net/attachments/1144843995940405288/1259281544858701844/9862e78f-a804-40ef-88bc-87822d32adb6.gif?ex=68bf5ed4&is=68be0d54&hm=1dd75f4f98d0760f089565b63707be0a268100703912dbb50e0adef8b3ab0367&)\" — Manifestação de Emoções.\nㅤ\n➤ [📖] - Esta técnica permite o usuário manifestar suas emoções através de clones mais jovens de si mesmo. Cada clone personificando uma emoção principal, ao qual pode ser identificada através de um kanji em suas línguas. Os clones possuem diferentes aparências, habilidades e armas, enquanto a força individual de todos é de no mínimo do calibre lua superior. As primeiras quatro emoções geradas por esta técnica são a raiva, o prazer, a tristeza e a alegria.\nㅤ\n➤ [❤️] - Todos os 4 clones possuem 100.000 de HP. Enquanto os clones estiverem vivos, o usuário poderá usar apenas o comando \"-clones\" para atacar.\n➤ [⚡️] - Os clones criados por esta técnica podem desviar ou defender ataques mas usarão o reflexo de um nível inferior ao do usuário.\n➤ [🌀] - Usuário não gastou energia no uso da técnica.\n➤ [📌] - Usável apenas 1 vez em batalha, mas é necessário que o usuário receba qualquer dano para ativar.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hantengu2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Denki no Gekido](https://cdn.discordapp.com/attachments/979141953478348862/1101983574913200170/Sekido_shocks_Tanjiro.gif?ex=66a1722e&is=66a020ae&hm=954e6beed1c5e81bb16c48b7a355c5d8e244d851d13d2555880f884efb5a1033&)\" — Geração de Eletricidade.\nㅤ\n➤ [📖] - O usuário manipula a eletricidade para criar poderosos raios vermelhos e azuis que rapidamente atravessam o corpo do alvo e o paralisam.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [⛓️] - Adversário ficará imobilizado por 1 turno, não podendo reagir aos próximos ataques. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hantengu3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Arashi](https://cdn.discordapp.com/attachments/979141953478348862/1101983575387152475/Karaku_blows_away_Muichiro.gif?ex=66a1722e&is=66a020ae&hm=ef28a6b68302e9c5ccc3b787646868887bd4ca91144b57dbca1450cfe09e737f&)\" — Rajadas de Vento.\nㅤ\n➤ [📖] - O usuário empurra o adversário para longe com um simples movimento da Uchiwa de um de seus clones.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 50.000 de dano.\n➤ [🩸] - Em locais com pedras, árvores ou lugares fechados como cidades, adversário perde 20.000 de HP e um adicional de 10.000 por sangramento por [1 turno].\n➤ [🌀] - Usuário gastou 55.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hantengu4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Gekirui Shitotsu](https://cdn.discordapp.com/attachments/979141953478348862/1108563074950107166/Genya_shielding_Tanjiro_from_Aizetsus_Weeping_Spears.gif?ex=66a1a6d1&is=66a05551&hm=aa3b89aa61c4f8149135290b193ea27dd4d1887df4979b0f25665681c73ea2e2&)\" — Projeção de Lanças.\nㅤ\n➤ [📖] - O usuário violentamente executa uma estocada com sua lança Yari, criando múltiplos projeteis de longo alcance deste ataque.\nㅤ\n➤ [❤️] - Adversário perde 20.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 80.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hantengu5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Onpa](https://cdn.discordapp.com/attachments/1090095185779757128/1101982907414888569/Tanjiro_cuts_Urogis_leg_as_Urogi_blasts_him.gif?ex=66a1718e&is=66a0200e&hm=c913c28cb5958654c937df6386d021b15eea0785e25092cfca224089478ce771&)\" — Grito Sônico.\nㅤ\n➤ [📖] - O usuário gera uma poderosa onda sonora para ferir seu adversário e o atordoar momentaneamente.\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [⭐] - Adversários com o sentido de audição apurada receberão +30.000 de dano adicional e não poderão usar o sentido por 24 horas.\n➤ [💥] - Caso o usuário tenha uma força superior ao do adversário, esta técnica pode ser usada para escapar de uma prisão.\n➤ [💪] - A força do usuário não é contada na técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hantengu6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hasai Atsuryoku](https://imgur.com/a/lZgx4f8)\" — Rajadas de vento.\nㅤ\n➤ [📖] - O usuário salta acima de seus adversários e com seu leque em mãos o brande fazendo uma pressão intensa sobre eles os fazendo cairem no chão.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [⛓️] - Adversário deverá usar roll 10. Com um roll de 4 ou abaixo, ficará paralisado por 1 turno. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hantengu7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kyōatsu Meiha](https://cdn.discordapp.com/attachments/1358183404390187099/1566974264437903460/g_LdLocj0WT0MZytakDgZWNjg2SnxqUaIX_9lxSXtTSTFyLtylJnV8ZZhq7ArNuUPrXrOh_8vU8K7er-VHahIA.gif?ex=6aea7e01&is=6ae92c81&hm=33d649e8bc335d08a96c80c813bbcc04f315da5b5ecdf8dedddb8ecb9aa73a72&)\" — Grito Sônico.\nㅤ\n➤ [📖] - O clone mais poderoso do usuário abre sua boca e libera uma onda de altíssimas e poderosas ondas sonoras capazes de derrubarem até mesmo um Hashira.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 60.000 de dano.\n➤ [⭐] - Adversários com o sentido de audição apurada receberão +20.000 de dano adicional e não poderão usar o sentido por 24 horas.\n➤ [⭐] - Ao ser utilizado contra um adversário oni, ele terá sua regeneração anulada por 1 turnos.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender ou desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha, possivel usar somente após o comando \"-zohakuten\", podendo usar até mesmo quando ele estiver morto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hantengu8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Muken Gōju](https://cdn.discordapp.com/attachments/1358183404390187099/1566974211774353449/6290fd5e8e19e160d6b1dbf08db788e0.gif?ex=6aea7df5&is=6ae92c75&hm=af5525ae6116a64ee2a7b4812e090d51136bba6585780857bff244568e33e064&)\" — Celulocinese.\nㅤ\n➤ [📖] - O clone mais poderoso do usuário golpeia incessantemente seus tambores, liberando múltiplos de seus dragões de madeira para criar um ataque de longo alcance.\nㅤ\n➤ [❤️] - Adversário perde 45.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 7 para saber quantos golpes conseguiu lançar.\n➤ [⭐] - Defesas normais não funcionarão contra esta técnica. Caso as use, o adversário receberá metade do dano total desta técnica. Apenas uma defesa com contra-ataque será capaz de anular o dano deste golpe.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [🌀] - Usuário gastou 150.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas é usável apenas enquanto o comando \"-zohakuten\" estiver ativo. O uso desta técnica libera o uso de \"-hantengu9\".\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hantengu9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kyōmei Rai Satsu](https://media.discordapp.net/attachments/979141953478348862/1117805493516242954/Mitsuri_using_Catlove_Shower_against_Zohakutens_Crazy_Cry_of_Thunderdeath.gif?ex=66a1a83d&is=66a056bd&hm=ae176ba35367b3b253989d9d72ba17333b9cba1287973c2537fab6761bcdae0b&)\" — Celulocinese.\nㅤ\n➤ [📖] - O clone mais poderoso do usuário golpeia um tambor, comandando dois dragões de madeira para liberarem a eletricidade e as ondas sonoras dos seus clones.\nㅤ\n➤ [❤️] - Adversário perde 150.000 de HP.\n➤ [⛓️] - Caso acerte em cheio, adversário ficará 1 turno sem poder reagir ao próximo ataque do usuário. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⭐] - Contra-ataques não funcionarão contra esta técnica.\n➤ [❗] - Caso seja feito o uso do segundo usável desta técnica, este clone ficará exausto e não poderá reagir ao próximo ataque do adversário.\n➤ [🌀] - Usuário gastou 200.000 de energia no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas é usável apenas enquanto o comando \"-zohakuten\" estiver ativo.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

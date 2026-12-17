@@ -1,0 +1,78 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014723054586314863",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "nakime1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Joō no Gekido](https://media.discordapp.net/attachments/886736221747965982/967780185522991174/Nakimes_Blood_Demon_Art.gif?ex=66a2fcc8&is=66a1ab48&hm=2de8d85430c2aa8a4373636f703eb4f7d27df6eebcb2eb900e71474c20be6286&)\" — Manipulação do Castelo Infinito.\nㅤ\n➤ [📖] - O usuário manipula o castelo para jogar o usuário contra as paredes presentes nele.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 55.000 de HP.\n➤ [⛓️] - Adversário ficará imobilizado por 1 turno, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⭕] - Acerta todos os adversários.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n➥ — Forma de Manipulação do Castelo:\nㅤ\n➤ [⭐] - Usuário jogou seu adversário para outro local do castelo. Caso haja mais de um adversário, ele poderá voltar porém ficará em último na ordem de iniciativa.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 2 turnos para usar novamente.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nakime2": {
+      "button": {
+        "key": "Nakime2",
+        "label": "...",
+        "style": "danger"
+      },
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Joō no Ketsui](https://64.media.tumblr.com/b42edb90b021dcb374c342cd40db4fb2/0fda269a91a06cfb-3d/s1280x1920/18bafd6e738de1ced5fe485625c7ea697943157b.gif)\" — Manipulação do Castelo Infinito.\nㅤ\n➤ [📖] - O usuário desbloqueia o total domínio de seu castelo.\nㅤ\n➤ [⭐] - Usuário poderá reagir a 3 ataques, mesmo que eles sejam indefensáveis ou indesviáveis.\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [💢] - Adversário não poderá desviar ou defender do próximo ataque do usuário.\n➤ [📌] - Usável apenas 1 vez por batalha. Não pode ser desativado.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para usar deste modo.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nakime3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Joō no Kake]\" — Manipulação do Castelo Infinito.\nㅤ\n➤ [📖] - O usuário toca seu instrumento musical para controlar o castelo, alterando sua localização ou a de seus oponentes.\nㅤ\n➥ — Forma de Manipulação do Castelo:\nㅤ\n➤ [⭐] - Usuário teletransportou adversários para outra sala do castelo infinito, controlando as lutas.\n➤ [🌀] - Usuário gastou 90.000 de energia no uso da técnica.\n➤ [📌] - Sem limite para uso. Caso seja usado no evento final, o usuário poderá mudar a ordem das lutas apenas aos 75% de HP.\nㅤ\n➥ — Forma de Esquiva:\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nakime4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Joō no Sokkō](https://media.discordapp.net/attachments/981973338836586546/984209672644997120/Screenshot_20220604-154323_Chrome.jpg?width=499&height=492&ex=66a2c5af&is=66a1742f&hm=c82864626dfec4a432ff0422dd2ebad0aa2329efce49c64e8038007cb8409599&)\" — Manipulação do Castelo Infinito.\nㅤ\n➤ [📖] - O usuário faz surgir uma porta que rapidamente voa na direção do adversário.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [⛓️] - Adversário deve usar um roll 10. Com roll de 4 ou abaixo, perderá o turno de ataque.\n➤ [🌀] - Usuário gastou 80.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 750.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nakime5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Joō no Yoroi](https://media.discordapp.net/attachments/981973338836586546/984213334251438190/Screenshot_20220604-154147_Chrome.jpg?width=532&height=492&ex=66a2c918&is=66a17798&hm=9ada4f3929bbd2d6257a2fe6217fb3ac31ed2999789bbc8c1acb99a6c272b690&)\" — Manipulação do Castelo Infinito.\nㅤ\n➤ [📖] - O usuário manipula o castelo para criar uma porta na frente de seu adversário diretamente antes do acerto de um ataque, servindo tanto como uma defesa eficiente como um contra-ataque garantido por conta do impacto.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 40.000 de dano.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nakime6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Chekkumeito](https://media.discordapp.net/attachments/981973338836586546/984214166065786950/Screenshot_20220604-154339_Chrome.jpg?width=356&height=492&ex=66a2c9df&is=66a1785f&hm=8481c4124feac2dd5f62e625be67696e30d87b029f95dd979231d844613f4775&)\" — Manipulação do Castelo Infinito.\nㅤ\n➤ [📖] - O usuário rapidamente estende uma sala do castelo para usar como um pilar e esmagar seu adversário.\nㅤ\n➤ [❤️] - Adversário perde 125.000 de HP.\n➤ [❗️] - Para decidir se a técnica causará dano ou será HK, use \"+choose HK, D, D, D\".\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 750.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nakime7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Joō no Chōsen](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX6z3HlcUlYBXp-DZCUMUqSrl2wu6sTIMDmQ&usqp=CAU)\" — Manipulação do Castelo Infinito.\nㅤ\n➤ [📖] - O usuário abre diversas portas para fazer o adversário cair em penhascos no castelo infinito.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [⛓️] - Adversário ficará imobilizado por 1 turno, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 600.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

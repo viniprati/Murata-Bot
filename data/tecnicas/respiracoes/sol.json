@@ -1,0 +1,133 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014649135997132922",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "sol1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Enbu](https://tenor.com/bFi9P.gif)\" — Respiração do Sol, 1ª Forma.\nㅤ\n➤ [📖] - O usuário executa um único corte descendente e vertical em movimento de arco.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [💨] - Usuário gastou 150.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Heki-ra no Ten](https://media.discordapp.net/attachments/1144843995940405288/1419054882626732073/e5b9be1424e7c40e2c371681f8f5984b.gif?ex=699b6458&is=699a12d8&hm=18bc772463a653a2ff30d7a8a9ca83dac69f3094d784eb0f407c2c5573862f69&)\" — Respiração do Sol, 2ª Forma.\nㅤ\n➤ [📖] - O usuário gira e torce o tronco num movimento circular, executando um golpe em 360°.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [💨] - Usuário gastou 350.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 250.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Retsujitsu Kōkyō](https://tenor.com/view/kimetsu-no-yaiba-gif-24373448)\" — Respiração do Sol, 3ª Forma.\nㅤ\n➤ [📖] - O usuário libera consecutivamente dois cortes horizontais arqueados ao redor de si para se proteger de ataques próximos.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [💨] - Usuário gastou 250.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol4": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://cdn.discordapp.com/attachments/886736221747965982/1444229439390093365/Tanjiro_uses_his_Fake_Rainbow_technique_to_evade_Daki27s_attack.webp?ex=692bf2fa&is=692aa17a&hm=65331b9373887c73240350cd515a899fa6a4b17ce3f20e107f9faddec6ec1a2f&",
+              "https://imgur.com/a/jiVW9CR"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Gen'nichi Kō]({opcao1})\" — Respiração do Sol, 4ª Forma.\nㅤ\n➤ [📖] - O usuário executa rotações e curvas em alta velocidade com o corpo, criando pós imagens que são primariamente usadas para se evadir de ataques. Estas pós imagens são particularmente efetivas contra oponentes com boa visão.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [💨] - Usuário gastou 150.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kasha](https://imgur.com/a/ThStOgi)\" — Respiração do Sol, 5ª Forma.\nㅤ\n➤ [📖] - O usuário se vira no ar atrás do oponente antes de executar um único ataque vertical num movimento circular para rapidamente cortar o alvo em dois.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário e contra-atacou, causando 30.000 de dano.\n➤ [💨] - Usuário gastou 250.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol6": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://tenor.com/view/demon-slayer-tanjiro-kimetsu-no-yaiba-entertainment-district-arc-hinokami-kagura-gif-24436028",
+              "https://imgur.com/a/YWnKey2"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shakkotsu En'yō]({opcao1})\" — Respiração do Sol, 6ª Forma.\nㅤ\n➤ [📖] - O usuário executa um único corte singular num movimento espiral que se estende para frente de si para se defender de ataques frontais iminentes.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e, ao atingir o adversário, causou 50.000 de dano.\n➤ [💨] - Usuário gastou 350.000 de fôlego no uso da técnica.\n➤ [❗] - Ao desviar parcialmente, o adversário perde 10.000 de HP adicionais por [2 turnos] pela queimação causada.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Yōkotatsu](https://cdn.discordapp.com/attachments/979141953478348862/1102012297385349251/Tanjiro_using_Sunflower_Thrust_to_attack_Hantengu.gif?ex=669d986e&is=669c46ee&hm=8315561b18ff485375e5d40616873374430834a9861a0550b489f59ef085c92b&)\" — Respiração do Sol, 7ª Forma.\nㅤ\n➤ [📖] - O usuário executa uma única estocada ascendente usando a ponta da lâmina para acertar o alvo.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [💨] - Usuário gastou 200.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n➥ — Forma de Prisão:\nㅤ\n➤ [💥] - Usuário escapou da prisão inimiga.\n➤ [📍] - Esta técnica não pode ser utilizada para fugir de combates e do \"-segurar\".\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hirin Kagerō](https://imgur.com/a/HlpZadL)\" — Respiração do Sol, 8ª Forma.\nㅤ\n➤ [📖] - O usuário avança, tentando acertar um golpe aparentemente coberto por uma névoa de calor, ocultando a verdadeira localização da lâmina e o alcance do golpe na intenção de entregar um acerto inesperado.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [💨] - Usuário gastou 450.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender. Ao desviar, o adversário receberá metade do dano total do golpe. {Dano garantido}.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shayō Tenshin](https://imgur.com/a/3dNXeLs)\" — Respiração do Sol, 9ª Forma.\nㅤ\n➤ [📖] - O usuário salta para trás no ar antes de executar um único golpe horizontal que mira no pescoço do alvo, na intenção de decapita-lo.\nㅤ\n➤ [💔] - Adversário perde todo seu HP. Ao defender, perderá 70.000 de HP.\n➤ [💨] - Usuário gastou 650.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol10": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kiki Onkō](https://cdn.discordapp.com/attachments/886736221747965982/1475651146105356459/Hinokami_Kagura_-_Beneficent_Radiance.webp?ex=699e42b9&is=699cf139&hm=c7b6f9d8d5dc56ebb6c8e0ce0fc49f09bceed2e3532fa98059ab32518b5ea534&)\" — Respiração do Sol, 10ª Forma.\nㅤ\n➤ [📖] - O usuário gira o corpo em espiral no ar enquanto executa um corte giratório ascendente para acertar o alvo.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [🔥] - Adversário perde 20.000 HP adicionais por [1 turno] pela queimação causada.\n➤ [💨] - Usuário gastou 750.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol11": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Nichiun no Ryū Kaburimai](https://imgur.com/a/AoAlN3p)\" — Respiração do Sol, 11ª Forma.\nㅤ\n➤ [📖] - O usuário assume uma postura elevada antes de executar um número de ataques consecutivos num movimento fluído na forma de um dragão japonês feito de chamas solares. Essa técnica é capaz de decapitar múltiplos alvos de uma só vez.\nㅤ\n➤ [❤️] - Adversário perde 120.000 de HP.\n➤ [🔥] - Adversário perde 10.000 de HP adicionais por [2 turnos] pela queimação causada.\n➤ [💨] - Usuário gastou 1.000.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 700.000 de velocidade para tentar desviar do golpe.\n➤ [⭕️] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender. Ao desviar parcialmente, o dano é reduzido para 80.000.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol12": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Enbu](https://cdn.discordapp.com/attachments/1221150769219375214/1244306808521228328/Tanjiro_using_Flame_Dance_on_Hantengu.gif?ex=69cc8cc5&is=69cb3b45&hm=61fc83451ecd0060229f7e86a389cbb76b26c47e0c3a93af533dc3637861e993&)\" — Respiração do Sol, 12ª Forma.\nㅤ\n➤ [📖] - Uma combinação de dois golpes que inicia com um descendo verticalmente seguido imediatamente depois por um horizontal.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP para cada golpe.\n➤ [🎲] - Usuário deverá usar um roll 2 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 150.000 de fôlego no uso da técnica.\n➤ [⭕] - Caso caia roll 2, acertará 2 adversários.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 4 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "sol13": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jū San no kata](https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/b/b3/Sun_Breathing_-_Thirteenth_Form.png/revision/latest?cb=20211104015406)\" — Respiração do Sol, 13ª Forma.\nㅤ\n➤ [📖] - O usuário continuamente usa todas as doze formas da Respiração do Sol em repetitiva sucessão para aumentar a precisão e agilidade de seus movimentos e ataques. Esta forma foi criada apenas com o propósito de matar o Rei dos Demônios, já que a repetição de todas as doze formas miram para destruir todos os doze órgãos vitais do Kibutsuji (sete corações e cinco cérebros) que se movem livremente dentro do corpo dele.\nㅤ\n➤ [💔] - Adversário perde todo seu HP.\n➤ [⭐] - Ao usar de qualquer reação defensiva ou evasiva a este golpe, o adversário perderá metade de seu HP atual.\n➤ [📉] - Ao utilizar esta forma, o usuário não poderá usar outras formas da Respiração do Sol por 2 turnos e perderá 1 usável em cada forma desta respiração.\n➤ [💨] - Usuário gastou 1.500.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 1 vez a cada 72 horas.\nㅤ\n➤ [☀️] - Técnica exclusiva do Filho do Sol.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

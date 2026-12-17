@@ -1,0 +1,48 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1406701666270576650",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "flute1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Flute Wolf Fangs](https://cdn.discordapp.com/attachments/873222931159855115/1476629435208826900/Flute_Demon27s_summoned_wolves.webp?ex=69a1d1d3&is=69a08053&hm=86570089f810ff2092391e4e3fd5d45bd8968a0e505d2628b8051fa309677f1f&)\" — Feitiços de Flauta.\nㅤ\n➤ [📖] -  Usuário invoca dois grandes lobos através de sua flauta para atacar o adversário.\nㅤ\n➤ [❤️] - Todos os lobos possuem 300.000 de HP.\n➤ [⭐️] - A cada turno um dos lobos irá atacar, causando 65.000 de dano. O usuário não poderá atacar até ambos os lobos morrerem.\n➤ [❗] - Adversário deve usar o comando \"+choose l1, l2\" quando for desferir um ataque para definir em quem seu golpe acertará. {Para ataques que acertam todos os adversários, isto não se aplica}\n➤ [⚡] - Os lobos podem desviar de ataques apenas quando o requisito de velocidade for de 500.000 ou abaixo. Os lobos usam o mesmo nível de reflexo do usuário e podem usar a defesa oni de acordo com esse nível.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no cálculo do dano dos lobos.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "flute2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Flute Death Song](https://cdn.discordapp.com/attachments/886736221747965982/1429775252925190247/d404b55d-5640-4754-917b-691d760dbe0c.jpeg?ex=68f75d78&is=68f60bf8&hm=45dc906d054e78c4920a443ed222c5a0822258523384990bdafac7c9bcd80392&)\" — Feitiços de Flauta.\nㅤ\n➤ [📖] - O usuário toca sua flauta, atacando o sistema nervoso do adversário.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "flute3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Flute Dash](https://cdn.discordapp.com/attachments/873222931159855115/1476629672472346684/Flute_Demon_evades_Kyojuro27s_attack.webp?ex=69a1d20c&is=69a0808c&hm=60fc46c68db6181c9a968cecfa6b6f12116917ea81bda10cadd7f809b9b9d2cd&)\" — Feitiços de Flauta.\nㅤ\n➤ [📖] - O usuário pula, desviando do ataque do adversário e indo para trás do oponente.\nㅤ\n➤ [🛡] - Usuário desviou do ataque adversário.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "flute4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ —  {autor} - Usou... \"[Death Harmonic](https://cdn.discordapp.com/attachments/873222931159855115/1476629809743397086/Flute_Demon_Manga.webp?ex=69a1d22d&is=69a080ad&hm=0cd7754248ab37c00c1b039817798d8d56e8f97a80f525861edd529a62dd6a88&)\" — Feitiços de Flauta.\nㅤ\n➤ [📖] - Usuário toca sua flauta, atrapalhando completamente o sistema nervoso e os sentidos do adversário.\nㅤ\n➤ [❤️] - Usuário ganhou +100.000 de HP.\n➤ [📉] - Adversários não poderão fazer uso de seus sentidos até o fim da luta. Usuários de flexibilidade aprimorada não poderão fazer uso desta habilidade e aqueles com audição apurada ou aprimorada sofrerão +10.000 de dano adicional.\n➤ [🌀] - Usuário ganhou +100.000 de energia.\n➤ [💪] - Usuário causará +15.000 de dano em todas as técnicas ataques de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [💢] - Adversário não podera desviar do próximo ataque do usuário.\n➤ [📌] - Usável 1 vez em batalha, não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+import discord
+
+import config
+from game import (
+    ITEMS,
+    ROLLS,
+    SKILLS,
+    STATUS_ROLES,
+    character_class,
+)
+from utils import OwnerView, embed, role_ids
+
+SECTIONS = {"status": "📋 Status", "habilidades": "🔮 Habilidades", "itens": "🎒 Itens"}
+ROLE_LABELS = {
+    "forca": "Força",
+    "reflexo": "Reflexo",
+    "controle": "Controle",
+    "regen": "Regeneração",
+}
+
+
+def render(member, player, skills, section, affiliations=None):
+    roles = role_ids(member)
+    kind = character_class(roles)
+    label, picture, ranking = config.CLASSES.get(kind, ("Sem classe", "Apa", "rankhum"))
+    result = embed(f"{SECTIONS[section]} • {member.display_name}", f"{member.mention} · {label}")
+    result.set_thumbnail(url=member.display_avatar.url)
+    if player.get(picture):
+        result.set_image(url=player[picture])
+    if player.get("Cor"):
+        result.color = int(player["Cor"].lstrip("#"), 16)
+    if section == "itens":
+        rolls = [f"{name.capitalize()} · **{player[key]}**" for name, key in ROLLS.items()]
+        items = [f"{name} · **{player[name]}**" for name in ITEMS]
+        result.add_field(name="🎲 Rolls", value="\n".join(rolls))
+        result.add_field(name="Consumíveis", value="\n".join(items))
+    elif section == "habilidades":
+        for extra in (False, True):
+            names = [
+                f"{s['emoji']} `{i}` {s['name']}"
+                for i in skills
+                if (s := SKILLS[i])["extra"] == extra
+            ]
+            result.add_field(
+                name="Extras" if extra else f"Slots • {len(names)}/3",
+                value="\n".join(names) or "Nenhuma",
+                inline=False,
+            )
+    else:
+        fields = ["Vida", "Velocidade"]
+        if kind not in (config.ONI, config.MUZAN):
+            fields.append("Fôlego")
+        if kind in (None, config.ONI, config.MUZAN):
+            fields.append("Energia")
+        for field in fields:
+            value = 10000 if kind == config.MUZAN else player[field]
+            result.add_field(name=field, value=f"{value}K")
+        if kind != config.MUZAN:
+            for key, name in (
+                ("Pontos", "Pontos"),
+                ("PontosS", "Pontos semanais"),
+                ("Kills", "Kills"),
+            ):
+                result.add_field(name=name, value=str(player[key]))
+            if kind in (None, config.ONI, config.HYBRID):
+                result.add_field(name="Sangue", value=f"{player['Sangue']}%")
+
+        def mentions(key):
+            return " ".join(f"<@&{r}>" for r in STATUS_ROLES[key] if int(r) in roles) or "Nenhum"
+
+        result.add_field(name="Rank", value=mentions(ranking), inline=False)
+        for key, name in ROLE_LABELS.items():
+            if key == "controle" and kind in (config.ONI, config.MUZAN):
+                continue
+            if key == "regen" and kind not in (config.ONI, config.HYBRID, config.STUDENT):
+                continue
+            result.add_field(name=name, value=mentions(key))
+        for key, label in (
+            ("familias", "Famílias"),
+            ("respiracoes", "Respirações"),
+            ("kekkijutsus", "Kekkijutsus"),
+            ("vips", "VIPs"),
+        ):
+            if affiliations and affiliations[key]:
+                result.add_field(
+                    name=label,
+                    value=" · ".join(name.title() for name in affiliations[key]),
+                    inline=False,
+                )
+    return result
+
+
+class ProfileView(OwnerView):
+    def __init__(self, ctx, member):
+        super().__init__(ctx.author.id)
+        self.member = member
+        self.db = ctx.bot.db
+        for section, title in SECTIONS.items():
+            emoji, label = title.split()
+            button = discord.ui.Button(label=label, emoji=emoji, custom_id=section)
+            button.callback = self.navigate
+            self.add_item(button)
+
+    async def page(self, section):
+        for button in self.children:
+            button.style = (
+                discord.ButtonStyle.primary
+                if button.custom_id == section
+                else discord.ButtonStyle.secondary
+            )
+        member = self.member.guild.get_member(self.member.id) or self.member
+        links = None
+        async with self.db.session(self.member.guild.id) as db:
+            if section == "status":
+                await db.sync_roles(member.id, role_ids(member))
+                links = await db.affiliations(member.id)
+            player = await db.player(self.member.id)
+            skills = await db.skills(self.member.id)
+        return render(member, player, skills, section, links)
+
+    async def navigate(self, interaction):
+        section = interaction.data["custom_id"]
+        await interaction.response.edit_message(embed=await self.page(section), view=self)

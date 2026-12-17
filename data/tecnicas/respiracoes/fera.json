@@ -1,0 +1,119 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014721009171050496",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "fera1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ugachi Nuki](https://tenor.com/bRnYi.gif)\" — Respiração da Fera, 1ª Presa.\nㅤ\n➤ [📖] - O usuário perfura o pescoço do alvo com ambas as lâminas.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [💨] - Usuário gastou 35.000 de fôlego no uso da técnica.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kirisaki](https://tenor.com/view/inosuke-kimetsu-no-yaiba-demon-slayer-gif-21719682)\" — Respiração da Fera, 2ª Presa.\nㅤ\n➤ [📖] - O usuário desfere um corte duplo com ambas as lâminas num formato de X.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kuizaki](https://media.discordapp.net/attachments/919665780289855508/1264035939668463679/Inosuke_using_Fang_Three_Devour_on_Horned_Demon.gif?ex=669c68b4&is=669b1734&hm=5384cad31e75a6d75ab8416e7e537dbeaf018efccefccf52abc4e2bedbea2235&=)\" — Respiração da Fera, 3ª Presa.\nㅤ\n➤ [📖] - O usuário desfere simultaneamente dois cortes horizontais mirando no pescoço do alvo para decapita-lo.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 90.000 de vida.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➥ — Forma de Desvio:\nㅤ\n➤ [🛡️] - Usuário desviou e contra-atacou o adversário, causando 25.000 de dano.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kiri Komazaki](https://media.discordapp.net/attachments/919665780289855508/1264035925516750879/Inosuke_uses_Fourth_Form_against_Enmu.gif?ex=669c68b1&is=669b1731&hm=2cbb18295500bdf4ef0bdf2e9097c0b1504e021e5111d8c0f41908a488bf4906&=)\" — Respiração da Fera, 4ª Presa.\nㅤ\n➤ [📖] - O usuário executa múltiplos cortes duplos diagonais com ambas as espadas.\nㅤ\n➤ [❤️] - Adversário perde 20.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 3 adversários.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kuruizaki](https://media.discordapp.net/attachments/919665780289855508/1264043150792593448/Inosuke_uses_Fifth_Form_against_Enmu.gif?ex=669c6f6b&is=669b1deb&hm=4026b007ef0cac0fb766d063ee6146bb2b3186c65412f105815dbfc913add870&=)\" — Respiração da Fera, 5ª Presa.\nㅤ\n➤ [📖] - O usuário corta tudo e em todas as direções enquanto estiver no meio do ar.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em combate.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 3 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 25.000 de dano.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ranguigami](https://cdn.discordapp.com/attachments/886736221747965982/1474967317699104888/Inosuke_uses_his_Palisade_Bite_technique.webp?ex=699bc5dc&is=699a745c&hm=c26ef2feca40affff89e7458fa6a6bb4c2b67651bd576e74c24720a006823df3&)\" — Respiração da Fera, 6ª Presa.\nㅤ\n➤ [📖] - O usuário executa múltiplos cortes com ambas as espadas em ambas as direções num movimento similar ao de uma serra.\nㅤ\n➤ [💔] - Adversário perde todo seu HP.\n➤ [💨] - Usuário gastou 80.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera7": {
+      "requires": [
+        {
+          "roles": [
+            "985201543512985630",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ],
+          "message": "Técnica exclusiva do Hashira da Fera."
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kūkan Shikikaku](https://tenor.com/view/inosuke-madeira-gif-24435846)\" — Respiração da Fera, 7ª Presa.\nㅤ\n➤ [📖] - O usuário utiliza seu sentido de toque para identificar a posição de seus inimigos e suas fraquezas ao sentir leves mudanças no ar.\nㅤ\n➤ [🧭] - Usuário conseguiu localizar todos os indivíduos dentro da categoria em que se encontra.\n➤ [⭐] - Esta técnica pode ser utilizada para entrar em batalhas já começadas. {Até no máximo 10 turnos depois que a luta começou}.\n➤ [⭐] - Caso o usuário tenha o sentido de tato apurado, ele poderá localizar todos os indivíduos nas categorias acima e abaixo dele até no máximo 5 canais de distância de sua localização atual.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 1 vez a cada 30 minutos.\nㅤ\n➤ [🐗] - Técnica exclusiva do Hashira da Fera.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Bakuretsu Mōshin](https://cdn.discordapp.com/attachments/873222931159855115/1436213500610351184/Inosuke_uses_his_Explosive_Rush_technique.gif?ex=690ec98e&is=690d780e&hm=3e721ad7274304a960996397254c6d384b80d8fd50e693cb77152871a2e44afd&)\" — Respiração da Fera, 8ª Presa.\nㅤ\n➤ [📖] - O usuário avança até o alvo à velocidades ofuscantes, ignorando todos os ataques.\nㅤ\n➤ [⭐] - Usuário ficará vulnerável ao próximo ataque do oponente. No entanto, o próximo ataque do usuário se torna impossível de ser defendido e desviado. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [💨] - Usuário gastou 10.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shin - Unerizaki](https://cdn.discordapp.com/attachments/886736221747965982/1477761072797843578/Extending_Bendy_Slash.webp?ex=69a5efbf&is=69a49e3f&hm=0350df2c45c2f70d59857b7ba178b8957121047b743de9901f48df5c1565f27d&)\" — Respiração da Fera, 9ª Presa.\nㅤ\n➤ [📖] - O usuário desloca suas juntas do braço para aumentar o alcance do ataque, e então executa um golpe com um movimento veloz.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [💨] - Usuário gastou 60.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera10": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Enten Senga](https://cdn.discordapp.com/attachments/886736221747965982/1477761062102110391/Whirling_Fangs.webp?ex=69a5efbc&is=69a49e3c&hm=2ad7337d601fb68e154f24542c25aeb7a801d268b4cee3cffe34ce468b3a4078&)\" — Respiração da Fera, 10ª Presa.\nㅤ\n➤ [📖] - O usuário rapidamente gira ambas as espadas num movimento circular, defletindo qualquer ataque inimigo como projéteis.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [⭐] - Esta técnica pode afastar o ar gélido de \"-doma3\", mas não desfaz o efeito de anular a concentração total.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "fera11": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Omoitsuki no Nagesaki](https://cdn.discordapp.com/attachments/886736221747965982/1475985737773093017/Sudden_Throwing_Strike.webp?ex=699f7a56&is=699e28d6&hm=5639db62c8596f66e97a04d875a0d42a14610032226a5684f5f86aeb27d0a51b&)\" — Respiração da Fera, 11ª Presa.\nㅤ\n➤ [📖] - O usuário joga ambas as espadas num movimento giratório até seu adversário.\nㅤ\n➤ [❤️] - Adversário perde 75.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 2 para saber quantos acertos houveram.\n➤ [⭐] - Esta técnica pode ser utilizada mesmo quando o usuário estiver sobre efeito de prisão. Caso usado desta forma, o usuário ainda não escapará deste efeito.\n➤ [💨] - Usuário gastou 80.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [❗] - Após lançar ambas as espadas, o usuário precisará usar o comando \"+choose pegou, não, pegou, não\", para saber se conseguiu recuperar suas espadas nichirin.\n➤ [❌] - Caso não consiga recuperar suas nichirin, o usuário não poderá fazer mais uso das técnicas de respiração.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

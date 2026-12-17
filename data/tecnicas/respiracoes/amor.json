@@ -1,0 +1,57 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014647836937293915",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "amor1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hatsukoi no Wananaki](https://cdn.discordapp.com/attachments/979141953478348862/1475662563826991287/810270301971546131.gif?ex=699e4d5b&is=699cfbdb&hm=43832b11d5e9a41a8438de29830fb8451695f17733599840e20a92b01f67f395&)\" — Respiração do Amor, 1ª Forma.\nㅤ\n➤ [📖] - O usuário avança e executa um único corte que serpenteia por todo o alvo, acertando múltiplas áreas com este único ataque.\nㅤ\n➤ [❤️] - Adversário perde 40.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "amor2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ōnō Meguru Koi](https://cdn.discordapp.com/attachments/979141953478348862/1475662554490732585/810270301971546131.gif?ex=699e4d59&is=699cfbd9&hm=dff60545d2bf51450862fe02618acb0ef4ad33a2cafa5007524b85c47b5f2cb4&)\" — Respiração do Amor, 2ª Forma.\nㅤ\n➤ [📖] - O usuário executa um único ataque de longa preparação, similar ao movimento de um chicote, que corta o alvo em diferentes ângulos.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "amor3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Koi Neko Shigure](https://cdn.discordapp.com/attachments/1555696558614380694/1563307493495545866/Pokemon__Indigo_League_On_Hold_-_EP_10__Leafeon_and_the_Hidden_Village.gif?ex=6add270f&is=6adbd58f&hm=a7d39b98b7c8c56cf5ed540ce67690835eb2a05290f26d9ae8da80428f4d1507&)\" — Respiração do Amor, 3ª Forma.\nㅤ\n➤ [📖] - O usuário salta e executa múltiplos cortes arqueados em rápida sucessão.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 10.000 de HP para cada golpe.\n➤ [🎲] - Usuário deverá usar um roll 15 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 2 turnos para usar novamente.\nㅤ\n➥ — Forma de Esquiva:\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário e contra-atacou, causando 30.000 de dano.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "amor4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Yurameku Renjō - Midarezume](https://klipy.com/gifs/mitsuri-love-breathing)\" — Respiração do Amor, 5ª Forma.\nㅤ\n➤ [📖] - O usuário salta no ar antes de fazer uma cambalhota e executar diversos golpes sinuosos e velozes que essencialmente formam um tornado de cortes.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 350.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os oponentes em batalha, inclusive aqueles atrás de invocações. {Exceto \"-doma9\"}.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "amor5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Neko Ashi Koi Kaze](https://tenor.com/imAHPxKZPwQ.gif)\" — Respiração do Amor, 6ª Forma.\nㅤ\n➤ [📖] - O usuário estende totalmente a lâmina da espada para executar um golpe arqueado antes de retraí-la e estende-la mais uma vez, fazendo-o em rápida sucessão para formar uma camada de cortes.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 30.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 7 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

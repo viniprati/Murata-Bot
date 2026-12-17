@@ -1,0 +1,162 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014642555020906516",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "agua1": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://tenor.com/view/water-breathing-first-kata-tanjiro-gif-23184040",
+              "https://imgur.com/a/1Bp4Iza"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Minamogiri]({opcao1})\" — Respiração da Água, 1ª Forma.\nㅤ\n➤ [📖] - O usuário executa um único corte horizontal na intenção de decapitar o alvo.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Usável apenas 2 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua2": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://imgur.com/a/SARDSFP",
+              "https://tenor.com/view/sawunn-gif-20510822"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Mizu Guruma]({opcao1})\" — Respiração da Água, 2ª Forma.\nㅤ\n➤ [📖] - O usuário salta afrente e gira o corpo num front flip, executando um único ataque vertical num movimento circular.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua3": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://tenor.com/bvp2z.gif",
+              "https://imgur.com/a/4NBbHvc"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ryūryū Mai]({opcao1})\" — Respiração da Água, 3ª Forma.\nㅤ\n➤ [📖] - O usuário balança e inclina a lâmina num movimento sinuoso junto ao corpo e dança num padrão fluido como a água, cortando tudo em seu caminho.\nㅤ\n➤ [❤️] - Adversário perde 45.000 de HP.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [💢] - Caso o adversário tenha um reflexo maior ou igual ao do usuário, o ataque se torna impossível de desviar. Já caso o adversário tenha um reflexo menor, este ataque se torna impossível de defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável apenas 3 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Uchishio - Ran](https://tenor.com/bQ9yj.gif)\" — Respiração da Água, 4ª Forma (Aprimorada).\nㅤ\n➤ [📖] - Uma versão aprimorada de Uchishio, onde o usuário executa ataques e cortes consecutivos com maior precisão para atingir um alvo específico numa batalha caótica.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 20.000 de HP para cada acerto.\n➤ [🎲] - Usuário deve usar um roll 5 para saber quantos cortes conseguiu efetuar.\n➤ [⭐] - Caso o usuário seja mais rápido que o adversário, esta forma causará +10.000 de dano adicional.\n➤ [💨] - Usuário gastou 85.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 2 vezes por batalha.\nㅤ\n➥ — Forma de Esquiva:\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário e contra-atacou, causando 20.000 de dano.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kanten no Jiu](https://imgur.com/a/0T20B7W)\" — Respiração da Água, 5ª Forma.\nㅤ\n➤ [📖] - O usuário muda o aperto na espada e executa o oponente num único golpe fluído que causa de pouca a nenhuma dor. É um \"golpe de misericórdia\" usado quando o oponente se rende por conta própria.\nㅤ\n➤ [💔] - Adversário perde todo seu HP.\n➤ [💨] - Usuário gastou 60.000 de fôlego no uso da técnica.\n➤ [❗] - Usável apenas caso o adversário se renda e, por consequência, aceite morrer.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Nejire Uzu](https://imgur.com/a/ZCYwJMT)\" — Respiração da Água, 6ª Forma.\nㅤ\n➤ [📖] - O usuário gira o corpo, usando a lâmina da espada para executar um movimento de rodopio feroz que gira um vórtice de ar para triturar tudo pego dentro de sua corrente como uma enorme lâmina afiada. Seu efeito e eficiência aumenta ainda mais abaixo d'água onde o usuário pode puxar a água ao redor até a espada para criar correntes giratórias para melhorar seus cortes.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 350.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 30.000 de dano.\n➤ [💢] - Impossível defender.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável 2 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua7": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://tenor.com/view/tanjiro-demon-slayer-kimetsu-no-yaiba-water-breathing-shizuku-hamon-tsuki-gif-19842245",
+              "https://cdn.discordapp.com/attachments/873222931159855115/1436860081445798029/Drop_Ripple_Thrust_28Anime29.webp?ex=691123ba&is=690fd23a&hm=11e691a436a5273e8905c098f597fc25e93cb321bedbd2c0dbf1aae681cccb80&"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shizuku Hamon Tsuki - Kyoku]({opcao1})\" — Respiração da Água, 7ª Forma. (Modificada)\nㅤ\n➤ [📖] - Uma modificação da sétima forma comum onde, o usuário ao invés de executar uma estocada veloz na intenção de atacar, ele usa um golpe que acerta um ângulo específico correspondente a estrutura da espada ao qual nulifica o impacto e o impulso de um objeto em movimento.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque do adversário.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Takitsubo](https://tenor.com/view/kimetsu-no-yaiba-tanjiro-kamado-eight-form-waterfall-basin-water-pillar-gif-14827579)\" — Respiração da Água, 8ª Forma.\nㅤ\n➤ [📖] - O usuário corta o alvo verticalmente num movimento fluído como água que é mais efetivo quando usado ao cair.\nㅤ\n➤ [❤️] - Adversário perde 75.000 de HP.\n➤ [💨] - Usuário gastou 35.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua9": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://tenor.com/bvp2P.gif",
+              "https://imgur.com/a/BsF4LNq"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Suiryū Shibuki - Ran]({opcao1})\" — Respiração da Água, 9ª Forma.\nㅤ\n➤ [📖] - O usuário altera seu movimento com os pés, de uma maneira que minimiza o tempo de pouso e a superfície que é necessária para novamente se movimentar, permitindo que o usuário possa se mover ser quaisquer limites. Ideal quando lutando num ambiente sem chão ou ponto de apoio.\nㅤ\n➤ [⭐] - Usuário causará +25.000 de dano no próximo ataque.\n➤ [💨] - Usuário gastou 45.000 de fôlego no uso da técnica.\n➤ [❗] -  Não gasta turno de ataque.\n➤ [📌] - Usável apenas 2 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua10": {
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://tenor.com/view/tanjiro-demon-slayer-kimetsu-no-yaiba-water-breathing-seisei-ruten-gif-19842264",
+              "https://imgur.com/a/ERAMzO0"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Seisei Ruten]({opcao1})\" — Respiração da Água, 10ª Forma.\nㅤ\n➤ [📖] - O usuário avança até o alvo enquanto executa um ataque contínuo e fluido com a lâmina que aumenta em força e velocidade com o tempo usando do impulso. O ataque aparentemente toma a forma de um dragão japonês feito de água ao qual acompanha o usuário em batalha.\nㅤ\n➤ [❤️] - Adversário perde 130.000 de HP.\n➤ [💨] - Usuário gastou 150.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar.\n➤ [⭕️] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "agua11": {
+      "requires": [
+        {
+          "roles": [
+            "1014644551752888372",
+            "1115067113552482315",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ],
+          "message": "Para utilizar a forma, é necessário aprender todas as formas da respiração da água e ser da familia Tomioka."
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "choices": [
+            [
+              "https://cdn.discordapp.com/attachments/873222931159855115/1455438911114313769/Giyu_using_Eleventh_Form_on_Rui27s_attack.webp?ex=6954ba9d&is=6953691d&hm=0d8fdbe74419e23436193ded352b6576a337152937b4ea4d77a5f63fe3be3a49&",
+              "https://imgur.com/a/rCrjwTA"
+            ]
+          ],
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Nagi]({opcao1})\" — Respiração da Água, 11ª Forma.\nㅤ\n➤ [📖] - O usuário cessa todo o movimento no corpo e entra num estado de total tranquilidade, defletindo, bloqueando ou cortando qualquer ataque numa velocidade imperceptível com a espada. Entretanto, sua efetividade é limitada pois ataques numerosos podem quebrar este efeito.\nㅤ\n➤ [❌] - Usuário anula os ataques direcionados a ele e contra-ataca, causando 150.000 de dano.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📍] - Esta técnica não pode ser utilizada para fugir de combates, \"-segurar\", entre outros.\n➤ [📌] - Usável apenas 2 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

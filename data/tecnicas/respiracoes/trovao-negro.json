@@ -1,0 +1,64 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014644405686239323",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "trovao-negro1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Raikiri](https://tenor.com/view/demon-slayer-demon-slayer-infinity-castle-demon-slayer-funny-zenitsu-kaigaku-gif-16166681805792991191)\" — Respiração do Trovão Negro.\nㅤ\n➤ [📖] - O usuário desembainha sua nichirin e inicia uma arrancada à velocidades ofuscantes na intenção de decapitar o adversário antes que ele sequer possa reagir, logo após devolvendo a lâmina para a bainha. Esta técnica é extremamente similar ao Laijutsu e seus movimentos são descritos como sendo o \"trovão rasgando pelo ar\".\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 350.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "trovao-negro2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Inadama](https://imgur.com/a/01J8i0z)\" — Respiração do Trovão Negro, 2ª Forma.\nㅤ\n➤ [📖] - O usuário lança cinco cortes arqueados acompanhados por trovões em rápida sucessão.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [💨] - Usuário gastou 45.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes por batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡] - Usuário bloqueou o ataque adversário.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso desta defesa.\n➤ [📌] - Usável 4 vezes por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "trovao-negro3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shūbun Seirai](https://imgur.com/a/DSmRNYo)\" — Respiração do Trovão Negro, 3ª Forma.\nㅤ\n➤ [📖] - O usuário rapidamente circula ao redor do seu inimigo e o ataca com uma série de grandes cortes arqueados por todas as direções, cercando-o com uma série de pós-imagens.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [🩸] - Adversário perde 20.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 650.000 de velocidade para tentar desviar do golpe.\n➤ [⭕️] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "trovao-negro4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Enrai](https://imgur.com/a/xdF31ka)\" — Respiração do Trovão Negro, 4ª Forma.\nㅤ\n➤ [📖] - O usuário cria uma bola de eletricidade que lança fortes ondas de trovões multi-direcionais de longe.\nㅤ\n➤ [❤️] - Adversário perde 120.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [⛓️] - Ao ser acertado pelo golpe, o adversário ficará paralisado por 1 turno, sem poder reagir ao próximo ataque do usuário. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 750.000 de velocidade para tentar desviar do golpe.\n➤ [⭕️] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "trovao-negro5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Netsu Kairai](https://imgur.com/a/d6fQZfD)\" — Respiração do Trovão Negro, 5ª Forma.\nㅤ\n➤ [📖] - O usuário entra em forma e balança a espada para frente, eletrocutando o alvo com trovões.\nㅤ\n➤ [❤️] - Adversário perde 10.000 para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 12 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 60.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "trovao-negro6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Dengō Raigō](https://imgur.com/a/YPrSonz)\" — Respiração do Trovão Negro, 6ª Forma.\nㅤ\n➤ [📖] - O usuário desfere um corte horizontal, que libera uma série de poderosos trovões de longo alcance. A quantidade e o alcance do ataque o torna difícil de se evadir.\nㅤ\n➤ [❤️] - Adversário perde 200.000 de HP.\n➤ [💨] - Usuário gastou 90.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar. Ao defender, o adversário receberá metade do dano total do golpe. {Dano garantido}.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

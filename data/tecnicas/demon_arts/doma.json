@@ -1,0 +1,88 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014651149183357020",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "doma1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hasuhagōri](https://imgur.com/a/vI4pvP8)\" — Criocinese.\nㅤ\n➤ [📖] - O usuário executa um golpe com o leque para frente que cria fragmentos de gelo afiados seguidas de várias flores lótus de gelo.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turnos] pelo sangramento causado.\n➤ [⭐] - Em locais com a presença de água ou gelo, esta técnica se torna impossível de ser defendida.\n➤ [🌀] - Usuário gastou 20.000 de energia no uso da técnica.\n➤ [📌] - Sem limite para uso.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário. Em locais com presença de água ou gelo, esta forma causará 45.000 de dano.\n➤ [🌀] - Usuário gastou 20.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doma2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Karesono Shizuri](https://media.discordapp.net/attachments/919665780289855508/1265435136204210246/1000.png?ex=68bf584f&is=68be06cf&hm=bdd991eac321f6ea8e0a248cf2770c80a82bd0bf8ff7b1554021f5193d2f1a67&=&format=webp&quality=lossless&width=673&height=636)\" — Criocinese.\nㅤ\n➤ [📖] - Uma série de 8 a 10 golpes consecutivos com o leque que geram fragmentos afiados de gelo que cortam o inimigo em pedaços.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 50.000 de dano.\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doma3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Itegumori](https://tenor.com/view/douma-gif-25346358)\" — Criocinese.\nㅤ\n➤ [📖] - O usuário cria uma imensa onda de ar gélido e usa seus leques para espalhá-lo.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP por [2 turnos].\n➤ [⭐] - O ar gélido permanecerá no campo de batalha, inutilizando o uso do comando \"-respirar\", e impossibilitando que os adversários ativem Lâmina Carmesim e Marca do Caçador enquanto o ar gélido estiver no campo de batalha. Adversários que sejam espadachins sofrerão 30.000 de dano ao usar qualquer forma de respiração.\n➤ [🌀] - Usuário gastou 150.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica. Os clones de gelo do usuário causarão 25.000 de dano adicional por turno. {Caso estejam invocados}.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doma4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Tsuru Renge](https://media.discordapp.net/attachments/1035311837899661372/1197266378885963887/Lotus_Vines-1-1.png?ex=66a15ab4&is=66a00934&hm=1d0564917b6ceb87226ada2a48021c712b59d912c1ad0224c7a771733a996b4a&=&format=webp&quality=lossless&width=761&height=468)\" — Criocinese.\nㅤ\n➤ [📖] - O usuário cria diversas flores de lótus feitas inteiramente de gelo e grandes vinhas de gelo que estendem seu alcance para capturarem ou cortarem seu adversário.\nㅤ\n➤ [❤️] - Adversário perde 20.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [⛓️] - Com um roll de 4 ou acima, o adversário ficará imobilizado por 1 turno, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 3 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doma5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kanretsu no Shirahime](https://cdn.discordapp.com/attachments/1035311837899661372/1197266381314470009/Cold_White_Princesses-1.png?ex=66a15ab5&is=66a00935&hm=e75e2b606c441092f73ed9210f9567ed23d0985014e532b4ab014ec61b1eb690&)\" — Criocinese.\nㅤ\n➤ [📖] - O usuário cria a parte superior do corpo de 2 figuras humanoides femininas usando gelo que brotam no fim das flores de lótus e que possuem a habilidade de assoprar ar gelado na direção do adversário. O ar gélido que é criado por esta técnica é frio o bastante para conseguir até mesmo congelar instantaneamente água e pontes de gelo, possuindo também um longo alcance.\nㅤ\n➤ [⛓️] - Sendo acertado parcialmente por esta técnica, o adversário ficará imobilizado por 1 turno. Caso acerte em cheio, ficará 2 turnos sem poder reagir aos próximos ataques. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⭐] - Ambas as princesas permanecem em campo por 2 turnos, permitindo o usuário defender ataques normalmente indefensáveis ou desviar de ataques normalmente indesviáveis.\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doma6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Fuyuzare Tsurara](https://imgur.com/a/D1sZWa5)\" — Criocinese.\nㅤ\n➤ [📖] - O usuário cria múltiplas estalactites afiadas para impalar o alvo.\nㅤ\n➤ [❤️] - Adversário perde 10.000 para cada acerto. Os clones causarão 5.000 de dano.\n➤ [🎲] - Usuário deverá usar um roll 15 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 90.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 5 vezes em batalha, mas deve-se esperar 1 turno para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doma7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Chiri Renge](https://media.discordapp.net/attachments/876483057790636053/921415098025771008/1000.png?ex=66a115ae&is=669fc42e&hm=ccb8f40e12171d066b6ae93b09f360ca51faf5cd9ce19b64f8713f169df51927&)\" — Criocinese.\nㅤ\n➤ [📖] - O usuário balança seus leques e cria uma tempestade de fragmentos de gelo afiados com o formato de pétalas de flores de lótus. Sendo esta uma técnica de longo alcance.\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [🩸] - Adversário perde 20.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível desviar sem ter o sentido de visão apurada. Caso desvie, sofrerá metade do dano total desta técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doma8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kesshō no Miko](https://media.discordapp.net/attachments/919665780289855508/1265462763728142358/1000.png?ex=66a1998a&is=66a0480a&hm=96094fab031747af84dbf492b136ca8e7f97be8c10db4f5065f9d2b71bf81320&=&format=webp&quality=lossless&width=682&height=468)\" — Criocinese.\nㅤ\n➤ [📖] - O usuário cria duas réplicas em miniatura de si mesmo para batalhar contra seus adversários. Os clones possuem praticamente a mesma habilidade e proficiência do usuário além de serem totalmente capazes de usarem qualquer uma das técnicas dele, ainda que não no mesmo calibre.\nㅤ\n➤ [❤️] - Ambos os clones possuem 250.000 de HP.\n➤ [⭐] - Os clones repetem somente as técnicas desta kekkijutsu 3 vezes mas causarão metade do dano total.  Graças a repetição, o adversário terá de defender ou desviar 3 vezes.\n➤ [⚡️] - Os clones não poderão defender ou desviar de ataques.\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "doma9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Muhyō - Suiren Bosatsu](https://media.discordapp.net/attachments/1035311837899661372/1197266382551789658/Rime_Waterlily_Bodhisattva-1.png?ex=66a15ab5&is=66a00935&hm=19c636ac6cad7a57cea0e8d7d0ca34180cbce168db51bc05e7f35a192d4a0bf6&format=webp&quality=lossless&width=649&height=473&)\" — Criocinese.\nㅤ\n➤ [📖] - O usuário cria uma enorme estatua de Bodhisattva rodeada por flores de lótus feitas de gelo. Sua mais notável característica é a habilidade de gerar enormes ventanias de ar gélido de sua boca e executar ataques físicos poderosos usando seus enormes braços. Ele também pode pegar adversários com as mãos.\nㅤ\n➤ [❤️] - O enorme Bodhisattva possui 20% do HP original do usuário ou 450.000 de HP. {De acordo com a preferência do mesmo}.\n➤ [⭐] - O usuário deverá usar o comando \"-buddha\" para ver o que a estátua decidiu fazer. O Bodhisattva não pode ser utilizado enquanto os clones do comando \"-doma8\" estiverem vivos.\n➤ [⚡️] - A estátua não poderá defender ou desviar de ataques. {Técnicas HK retiram metade de seu HP}.\n➤ [📌] - Usável apenas 1 vez por batalha e apenas aos 50% de HP ou abaixo.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014645129673457724",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "inseto1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Chō no mai: Tawamure](https://imgur.com/a/DQqWt5o)\" — Respiração do Inseto.\nㅤ\n➤ [📖] - O usuário salta e avança até o alvo, o perfurando diversas vezes com a lâmina para ingerir veneno no que aparenta ser apenas um golpe.\nㅤ\n➤ [❤️] - Adversário perde 15.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🧪] - Adversário perde 30.000 de HP adicionais durante [1 turno] pelo veneno injetado.\n➤ [💨] - Usuário gastou 35.000 de fôlego no uso da técnica.\n➤ [💊] - Caso o usuário tenha aprendido perícias médicas, o veneno dura dois turnos.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "inseto2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hōga no mai: Manabiki](https://imgur.com/a/4Y8vBFC)\" — Respiração do Inseto.\nㅤ\n➤ [📖] - O usuário avança até o alvo à velocidades ofuscantes e usa do impulso e da velocidade para aumentar a força de uma única estocada para causar danos e injetar veneno no oponente.\nㅤ\n➤ [❤️] - Adversário perde 40.000 de HP.\n➤ [💔] - Caso o adversário seja um humano, o adversário perde todo seu HP.\n➤ [🧪] - Adversário perde 30.000 de HP adicionais por [1 turno] pelo veneno injetado.\n➤ [💊] - Caso o usuário tenha aprendido perícias médicas, o veneno dura dois turnos.\n➤ [💨] - Usuário gastou 45.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "inseto3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Seirei no mai: Fukugan Rokkaku](https://imgur.com/a/u0L6Ubw)\" — Respiração do Inseto.\nㅤ\n➤ [📖] - Uma técnica de seis golpes onde o usuário mira para causar danos e injetar múltiplas doses de veneno nos pontos fracos do alvo (como por exemplo o pescoço, coração, torso, etc.) para matá-lo com uma grande quantidade de veneno.\nㅤ\n➤ [❤️] - Adversário perde 10.000 de vida para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🧪] - Adversário perde 15.000 de HP adicionais por [1 turno] para cada acerto por conta do veneno injetado.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "inseto4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Gokō no mai: Hyakusoku Jabara](https://imgur.com/a/nW1gHrZ)\" — Respiração do Inseto.\nㅤ\n➤ [📖] - Uma técnica onde o usuário usa de toda a velocidade para correr num padrão de zigue-zague para confundir o oponente e criar uma abertura para poder atravessar diretamente o pescoço do oponente e injetar veneno o bastante para matá-lo, com a força e poder deste golpe sendo aprimorado ainda mais pelo impulso. De tão poderosa, esta técnica pode destruir uma ponte de madeira.\nㅤ\n➤ [⭐] - Usuário causará +10.000 de dano no próximo ataque.\n➤ [💢] - O próximo ataque do usuário será impossível de desviar.\n➤ [❗] - Apenas ataques com dano de 110.000 ou abaixo na forma original podem ser usados posteriormente a esta forma. {Apenas a respiração da serpente é exceção a esta regra. Formas da respiração da pedra não poderão ser usadas após esta.}\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [❗] - Não gasta turno de ataque.\n➤ [🦋] - Para utilizar a forma, é necessário ter 800.000 de velocidade.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "inseto5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hanmyōka no mai: Saikei](https://tenor.com/bMkzE.gif)\" — Respiração do Inseto. (Técnica criada).\nㅤ\n➤ [📖] - Através do manejo veloz de sua espada, o usuário  rapidamente desfere cortes arqueados ao oponente, injetando venenos no processo.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 10.000 de dano.\n➤ [🧪] - Adversário perde 15.000 de HP adicionais pelo veneno injetado e tem sua regeneração anulada por 1 turno.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar ou defender. {Dano garantido}.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "inseto6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Chō no mai: Hakana](https://tenor.com/bdZwR.gif)\" — Respiração do Inseto. (Técnica criada).\nㅤ\n➤ [📖] - Usando de sua agilidade e corpo leve, o usuário rapidamente desvia do ataque adversário.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [💨] - Usuário gastou 40.000 de fôlego no uso da técnica.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "inseto7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Mōka no mai: Sessaku no Sasoi](https://imgur.com/a/O8bkHyO)\" — Respiração do Inseto.\nㅤ\n➤ [📖] - O usuário salta de uma superfície vertical e executa uma estocada frontal até o oponente antes de o rodear com uma confusa enxame de golpes por todos os lados, redirecionando os contra-ataques do oponente para entrar pela sua defesa e, finalmente, injetando uma grande dose de veneno pela abertura criada num golpe final.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [🧪] - Adversário perde 40.000 de HP adicionais por [1 turno] por conta do veneno injetado.\n➤ [⭐] - Contra-ataques não funcionarão contra esta técnica. Se usado após um, ela obtém um bônus de 20.000 de dano.\n➤ [💨] - Usuário gastou 120.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

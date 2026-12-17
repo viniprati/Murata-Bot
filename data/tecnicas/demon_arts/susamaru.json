@@ -1,0 +1,78 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014652161650610297",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "susamaru1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hiasobi Temari](https://media.discordapp.net/attachments/886736221747965982/903860976665903155/Susamaru_attacks_with_her_Temari.gif?ex=669e86e1&is=669d3561&hm=c7ba04b78f97ad22495fed489c5a9dc4840a3f04b26ee4ad9afbcdb4efd200b9&)\" — Manipulação de Bolas Temari.\nㅤ\n➤ [📖] - O usuário conjurou e atirou duas bolas de mão temari contra seu adversário.\nㅤ\n➤ [💔] - Adversário perde todo seu HP.\n➤ [❤️] - Caso o adversário seja oni, adversário perde 60.000 de HP.\n➤ [🌀] - Usuário gastou 45.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [⭐] - Adversário poderá defender usando o comando \"-combo-espada\", entretanto, as temari causarão 45.000 de dano. {Não contando a força do usuário}.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "susamaru2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kuikkusurōmari](https://tenor.com/view/susamaru-gif-18151513)\" — Manipulação de Bolas Temari.\nㅤ\n➤ [📖] - O usuário lança múltiplas bolas temari contra o adversário, sendo esta uma técnica que funciona melhor em espaços fechados.\nㅤ\n➤ [❤️] - Adversário perde 13.000 de Hp para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Em locais fechados como florestas ou com casas, este ataque se torna impossível de defender. Também é possível defender usando \"-combo-espada\", mas o adversário receberá metade do dano total.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "susamaru3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kyōryokunamari](https://media.discordapp.net/attachments/1083781820807647242/1092069318319157288/image0.gif?ex=669eff0f&is=669dad8f&hm=f4c419672568cfbd0af8eeec77692f8b4b5b6cbe1cd4bc10f2be439bf679a9fe&)\" — Manipulação de Bolas Temari.\nㅤ\n➤ [📖] - O usuário joga bolas temari para atacar ou bloquear ataques do oponente.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueia o ataque adversário e contra-ataca, causando 45.000 de dano.\n➤ [🌀] - Usuário gastou 25.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "susamaru4": {
+      "button": {
+        "key": "Susamaru4",
+        "label": "Dessa vez, eu vou pra cima com tudo!",
+        "style": "secondary"
+      },
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Setsuzokushi](https://media.discordapp.net/attachments/886736221747965982/903860975856394270/2ca6cd6294c760411352799935b605c8.gif?ex=669e86e1&is=669d3561&hm=77e9d075ddbe32a3e7a56a13339cfa0dee98d134285f82855be637aecb9eae89&)\" — Manipulação de Bolas Temari.\nㅤ\n➤ [📖] - O usuário criou mais 4 braços extras para aumentar seu poder destrutivo e a velocidade de seus ataques.\nㅤ\n➤ [🌀] - Usuário ganhou +100.000 de energia.\n➤ [⚡️] - Usuário ganhou +250.000 de velocidade.\n➤ [🛡️] - O usuário ganha uma resistência de 10.000.\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas ataques de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [💢] - Adversário não poderá desviar do próximo ataque do usuário. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🔓] - Técnicas desbloqueadas: \"-susamaru5\", \"-susamaru6\" e \"-susamaru7\".\n➤ [📌] - Usável apenas 1 vez por batalha. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "susamaru5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Rokurenmari](https://tenor.com/view/demon-slayer-kimetsu-no-yaiba-anime-tanjiro-arrow-demon-gif-17519792)\" — Manipulação de Bolas Temari.\nㅤ\n➤ [📖] - O usuário atira 6 bolas temari contra o adversário rapidamente com todo seu poder.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [🎲] - Usuário deverá usar um roll 100 para saber quantos golpes conseguiu acertar. Roll 50 ou acima acertará toda a técnica, enquanto com 49 ou abaixo, o adversário receberá metade do dano total da técnica.\n➤ [🌀] - Usuário gastou 75.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🏐] - É necessário usar \"-susamaru4\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "susamaru6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Marikeri](https://media.discordapp.net/attachments/1083781820807647242/1092070270644256869/image0.gif?ex=669efff2&is=669dae72&hm=304352247da765693c235a33618ea896760005a08129dfa29b8d64618eddcaa0&)\" — Manipulação de Bolas Temari.\nㅤ\n➤ [📖] - O usuário chuta ferozmente uma bola temari na direção do oponente.\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [🌀] - Usuário gastou 55.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender. Onis com quebra de maldição e a kekkijutsu de sangue explosivo {Nezuko} podem rebater a bola.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n➤ [🏐] - É necessário usar \"-susamaru4\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "susamaru7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Rasen Kemari](https://tenor.com/view/susamaru-demon-slayer-hinokami-kimetsu-no-yaiba-gif-23876536)\" — Manipulação de Bolas Temari.\nㅤ\n➤ [📖] - O usuário cria uma bola temari com todos seus seis braços e a gira, aumentando imensamente seu potencial e força cinética, depois, ele a chuta até o oponente.\nㅤ\n➤ [❤️] - Adversário perde 125.000 de HP.\n➤ [🎲] - Usuário deverá usar um roll 100 para saber se o adversário poderá desviar ou não. Caso caia 70 ou acima, o adversário não poderá desviar da bola. Roll de 69 ou menos, o adversário poderá reagir desviando ou defendendo.\n➤ [🌀] - Usuário gastou 85.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 300.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Ao defender, o adversário recebe metade do dano total da técnica. Caso desvie, o adversário receberá 55.000 de dano. {Dano garantido}.\n➤ [❗] - Caso o adversário seja um oni, ele poderá optar por rebater a bola com um chute usando um roll 100. Caso caia 70 ou acima, a bola voltará até o usuário que poderá rebater novamente com outro roll 100. Cada chute acrescentará 10.000 de dano adicional para a bola. Com um roll de 69 ou abaixo, a bola acertará aquele que falhou em rebater.\n➤ [📌] - Usável apenas com 150.000 de HP ou abaixo, e apenas 1 vez.\nㅤ\n➤ [🏐] - É necessário usar \"-susamaru4\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

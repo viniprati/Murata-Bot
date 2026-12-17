@@ -1,0 +1,73 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1031348447946743888",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "swamp1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Numachi no Seichō](https://cdn.discordapp.com/attachments/979141953478348862/1031304114694533120/1000.png?ex=669ec24d&is=669d70cd&hm=594dfccfd891874993fa794eaf1bb7668464580b60b85ac71caf06cf0bbd5a27&)\" — Domínio do Pântano.\nㅤ\n➤ [📖] - O usuário se divide em três clones, onde todos podem viajar pelas suas próprias poças e destruir o oponente pela sua vantagem numerosa.\nㅤ\n➤ [❤️] - Os clones possuem 20% do HP total do usuário.\n➤ [❗] - Adversário deve usar o comando \"+choose o, c1, c2\" quando for desferir um ataque para descobrir em quem seu golpe acertará. {Para ataques que acertam todos os adversários, isto não se aplica}.\n➤ [📉] - Os clones darão metade do dano total das técnicas.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [🛡️] - Os clones não podem defender de ataques, e podem desviar usando apenas o comando \"!desvio\", não importando o nível de reflexo do usuário.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "swamp2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Numachi no Machibuse](https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/f/fa/Tanjiro_and_Nezuko_vs_Swamp_Demon.gif)\" — Domínio do Pântano.\nㅤ\n➤ [📖] - Usando do domínio de suas poças, o usuário cria \"portais\" em várias direções para saltar e atacar o oponente com seus clones.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP por acerto.\n➤ [🎲] - Usuário deverá usar um roll 3 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 20.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 350.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso, mas pode ser usado apenas enquanto os clones estiverem vivos.\nㅤ\n➤ [🕳️] - É necessário usar \"-swamp1\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "swamp3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Numachi Sokkō](https://tenor.com/view/swamp-demon-demon-slayer-kimetsu-no-yaiba-gif-26093397)\" — Domínio do Pântano.\nㅤ\n➤ [📖] - O usuário executa um golpe veloz na direção de seu oponente.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "swamp4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Numachi Bōgyo](https://64.media.tumblr.com/9665aca77ac6f74617b8ca4cfd7db859/a90ce7370ac99215-b9/s1280x1920/d9b834084507d1b473912e5b9e3813781935e7eb.gif)\" — Domínio do Pântano.\nㅤ\n➤ [📖] - Com precisão, o usuário redireciona o ataque adversário e o contra-ataca ferozmente.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 20.000 de dano.\n➤ [🌀] - Usuário gastou 10.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "swamp5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Zankokuna Numa](https://tenor.com/m0MIUUiTkkE.gif)\" — Domínio do Pântano.\nㅤ\n➤ [📖] - O usuário utiliza a sua arte demoníaca para invocar um buraco para engolir seu oponente trazendo-o ao seu pântano, uma dimensão compacta ao qual seu interior possui as propriedades de um verdadeiro pântano.\nㅤ\n➤ [🕳️] - Adversário é absorvido e ficará preso no pântano pelos próximos 2 turnos.\n➤ [⛓️] - Adversário ficará imobilizado por 1 turno caso seja atingido pela técnica, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⭐] - Caso os clones do usuário ainda estejam vivos, o adversário recebe o ataque que o usuário utilizar três vezes. {Ainda assim, os clones causarão metade do dano total da técnica}.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "swamp6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hayai Numachi](https://tenor.com/view/nezuko-angry-gif-24108373)\" — Domínio do Pântano.\nㅤ\n➤ [📖] - O usuário utilizou a manipulação de seu pântano para desviar do ataque adversário, entrando no pântano antes de atacar novamente.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "swamp7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Odoroki no Numa](https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/f/fb/Swamp_Demon_about_to_attack_Nezuko.png)\" — Domínio do Pântano.\nㅤ\n➤ [📖] - Furiosamente, o usuário abre um portal para seu pântano por onde ele sai e ferozmente ataca seu oponente de surpresa.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014651618219802634",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "muzan1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kokketsu: Kikyoku](https://media.discordapp.net/attachments/1116859048260816917/1257380099703967857/Sangue_Negro_by_yggkrasil.gif?ex=66a28478&is=66a132f8&hm=43cd5ba9a11b10570961f61782226c523020d0d15839c58716eb21812d75589b&width=937&height=528&)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário cria a partir do próprio sangue múltiplos arames finos e espinhosos para prender e cortar o alvo.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [🌀] - Usuário gastou 20.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 6 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Yoroi](https://media.discordapp.net/attachments/1263235132513587200/1265827895113416734/latest.png?ex=66a2ed98&is=66a19c18&hm=6d3153f8d0d041fe42d5c655a2599f409007e46666fb3d65ee0fe2b1e71d3f32&=&format=webp&quality=lossless&width=382&height=468)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário emerge do casulo em sua verdadeira forma, adquirindo imenso poder.\nㅤ\n➤ [❤️] - Usuário ganhou +300.000 de HP.\n➤ [⚡️] - Usuário ganhou +500.000 de velocidade.\n➤ [🌀] - Usuário ganhou +1.000.000 de energia.\n➤ [🛡️] - Usuário ganha uma resistência de 10.000.\n➤ [💪] - Usuário causará +40.000 de dano em todos os seus ataques.\n➤ [📌] - Usável apenas 1 vez por batalha. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Ikari](https://cdn.discordapp.com/attachments/856540006441025596/967112512430555256/unknown.png?ex=66a28937&is=66a137b7&hm=4488849e38440d1880de331eedaf7df839400a0ca8ebb35ba2d58f3d353ecf42&)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário usa de seus múltiplos tentáculos criados para golpear todos os alvos ao redor, causando enormes danos e criando certa distância.\nㅤ\n➤ [❤️] - Adversário perde 120.000 de HP.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 1.250.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável 8 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Goei](https://media.discordapp.net/attachments/886736221747965982/1265815630444232836/muzan4.png?ex=66a2e22c&is=66a190ac&hm=0c50d5de8f2f6fa45d8e9fcbb842e108ac8b0d961406aba7191111e59778feec&=&format=webp&quality=lossless)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário utiliza de seus múltiplos chicotes de carne para defender múltiplos ataques ao mesmo tempo vindo de diferentes fontes, um feito incrível.\nㅤ\n➤ [🛡️] - Usuário bloqueou todos os ataques adversários.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [📌] - Usável 10 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Sakebi](https://media.discordapp.net/attachments/873221988661989376/967099330571927573/unknown.png?ex=66a27cf0&is=66a12b70&hm=a1008972cbca4b421ca3dd191605f1b3ce699206628f4e4eaef17c738c27f791&)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário modifica seu torso e o transforma numa gigantesca boca bestial antes de projetar uma onda de choque de longo alcance que danifica severamente os sistemas nervosos dos alvos próximos, causando extremas convulsões e falta de ar durante um breve período graças ao dano infringido em seus pulmões.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [⛓️] - Adversário ficará imobilizado por 2 turnos, não podendo reagir aos próximos ataques. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⭐] - O usuário pode utilizar desta técnica mesmo enquanto estiver preso.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Fujōna Mayu](https://imgur.com/a/IftXQWj)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário criou um casulo de carne ao seu redor, para em breve emergir em sua verdadeira forma.\nㅤ\n➤ [❤️] - O casulo contém 1.000.000 de HP. Caso o adversário esgote completamente este HP em 5 turnos, o usuário morre. Do contrário, o casulo se regenera.\n➤ [🤕] - Ao ressurgir, o usuário estará com o HP cheio.\n➤ [❗] - Após sair do casulo, o usuário deve usar o comando \"-muzan2\".\n➤ [📌] - Usável apenas 1 vez. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Ken](https://cdn.discordapp.com/attachments/873222931159855115/967135585254916157/unknown.png?ex=66a29eb4&is=66a14d34&hm=33929acf22d57922f4e99bb665d1f7c85fc2ee6e5d4740158484aa501f5026b7&)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário balança seus braços como chicotes, acertando múltiplos adversários ao mesmo tempo sem muito esforço.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 2 para saber quantos golpes conseguiu lançar.\n➤ [🧪] - Adversário perde 15.000 de HP a cada turno próprio e do Kibutsuji caso atingido. Adicionalmente, o veneno reduz a velocidade de adversários pela metade.\n➤ [🌀] - Usuário gastou 75.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 850.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Sem limite para uso.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Zangyaku-sa](https://cdn.discordapp.com/attachments/856540006441025596/967112648732848138/unknown.png?ex=66a28957&is=66a137d7&hm=9f7842c1440f07577009c9d0af81618c19769e34694cc414d5414349a39957be&)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário rapidamente balança todos os seus braços e chicotes de carne em suas costas para criar um ataque omnidirecional quase inescapável.\nㅤ\n➤ [❤️] - Adversário perde 200.000 de HP.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 1.500.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 6 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... [\"Ō no Zetsubō](https://media.discordapp.net/attachments/919665780289855508/1265838892972642335/df7d7b46-ead5-4305-9e79-0b7da92db0e6.png?ex=66a2f7d6&is=66a1a656&hm=e4de9556b33dcf828fe8329953ef94a34ed9f27c5b2b07da2ec6700b9365c6d6&=&format=webp&quality=lossless&width=302&height=468)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário alonga sua boca a níveis sobre-humanos para engolir a cabeça de seu adversário.\nㅤ\n➤ [💔] - Adversário perde todo seu HP.\n➤ [⭐] - O usuário pode utilizar desta técnica mesmo enquanto estiver preso. Caso utilizado desta forma, o adversário não poderá desviar ou defender.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan10": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Nikushimi](https://media.discordapp.net/attachments/919665780289855508/1265840054698381422/imagem_2024-07-24_221545553.png?ex=66a2f8eb&is=66a1a76b&hm=ab90706d4ce3b4343cc4bf75ba714746a54a7672fb246d19c0290b29df3c2c00&=&format=webp&quality=lossless&width=303&height=468)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário cria uma abertura bucal em seu torno, lançando dela uma onda sonora extrema para pegar seus adversários de supresa.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [⭐] - O usuário pode utilizar desta técnica mesmo enquanto estiver preso.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan11": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Chōsen](https://media.discordapp.net/attachments/873221988661989376/967097424227221544/unknown.png?ex=66a27b29&is=66a129a9&hm=c01b79a153f8e5ccea844336eea135bb4f7606257a7a8f3cddea982e397b0af7&)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário utiliza de todos os seus chicotes de carne para criar poderosas ondas de choque para acertarem os alvos ao redor.\nㅤ\n➤ [❤️] - Adversário perde 200.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 3 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 300.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 1.750.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível defender. Ao desviar, o adversário receberá metade do dano total do golpe. {Dano garantido}.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan12": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Hokaku](https://media.discordapp.net/attachments/981973338836586546/984196562278301736/Screenshot_20220605-093831_Chrome.jpg?ex=66a2b979&is=66a167f9&hm=d682bac5e83f0d1a79bff1124c8b7e75caf3ad98428a65950770754a6d733fcd&)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário enfia o próprio braço no chão, que emerge logo abaixo de um adversário para agarrá-lo.\nㅤ\n➤ [❤️] - Adversário perdeu 70.000 de HP.\n➤ [⛓️] - Adversário ficará imobilizado por 1 turno, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 120.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 1.350.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan13": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Bakuhatsu](https://media.discordapp.net/attachments/919665780289855508/1265860206932394016/imagem_2024-07-24_233428959.png?ex=66a30baf&is=66a1ba2f&hm=abd5c62a7a7095aba8d513f6479f28320dd00700d45a05d5f821298c17ae8352&=&format=webp&quality=lossless&width=793&height=468)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário executa uma rajada de ataques com os chicotes de carne de forma feroz e veloz.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [🧪] - Adversário perde 15.000 de HP a cada turno próprio e do Kibutsuji caso atingido.\n➤ [🌀] - Usuário gastou 90.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 1.750.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Usável 7 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan14": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Fukujū](https://media.discordapp.net/attachments/919665780289855508/1265860207305691136/imagem_2024-07-24_233534126.png?ex=66a30baf&is=66a1ba2f&hm=cfb43e2f7f7842579db099d316abc25c2079a1e9045779836d205428b1478996&=&format=webp&quality=lossless&width=583&height=468)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário puxa um de seus adversários e o tritura com seus chicotes, de forma tão veloz que se assemelha a um ataque giratório.\nㅤ\n➤ [❤️] - Adversário perde 350.000 de HP.\n➤ [🌀] - Usuário gastou 200.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan15": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ōi o Ubau](https://media.discordapp.net/attachments/1200548147789844550/1282811361344356494/image.png?ex=66e0b6ae&is=66df652e&hm=bc964f672c499fb57e6b02ec51e3098e4822d40b5b4822b000d4457bf11b8a6b&=&format=webp&quality=lossless&width=383&height=350)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário cria rapidamente uma armadura de carne como maneira de evitar com que o sol atinja sua pele. Enquanto rapidamente se expande, a armadura irá absorver um de seus inimigos.\nㅤ\n➤ [❤️] - O corpo tem 2.000.000 de HP. Técnicas HK não farão efeito contra ele.\n➤ [⭐] - O usuário sobreviverá a mais 3 turnos no sol. Ao utilizar-se disto, o usuário poderá escolher um de seus adversários em campo e o \"-absorver\" garantidamente. Se este adversário for um membro da família Kamado, \"-no-meu-lugar\" deverá ser usado.\n➤ [⚡️] - O corpo não poderá defender ou desviar de ataques.\n➤ [📌] - Usável apenas 1 vez em batalha, mas apenas quando estiver prestes a morrer para o sol.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan16": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ō no Mezame](https://media.discordapp.net/attachments/1200548147789844550/1282797972844712079/image.png?ex=66e0aa35&is=66df58b5&hm=68e021985438d4c1389b68ff148990938ffa30402c1cc6209c255b80085f638e&=&format=webp&quality=lossless&width=456&height=676)\" - Biocinese.\nㅤ\n➤ [📖] - O usuário utiliza seus múltiplos chicotes de carne para golpear e dilacerar alvos numa velocidade extrema.\nㅤ\n➤ [💔] - Adversário perde todo seu HP.\n➤ [❤️] - Adversário perde 100.000 de HP caso seja um Hashira ou uma Lua Superior.\n➤ [🌀] - Usuário gastou 250.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 1.350.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "muzan17": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ōsama no Fukku](https://media.discordapp.net/attachments/1200548147789844550/1282807087654633544/image.png?ex=66e0b2b3&is=66df6133&hm=986fbb24d16fd7ae7d9a64fdc64a8da090f388260553e955c9bd8280ba7b296e&=&format=webp&quality=lossless&width=333&height=350)\" — Biocinese.\nㅤ\n➤ [📖] - O usuário golpeia seu adversário num movimento de gancho, triturando seu corpo com seus longos e flexíveis chicotes de carne.\nㅤ\n➤ [❤️] - Adversário perde 70.000 de HP.\n➤ [🧪] - Adversário perde 15.000 de HP a cada turno próprio e do Kibutsuji caso atingido. Adicionalmente, o veneno reduz a velocidade de adversários pela metade.\n➤ [❗] - Caso o ataque seja bloqueado, o adversário terá de usar um roll 10. Roll de 4 ou abaixo, ele perderá sua nichirin. Se estiver infectado pelo sangue de Kibutsuji, perderá sua nichirin com roll de 6 ou abaixo.\n➤ [🌀] - Usuário gastou 150.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 1.350.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [👹] - É necessário usar \"-muzan2\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

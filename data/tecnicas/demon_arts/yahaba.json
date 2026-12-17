@@ -1,0 +1,73 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014652258560000131",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "yahaba1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ya no Tsuigeki](https://media.discordapp.net/attachments/1083781820807647242/1091396236663336970/tumblr_899c503c5c0a3b5e7ddec4416f321c27_17ce898c_640.gif?ex=669e8673&is=669d34f3&hm=64fcd5ca795cb25121e394897173e2bb0380eeaffff2657b11511de5536ed6fe&)\" — Flechas Kotetsu.\nㅤ\n➤ [📖] - O usuário lança até sete flechas invisíveis a olho nu em direção ao adversário, as quais usará para esmagá-lo no chão, árvores ou construções.\nㅤ\n➤ [❤️] - Adversário perde 15.000 para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 7 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 20.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 250.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yahaba2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Uchiotoshi](https://media.discordapp.net/attachments/1083781820807647242/1091409084424658954/tumblr_3eaa05e7f13df7c9f7ef07e86e0ca2c0_24023010_500.gif?ex=669e926b&is=669d40eb&hm=a0a68d69910870ec3d2aba793e383325ec3a881ce563351005e0fdcb270212d9&)\" — Flechas Kotetsu.\nㅤ\n➤ [📖] - O usuário cria uma flecha invisível que desliza abaixo dos pés do adversário, o fazendo interromper um ataque.\nㅤ\n➤ [❌] - Usuário anulou o ataque adversário.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yahaba3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Bōu no Ya](https://tenor.com/view/yahaba-kimetsu-no-yaiba-gif-18406247)\" — Flechas Kotetsu.\nㅤ\n➤ [📖] - O usuário cria uma série de flechas que atravessam o oponente e o redirecionam para fazer acertar com grande força o chão, árvores ou construções.\nㅤ\n➤ [❤️] - Adversário perde 10.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 10 para saber quantos golpes conseguiu lançar.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yahaba4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Iwatobashi](https://cdn.discordapp.com/attachments/1216549658483228732/1232705448692678787/SmartSelect_20240424-113344_Chrome.gif?ex=66b82729&is=66b6d5a9&hm=49ea822ff0528d2347b75801608784f10f39eb82408d19616f1cc6be6f0f362b&)\" — Flechas Kotetsu.\nㅤ\n➤ [📖] - O usuário cria flechas invisíveis para empurrar o adversário para longe, sendo uma técnica para criar distância e se defender de ataques.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 25.000 de dano.\n➤ [🌀] - Usuário gastou 35.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yahaba5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} Usou... \"[Kōketsu no Ya - Tsuiseki](https://cdn.discordapp.com/attachments/1216549658483228732/1232764268244504716/Gif_Kimetsu_no_Yaiba.gif?ex=69cc1631&is=69cac4b1&hm=c8869b282ecc03f25532b67e35816b6928480ed8a583d954b8d9de676079d83e&)\" — Flechas Kotetsu.\nㅤ\n➤ [📖] - O usuário utiliza dos olhos em suas palmas para rastrear pegadas com incrível precisão.\nㅤ\n➤ [🧭] - Usuário pode usar desta técnica para encontrar pessoas à até no máximo 4 canais de distância do seu próprio.\n➤ [⭐] - Pode utilizar um roll 100, caso tire mais de 80 irá encontrar seu adversário e poderá invadir uma luta já iniciada {Até no máximo 5 turnos depois que a luta começou}.\n➤ [🌀] - Usuário não gastou energia no uso da técnica.\n➤ [📌] - Usável apenas 1 vez a cada 12 horas.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yahaba6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kōketsu no Ya - Nejire](https://tenor.com/view/arrow-demon-yahaba-kimetsu-no-yaiba-gif-25629507)\" — Flechas Kotetsu.\nㅤ\n➤ [📖] - O usuário invoca uma flecha invisível no formato de uma mola na intenção de girar o braço do oponente e então quebrá-lo.\nㅤ\n➤ [🤕] - Adversário perderá seu braço dominante. Esta técnica não causa dano em HP.\n➤ [⭐] - Se o adversário usa duas espadas, ele ainda conseguirá lutar, porém o dano dos ataques será reduzido em metade da força dele.\n➤ [❤️‍🩹] - Caso o adversário consiga sobrepujar o usuário, será necessário que ele passe 3 dias no hospital se tratando para poder usar seu braço novamente.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yahaba7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kōketsu no Ya - En](https://media.discordapp.net/attachments/919665780289855508/1264748485056659536/Yahaba-casting-his-final-blood-demon-art-attack-on-Tanjiro-before-dying-in-Demon-Slayer.png?ex=669f0050&is=669daed0&hm=e4c31efb64d001feb2fb272dbb63eac774af7dbb59db48d1d53d9b1c074b69b4&=&format=webp&quality=lossless)\" — Flechas Kotetsu.\nㅤ\n➤ [📖] - Usuário criou múltiplas flechas invisíveis dentro do corpo do adversário, fazendo-o ser arremessado para todas as direções.\nㅤ\n➤ [❤️] - Adversário perdeu 100.000 de HP.\n➤ [🎲] - Usuário deverá usar um roll 100, caindo 70 ou acima, o adversário perderá 1 turno por conta do impacto. Caindo 69 ou abaixo, ele perde 25.000 de HP adicionais pelo impacto.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

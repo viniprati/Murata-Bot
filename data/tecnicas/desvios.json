@@ -1,0 +1,155 @@
+{
+  "commands": {
+    "desvio3": {
+      "requires": [
+        {
+          "roles": [
+            "1115074146846658631",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 2,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n⚡ - {autor} - [Não conseguiu](https://tenor.com/view/kimetsu-no-yaiba-anime-demon-slayer-fight-training-gif-17177033) desviar do ataque! :(\nㅤ\n➤ [❗] - Você sabia que com reflexo nivel 3, você tem 70% de chances de desviar e 30% de chances de não desviar?\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 2,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n💨 - {autor} - Desviou parcialmente do ataque adversário, recebendo [__metade__](https://c.tenor.com/pKTUchVG1usAAAAd/tenor.gif) do dano! {Em técnicas HK, perderá metade de seu HP atual}.\nㅤ\n➤ [❗] - Caso tenha desviado de uma técnica que causa prisão / stun, você não perderá seu turno!\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 3,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n⚡ - {autor} - [Desviou](https://tenor.com/view/tomioka-gif-24785205) extremamente rápido do ataque adversário!\nㅤ\n➤ [❗] - Você sabia que com reflexo nivel 3, você tem 70% de chances de desviar e 30% de chances de não desviar?\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        }
+      ]
+    },
+    "desvio2": {
+      "requires": [
+        {
+          "roles": [
+            "1115073538886467664",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 2,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n❌ - {autor} - [Não conseguiu](https://tenor.com/view/action-fight-kamado-tanjiro-kimetsu-no-yaiba-demon-slayer-gif-17240102) desviar do ataque! :(\nㅤ\n➤ [❗] - Você sabia que com reflexo nivel 2, você tem 50% de chances de desviar, e 50% de chances de não desviar?\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 2,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n💨 - {autor} - Desviou parcialmente do ataque adversário, recebendo [__metade__](https://c.tenor.com/pKTUchVG1usAAAAd/tenor.gif) do dano! {Em técnicas HK, perderá metade de seu HP atual}.\nㅤ\n➤ [❗] - Caso tenha desviado de uma técnica que causa prisão / stun, você não perderá seu turno!\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 2,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n⭐ - {autor} - Conseguiu [desviar](https://imgur.com/a/lOpdHOA) do ataque adversário!\nㅤ\n➤ [❗] - Você sabia que com reflexo nivel 2, você tem 50% de chances de desviar, e 50% de chances de não desviar?\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        }
+      ]
+    },
+    "desvio1": {
+      "requires": [
+        {
+          "roles": [
+            "1115073538148274198",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 2,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n❌ - {autor} - [Não conseguiu](https://tenor.com/view/tanjiro-kamado-kimetsu-no-yaiba-fight-gif-14514267) desviar do ataque! :(\nㅤ\n➤ [❗] - Você sabia que com reflexo nivel 1 você tem 33,3% de chances de desviar, e 66,6% de chances de não desviar?\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 1,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n💨 - {autor} - Desviou parcialmente do ataque adversário, recebendo [__metade__](https://c.tenor.com/pKTUchVG1usAAAAd/tenor.gif) do dano! {Em técnicas HK, perderá metade de seu HP atual}.\nㅤ\n➤ [❗] - Caso tenha desviado de uma técnica que causa prisão / stun, você não perderá seu turno!\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 1,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n⭐ - {autor} - Por pouco conseguiu [desviar](https://tenor.com/view/tanjiro-desviar-gif-20765020) do ataque!\nㅤ\n➤ [❗] - Você sabia que com reflexo nivel 1 você tem 33,3% de chances de desviar, e 66,6% de chances de não desviar?\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        }
+      ]
+    },
+    "desvio-sentido": {
+      "requires": [
+        {
+          "roles": [
+            "1115076902294650962",
+            "1115076901770363011",
+            "1115076903523590185",
+            "1115077430307196999",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 2,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Mesmo com seu sentido apurado [não conseguiu](https://cdn.discordapp.com/attachments/979141953478348862/992871696790990948/AssuredLeadingCottonmouth-max-1mb.gif) desviar do ataque adversário! :(\nㅤ\n➤ [❗] - Você sabia que com seu sentido apurado, você tem 50% de chances de desviar, e 50% de chances de não desviar?\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        },
+        {
+          "weight": 2,
+          "text": "**〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗\nㅤ\n💨 - {autor} - Desviou parcialmente do ataque adversário, recebendo [__metade__](https://c.tenor.com/pKTUchVG1usAAAAd/tenor.gif) do dano! {Em técnicas HK, perderá metade de seu HP atual}.\nㅤ\n📌 - Caso tenha desviado de uma técnica que causa prisão / stun, você não perderá seu turno!\nㅤ\n〖🌙〗━━━━━・Night Vision・━━━━━〖🌙〗**"
+        },
+        {
+          "weight": 2,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Graças ao seu sentido apurado conseguiu [desviar](https://cdn.discordapp.com/attachments/970393479312191578/992863213827924078/Tanjiro_uses_his_sense_of_smell_to_find_the_bobby_traps_1.gif) do ataque adversário!\nㅤ\n➤ [❗] - Você sabia que com seu sentido apurado, você tem 50% de chances de desviar, e 50% de chances de não desviar?\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "desvio-sentido2": {
+      "requires": [
+        {
+          "roles": [
+            "1208905431272128523",
+            "1208905579804893185",
+            "1208907177742303242",
+            "1208906924243030047",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 2,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Não conseguiu](https://media.discordapp.net/attachments/979141953478348862/1211416058066505888/tumblr_e89a87af09a9c52209b6712e08a1d114_82abd571_540.gif?ex=65ee1e1f&is=65dba91f&hm=af6eaf2f0a5183191d8b08abbf93be43c7bb2953416844ca9c70a2ed52d32ac7&=) desviar do ataque! :(\nㅤ\n➤ [❗] - Você sabia que com sentido aprimorado você tem 70% de chances de desviar e 30% de chances de não desviar?\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        },
+        {
+          "weight": 2,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Desviou parcialmente do ataque adversário, recebendo [__metade__](https://media.discordapp.net/attachments/979141953478348862/1211416056699289730/tumblr_c4992156fd0d620b2522c538a3eb20a5_706c9c9b_540.gif?ex=65ee1e1e&is=65dba91e&hm=ac33bfcb83921cebfe4bbd67cf6ad7ed7fefb6273a33f21411965b6b772c9a46&=) do dano! {Em técnicas HK, perderá metade de seu HP atual}.\nㅤ\n➤ [❗] - Caso tenha desviado de uma técnica que causa prisão / stun, você não perderá seu turno!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        },
+        {
+          "weight": 3,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Desviou](https://media.discordapp.net/attachments/979141953478348862/1211416057550475325/tumblr_6ad638e943086e3c7e311662391eee1f_309241bf_540.gif?ex=65ee1e1f&is=65dba91f&hm=2c87694ade30f6c23bda599587586ab7225f4370b446545597f73269717c761b&=) com sucesso do ataque adversário!\nㅤ\n➤ [❗] - Você sabia que com sentido aprimorado você tem 70% de chances de desviar e 30% de chances de não desviar?\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

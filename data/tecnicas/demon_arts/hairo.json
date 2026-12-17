@@ -1,0 +1,102 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1032072279129067562",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "hairo1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Rokaku-Kō - Kagerō](https://media.discordapp.net/attachments/919665780289855508/1265167127279829033/latest.png?ex=66a08634&is=669f34b4&hm=86d9cbcf9517a60bf41a07a7e6e4acf6997337908c2ed22589536381bcf0b876&=&format=webp&quality=lossless&width=616&height=468)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário cria múltiplos lobos de sombras de seu próprio sangue para absorverem ataques físicos e atacarem seu adversário.\nㅤ\n➤ [❤️] - Todos os lobos possuem 80.000 de HP.\n➤ [⭐] - O usuário pode enviar os lobos atacarem quando quiser, porém apenas 2 lobos poderão atacar no mesmo turno. O ataque dos lobos causará 50.000 de dano e sangramento de 10.000 por [1 turno]. O usuário não poderá atacar no mesmo turno que os lobos, por isso, deve optar se irá atacar ou se enviará os lobos.\n➤ [❗] - Adversário deve usar o comando \"+choose l1, l2, l3, l4\" quando for desferir um ataque para definir em quem seu golpe acertará. {Para ataques que acertam todos os adversários, isto não se aplica}.\n➤ [⚡️] - Os lobos podem desviar de ataques apenas quando o requisito de velocidade for de 450.000 ou abaixo e eles usarão o reflexo de um nível inferior ao do usuário. Os lobos não podem defender nenhum golpe.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica, 25.000 na invocação de cada lobo.\n➤ [💪] - A força do usuário não é somada no calculo do dano dos lobos.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ankoku Heiki](https://media.discordapp.net/attachments/919665780289855508/1265167652452831293/latest.png?ex=66a086b2&is=669f3532&hm=b4b8022e1fc7472c3878e2298a3f0a80a34e5c8dae78ba7592434b4f3b39b4ee&=&format=webp&quality=lossless&width=536&height=468)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário invoca diversas armas feitas de seu sangue diretamente de seu corpo para pegar o adversário de surpresa com um ataque imprevisível.\nㅤ\n➤ [❤️] - Adversário perde 15.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 12 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Eitō](https://media.discordapp.net/attachments/925252070867611690/928154645669511188/Screenshot_20211214-224840.png?ex=669fe51f&is=669e939f&hm=4ea11a0b33b2634f4c198d45ecd4e05f1f0dea43aaccaac5ef252880b1898092&)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário cria uma katana feita inteiramente de sombras para golpear o adversário.\nㅤ\n➤ [❤️] - Adversário perde 65.000 de HP.\n➤ [🌀] - Usuário gastou 35.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 300.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Supekutoru Satsuei](https://media.discordapp.net/attachments/859246408749154314/1031367831767502979/unknown.png?width=494&height=662&ex=66a04f24&is=669efda4&hm=fc77002de6e93e65ea7196cf1e2d24817bfd799b659b4e8fa786bf051970303c&)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário cria um grande rifle de precisão para disparar rapidamente em seu oponente.\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo5": {
+      "button": {
+        "key": "Hairo5",
+        "label": "Vingança! Eu vou ter a minha vingança!",
+        "style": "secondary"
+      },
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Senka Jinrō](https://media.discordapp.net/attachments/925252070867611690/926436228809781248/903-1.png?width=570&height=663&ex=66a03c39&is=669eeab9&hm=bb56cd9bb72aba20f07902fa656fe7bc9e963725c7bb3dff75117e375cd71656&)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário reúne todas as suas sombras e se cobre com elas, transformando-se num enorme lobo sombrio de pé com as pernas traseiras, similar à um lobisomem.\nㅤ\n➤ [❤️] - Usuário ganhou +95.000 de HP.\n➤ [⚡️] - Usuário ganhou +300.000 de velocidade.\n➤ [🌀] - Usuário ganhou +160.000 de energia\n➤ [🛡️] - Usuário ganha uma resistência de 10.000.\n➤ [💪] - Usuário causará +20.000 de dano em todas as técnicas de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [📌] - Usável apenas 1 vez por batalha e apenas aos 50% de HP ou abaixo. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Buki Hontai](https://media.discordapp.net/attachments/919665780289855508/1265183747356233799/latest.png?ex=66a095af&is=669f442f&hm=d5cc10f21ba8945c9af7270082fc0a44fe9b799d7b0aa1692d0b2ace2c7fa4de&=&format=webp&quality=lossless&width=631&height=468)\" — Umbracinese.\nㅤ\n➤ [📖] - Ao confrontar o oponente, o usuário cria diversas armas em seu peito que disparam contra o adversário, fazendo deste outro ataque surpresa.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 90.000 de dano.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kurai Bakuhatsu](https://cdn.discordapp.com/attachments/979141953478348862/1031378312435613746/unknown.png?ex=66a058e7&is=669f0767&hm=a57eaf35d752be6ec2a2740d5a5f2fe730e81f5491f99af34813d384ad5d3e4a&)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário cria e arremessa diversas dinamite para explodir o adversário.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [3 turnos] pelo sangramento causado pelos estilhaços.\n➤ [⛓️] - Ao ser atingido, o adversário ficará paralisado por 1 turno. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⭐] - Adversários com o sentido de audição apurada receberão +40.000 de dano adicional.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kurai Honō](https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/7/7a/Kyojuro_attacked_by_Hairo%27s_Moltov_cocktails.png)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário cria diversos coquetéis molotov e os arremesa até o adversário para queimá-lo com chamas negras.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP. Caso o adversário defenda, receberá metade do dano total e não será queimado.\n➤ [🔥] - Adversário perde 20.000 de HP adicionais por [1 turno] pela queimação causada.\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kurayami o Aruku](https://cdn.discordapp.com/attachments/1028970588334735390/1036398715927265321/unknown-1.png?ex=66a02785&is=669ed605&hm=27a1d6ac3f010b45b6c7fbad86a8833717cd05a6ec79f90ae4a35936d65769b7&)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário se desfaz quando acertado por um golpe do adversário, reaparecendo em outro local.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "hairo10": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kishū Shageki](https://media.discordapp.net/attachments/979141953478348862/1031375784214016100/unknown.png?ex=66a0568c&is=669f050c&hm=df229b55435d6122be4e40a35e1940276033e2e2c2c7c2d5bff2c9d22d79b5bb&=&format=webp&quality=lossless&width=522&height=468)\" — Umbracinese.\nㅤ\n➤ [📖] - O usuário criou diversas armas abaixo do oponente para acertá-lo com diversos disparos sombrios.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 3 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

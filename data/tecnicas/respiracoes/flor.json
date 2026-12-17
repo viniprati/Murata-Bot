@@ -1,0 +1,57 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014645428794425344",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "flor1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Mikage Ume](https://tenor.com/view/kanao-demon-slayer-douma-gif-26304625)\" — Respiração da Flor, 2ª Forma.\nㅤ\n➤ [📖] - O usuário executa diversos cortes numa rotação para defletir quaisquer ataques físicos.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [💨] - Usuário gastou 55.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário defendeu o ataque adversário. Caso o ataque tenha sido à curta distância, o inimigo receberá 45.000 de dano.\n➤ [💨] - Usuário gastou 45.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "flor2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Beni Hanagoromo](https://imgur.com/a/uG88L74)\" — Respiração da Flor, 4ª Forma.\nㅤ\n➤ [📖] - O usuário executa um único corte com a espada que se curva e rodopia graciosamente.\nㅤ\n➤ [❤️] - Adversário perde 95.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [💨] - Usuário gastou 75.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "flor3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ada no Shakuyaku](https://imgur.com/a/hT21TQM)\" — Respiração da Flor, 5ª Forma.\nㅤ\n➤ [📖] - O usuário executa uma rápida onda de nove golpes consecutivos que fluem e se entrelaçam entre si.\nㅤ\n➤ [❤️] - Adversário perde 15.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 9 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "flor4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Uzumomo](https://media.discordapp.net/attachments/919665780289855508/1264073552253161562/latest.png?ex=669c8bbc&is=669b3a3c&hm=05dac801d5cb71bd72991c39756f802929518872174b49051e6632a937d8afd0&=&format=webp&quality=lossless&width=482&height=468)\" — Respiração da Flor, 6ª Forma.\nㅤ\n➤ [📖] - Uma técnica usada antes ou depois de uma evasão, onde o usuário gira movendo o peso do próprio corpo para acertar um ataque.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [💨] - Usuário gastou 65.000 de fôlego no uso da técnica.\n➤ [❗] - Adversário receberá 40.000 de dano caso desvie.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n➥ — Forma de Esquiva:\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário e contra-atacou, causando 20.000 de dano.\n➤ [💨] - Usuário gastou 20.000 de fôlego no uso da técnica.\n➤ [💢] - Impossível defender ou desviar. {Dano garantido}.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "flor5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hanabira no Umi](https://tenor.com/view/flower-breathing-kanao-kanao-vs-douma-demon-slayer-manga-gif-25065951)\" — Respiração da Flor, 8ª Forma. (Forma criada).\nㅤ\n➤ [📖] - Usando o peso do corpo e o impulso, o usuário avança à velocidades ofuscantes até o alvo para desferir um golpe poderoso.\nㅤ\n➤ [⭐] - Usuário causará +25.000 de dano no próximo ataque.\n➤ [💨] - Usuário gastou 30.000 de fôlego no uso da técnica.\n➤ [❗] - Não gasta turno de ataque.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

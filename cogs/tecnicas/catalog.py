@@ -1,0 +1,65 @@
+"""Catálogo de mensagens, permissões e sorteios de RPG."""
+
+import json
+import random
+import re
+
+from config import ROOT
+from game import GameError, load_data, normalize, weighted_choice
+
+GUIDES = load_data("guias")
+ORNAMENTS = load_data("ornamentos")
+TECHNIQUES = {}
+CATEGORIES = {}
+for path in sorted((ROOT / "data" / "tecnicas").rglob("*.json")):
+    group = json.loads(path.read_text(encoding="utf-8"))
+    entries = group["commands"]
+    for entry in entries.values():
+        entry["requires"] = [*group.get("requires", ()), *entry.get("requires", ())]
+    if duplicates := TECHNIQUES.keys() & entries.keys():
+        raise ValueError(f"Comandos repetidos em {path}: {duplicates}")
+    TECHNIQUES.update(entries)
+    CATEGORIES[path.stem] = tuple(entries)
+
+FAMILIES = {re.sub(r"\d+$", "", key) for key in TECHNIQUES if key[-1].isdigit()}
+FAMILIES -= TECHNIQUES.keys() | {"sentido", "marca", "demon"}
+ALIASES = {
+    "arma-sombra1": "arma-sombra",
+    "chicote1": "chicote",
+    "peixe1": "peixe",
+    "fios-vermelho": "fios-vermelhos",
+    "corrente-espada1": "corrente-espada",
+    "ru1": "rui1",
+    "arma-sombria1": "arma-sombra",
+    "arma-sombria2": "arma-sombra2",
+    **{k.replace("gyutaro", "gyotaro"): k for k in CATEGORIES["gyutaro"]},
+    **{k.replace("-raro", "-rara"): k for k in CATEGORIES["sorteios"] if k.endswith("-raro")},
+    **{k.replace("chama", "chamas"): k for k in CATEGORIES["chama"]},
+    **{k.replace("trovao-negro", "trovaonegro"): k for k in CATEGORIES["trovao-negro"]},
+}
+
+
+def check_access(entry, uid, roles):
+    for rule in entry.get("requires", ()):
+        if "users" in rule and str(uid) not in rule["users"]:
+            raise GameError(rule.get("message", "Este comando é restrito."))
+        if "roles" in rule and not any(int(r) in roles for r in rule["roles"]):
+            raise GameError(
+                rule.get("message", "Você não tem o cargo necessário para essa técnica.")
+            )
+
+
+def technique_text(entry, member):
+    response = weighted_choice(entry["responses"])
+    text = response["text"].replace("{autor}", member.mention).replace("{id}", str(member.id))
+    for i, choices in enumerate(response.get("choices", ()), 1):
+        text = text.replace(f"{{opcao{i}}}", random.choice(choices))
+    return text
+
+
+def resolve_technique(name):
+    name = normalize(name).lstrip("!-")
+    name = ALIASES.get(name, name)
+    if name not in TECHNIQUES:
+        raise GameError("Técnica desconhecida. Consulte `!tecnicas` ou `!guia`.")
+    return TECHNIQUES[name]

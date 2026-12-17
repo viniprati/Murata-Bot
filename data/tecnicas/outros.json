@@ -1,0 +1,619 @@
+{
+  "commands": {
+    "tamayo1": {
+      "requires": [
+        {
+          "roles": [
+            "1014651270801391687",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Hakujitsu no Makō](https://imgur.com/a/eJO6Jnk)\" — Feitiços de Sangue.\nㅤ\n➤ [📖] - Este feitiço age como um \"soro da verdade\", fazendo as funções cerebrais do alvo diminuírem de forma que fará ele confessar suas mentiras e não manter seus segredos.\nㅤ\n➤ [❤️] - Adversário não perde HP.\n➤ [⛓️] - Adversário ficará imobilizado por 2 turnos, não podendo reagir aos próximos ataques. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [💢] - Impossível reagir.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "tamayo2": {
+      "requires": [
+        {
+          "roles": [
+            "1014651270801391687",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shikaku Mugen no Kō](https://imgur.com/a/HE5BLYz)\" — Feitiços de Sangue.\nㅤ\n➤ [📖] - Uma alucinação que dificulta a visão da pessoa afetada ao criar lindos padrões florais ao redor dela.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário não perde HP.\n➤ [⛓️] - Adversário ficará imobilizado por 1 turno, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🩸] - Usuário perde 10.000 HP por [1 turno] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível reagir.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário anulou o ataque adversário.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "tamayo3": {
+      "requires": [
+        {
+          "roles": [
+            "1014651270801391687",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Niku no Shushi](https://media.discordapp.net/attachments/1116859048260816917/1257380100882825376/by.yggkrasil-1.gif?ex=66a28479&is=66a132f9&hm=697ee40c1aecdbe329879eebed74bd210163527f1ab56aaf1fb7ba630e40a766&width=937&height=528&)\" — Feitiços de Sangue.\nㅤ\n➤ [📖] - O usuário cria diversas sementes de carne ao redor do adversário, que rapidamente brotam e expelem espinhos que rapidamente atravessam o corpo do alvo se alojando em sua carne profundamente.\nㅤ\n➤ [❤️] - Adversário perde 20.000 de HP para cada acerto.\n➤ [⛓️] - Adversário ficará imobilizado por 3 turnos, não podendo reagir aos próximos ataques. Caso esta técnica seja defendida, o adversário receberá metade do dano total e ficará imobilizado por 1 turno.\n➤ [🎲] - Usuário deverá usar um roll 10 para saber quantos golpes conseguiu lançar.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 200.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 700.000 de velocidade para tentar desviar do golpe.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yushiro1": {
+      "requires": [
+        {
+          "roles": [
+            "1319062819282354307",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Shutō Uchi](https://cdn.discordapp.com/attachments/1263460883229573282/1264907196076920832/An_invisible_Yushiro_fights_Susamaru.gif?ex=669f9420&is=669e42a0&hm=fbf46003ceb0e075929b233a9a85a8377941b94a4b3bdda5bc31ae26cccc83ce&)\" — Manipulação de Talismãs.\nㅤ\n➤ [📖] - O usuário torna-se invisível com as vendas para golpear seu adversário de forma imprevisível.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 25.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 5 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 1 turno para usar novamente.\nㅤ\n➥ — Forma de Modo:\nㅤ\n➤ [🌫️] - A cada 5 turnos, o adversário ficará confuso, errando um ataque dirigido ao usuário. {Para ataques que acertam todos os adversários, isto não se aplica. Caso o adversário possua o sentido de tato apurado, este efeito poderá ser anulado cada vez que ele se ativar ao utilizar \"-sentido-apurado\", sendo possível apenas 1 uso para cada ativação deste efeito}.\n➤ [💢] - Adversário não poderá desviar dos próximos 2 ataques do usuário.\n➤ [📌] - Usável 1 vez em batalha. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yushiro2": {
+      "requires": [
+        {
+          "roles": [
+            "1319062819282354307",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Keiji](https://c.tenor.com/w6sfVjjE_ycAAAAd/tenor.gif)\" — Manipulação de Talismãs.\nㅤ\n➤ [📖] - O usuário compartilha sua visão através dos talismãs de sua arte demoníaca, permitindo aos seus aliados observarem o que antes não poderiam.\nㅤ\n➤ [⭐] - O aliado que receberá o talismã poderá desviar de 1 ataque mesmo que isto não seja normalmente possível, podendo escolher quando usar deste efeito.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [❗] - Usuário deverá informar em quem a técnica foi usada. Não gasta turno de ataque.\n➤ [📌] - Usável apenas 1 vez para cada aliado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yushiro3": {
+      "requires": [
+        {
+          "roles": [
+            "1319062819282354307",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Omamori no Ninshiki](https://tenor.com/view/yushiro-demonslayer-feral-cat-gif-26203447)\" — Manipulação de Talismãs.\nㅤ\n➤ [📖] - O usuário utiliza da maior percepção de oni somada a sua invisibilidade dada pelos talismãs para se esquivar rapidamente dos golpes adversários.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [⭐] - O usuário desviará do ataque adversário mesmo que isto não seja normalmente possível.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [📌] - Usável 5 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "yushiro4": {
+      "requires": [
+        {
+          "roles": [
+            "1319062819282354307",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} -  Usou... \"[Jaakuna Shihai](https://cdn.discordapp.com/attachments/886736221747965982/1477118161382805608/Yushiro_controlling_Nakime27s_vision.webp?ex=69a398fd&is=69a2477d&hm=c4a0d0912642b9cb84688efae13d342206d9803a652866ddb198970c8d11d49a&)\" — Manipulação de Talismãs.\nㅤ\n➤ [📖] - O oculta sua presença para se aproximar do adversário e o dominar à nível celular ao se anexar ao corpo dele com os dedos.\nㅤ\n➤ [🎲] - Usuário deverá usar um roll 10 para saber se conseguiu dominar o adversário. Roll de 7 ou acima, obteve sucesso.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n➤ [👁️] - O comando \"-controle-yushiro\" torna-se disponível após este. É necessário que o adversário esteja com 25% de HP ou abaixo para utilizar-se disto.\nㅤ\n 【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "controle-yushiro": {
+      "requires": [
+        {
+          "roles": [
+            "1319062819282354307",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Começou a [controlar](https://cdn.discordapp.com/attachments/1263460883229573282/1264906770141286480/latest.png?ex=669f93ba&is=669e423a&hm=33139021779ef6070a9c80554674c887a4c1b1be7c2fa3057ed1e8966f80ec90&) seu oponente a nível celular, tomando total controle de seu corpo e habilidades!\nㅤ\n➤ [⭐] - Ao utilizar-se disto, o usuário poderá utilizar-se dos seguintes efeitos: controle mental, cancelamento de habilidades ou efeitos de kekkijutsu, entre outros.\n➤ [⭐] - Nenhum efeito, habilidade ou modo, poderá anular este comando. {O Kibutsuji poderá optar por matar o oni sendo controlado através do \"-controle-muzan\"}.\n➤ [❗] - Enquanto isto estiver ativo, o usuário poderá utilizar apenas as técnicas e habilidades do oponente ao qual estará sendo controlado, não podendo utilizar-se de suas próprias.\nㅤ\n➤ [❗] - É necessário usar \"-yushiro4\" e obter sucesso para utilizar-se disto. O controle dura apenas 20 minutos.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gato-tamayo": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Chachamaru](https://tenor.com/view/chachamaru-demon-slayer-kimetsu-no-yaiba-cat-gif-17231855) chegou até você!\nㅤ\n➤ [📃] - Ele pode ser utilizado para transmitir mensagens entre caçadores para a Corporação Slayer, assim como receber a mensagens de onis que queiram Quebra a Maldição.\n➤ [⚡️] - Sua locomoção por categoria será de 45 minutos, mas para sair do âmbito será de 2 minutos.\n➤ [🐈‍⬛] - Para invocar o gato, é preciso colocar 2 peixes sobre um pote. Fazendo isso, usar o seguinte choose: \"+choose apareceu, não apareceu, não apareceu, apareceu\".\n➤ [👾] - O usuário da 乡〘💊〙・❰Tamayo Demon Art❱ pode usá-lo a seu favor como desejar.\n➤ [❗] - O gato demoníaco não pode ser morto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nichirin-carne1": {
+      "requires": [
+        {
+          "roles": [
+            "1231955623424426065",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Desbloqueou [todo o potencial](https://media.discordapp.net/attachments/886736221747965982/1340524186447253546/ytjpt82ed9j41.png?ex=67b2abef&is=67b15a6f&hm=3be949fe599e0f30b150d84b72cf5ae5706a1c484aa147f91fc9ffe3720437f2&=&format=webp&quality=lossless&width=634&height=464) de sua espada!\nㅤ\n➤ [📖] - Pelo fato da katana do usuário ser feita de sua própria carne viva, ela pode facilmente se regenerar caso seja destruída ou danificada. Além disto, o usuário pode manipular livremente o formato da lâmina, fazendo-a crescer três lâminas nas laterais além da original para aumentar seu alcance e seu tamanho, transformando-a numa arma similar a Shichishito (espada de sete ramificações).\nㅤ\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas da Respiração da Lua.\n➤ [🔓] - Formas desbloqueadas: \"-lua6\", \"-lua7\", \"-lua8\", \"-lua9\", \"-lua10\" e \"-lua11\".\n➤ [📉] - Caso a espada do usuário se quebre, receberá uma redução de -20.000 de dano em seu próximo ataque, mas irá se regenerar no turno seguinte.\n➤ [📌] - Usável apenas 1 vez em batalha e apenas aos 80% de HP ou abaixo. Não pode ser desativado.\nㅤ\n➥ [❗] - Para utilizar-se disto, é necessário ser um híbrido e usuário da respiração da lua.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nichirin-carne2": {
+      "requires": [
+        {
+          "roles": [
+            "1231955623424426065",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Gerou [múltiplas](https://media.discordapp.net/attachments/919665780289855508/1264729712144420874/latest.png?ex=669eeed4&is=669d9d54&hm=d1af5ce3205893f9db9af05cb52c366a34902d5ee4fb943413ad1ec0ddde9816&=&format=webp&quality=lossless&width=302&height=468) espadas de seu corpo!\nㅤ\n➤ [📖] - Manipulando sua carne, o usuário criou diversas espadas para atravessarem seus adversários.\nㅤ\n➤ [❤️] - Adversário perde 30.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 5 para saber quantos golpes conseguiu lançar.\n➤ [⭐] - Esta técnica pode ser utilizada mesmo quando o usuário estiver sobre efeito de prisão. Usando desta forma, o adversário não poderá defender ou desviar {Dano garantido}. Caso usado sob prisão, o usuário ainda não escapará deste efeito.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "nichirin-carne3": {
+      "requires": [
+        {
+          "roles": [
+            "1231955623424426065",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizando das suas [Lâminas Caóticas](https://media.discordapp.net/attachments/919665780289855508/1269861831917309953/latest.png?ex=66b19a7d&is=66b048fd&hm=8d4626c9ec90ffb40627d0d16059a00564c7e96f274b7106bcfbfdbda2881758&=&format=webp&quality=lossless&width=641&height=468) o usuário repeliu diversas luas de seu próprio corpo.\nㅤ\n➤ [❌] - Usuário anula os ataques direcionados a ele e contra-ataca, causando 15.000 de dano a cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 10 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 200.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica, apenas o adicional de \"-nichirin-carne1\".\n➤ [💢] - Impossível reagir caso o usuário estiver preso. Com um roll de 7 ou acima, torna-se impossível defender.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n➤ [🌙] - É necessário ter a kekkijutsu das Luas Caóticas e ter utilizado o comando \"-nichirin-carne1\" para utilizar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "no-meu-lugar": {
+      "requires": [
+        {
+          "users": [
+            "376050343261241344"
+          ]
+        },
+        {
+          "roles": [
+            "1115080264704598076",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - O usuário assume o controle total de um de seus oponentes.\nㅤ\n➤ [📖] - \"Você já conquistou o sol, agora você irá destruir os caçadores... [no meu lugar.](https://imgur.com/a/slNJ8ow)\nㅤ\n➤ [❤️] - Usuário ganhou +3.000.000 de HP.\n➤ [⚡️] - Usuário ganhou +8.000.000 de velocidade.\n➤ [🌀] - Usuário ganhou +10.000.000 de energia.\n➤ [💪] - Usuário causará +30.000 de dano em todos os seus ataques.\n➤ [💢] - Adversários não poderão desviar dos próximos 4 ataques do usuário.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "crescer-unha": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Fez suas unhas [crescerem,](https://media.discordapp.net/attachments/1116859048260816917/1258468371712966727/by.yggkrasil.gif?ex=66882781&is=6686d601&hm=238cfaa396c75ded79dc8cb61318a7db429ebc13863dd09ababae54210758dc7&=&width=937&height=528) ficando afiadas e assim aumentando suas forças\nㅤ\n➤ [💪] - Usuário causará +10.000 de dano em todos os seus ataques, exceto aqueles que não contam força.\nㅤ\n➤ [🩸] - O comando \"-arranhar\" torna-se disponível após este.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "auto-divisao": {
+      "requires": [
+        {
+          "users": [
+            "926159426291921016"
+          ],
+          "message": "\"O verdadeiro monstro era aquele homem, e não eu!\""
+        }
+      ],
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Dividiu seu corpo em [milhares](https://cdn.discordapp.com/attachments/886736221747965982/1476008611862810818/Muzan_explosion_of_muzan.webp?ex=699f8fa3&is=699e3e23&hm=5ee6c6dfdded115b3268343931f6deaf73b7d6250a2f51e2514094022bbb467a&) de pedaços!\nㅤ\n➤ [⭐] - A divisão de Kibutsuji pode ser usada para esquivar-se de ataques garantidamente ou fugir de uma luta. Se usado como esquiva, o usuário se formará novamente próximo a um de seus inimigos, tendo a oportunidade de atingí-lo garantidamente pelo elemento surpresa. {Técnicas HK ou Stun não poderão ser usadas.}\n➤ [🌀] - Usuário gastou 2.000.000 de energia.\n➤ [📌] - Usável 4 vezes em batalha, a qualquer momento.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um oni [normal](https://media.discordapp.net/attachments/886736221747965982/972225673886306354/913a437d-87b7-4ae5-8213-47e80c516011-1.jpg) apareceu perto de você!\nㅤ\n➤ [❤️] - HP do oni: 30.000.\n➤ [🩸] - Ele o ataca com força total, causando 25.000 de dano!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 30.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-decapitar\" para finalizá-lo!\nㅤ\n➤ [❗] - É necessário finalizar 4 oni deste nível para continuar o exame final!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um oni [especial](https://cdn.discordapp.com/attachments/886736221747965982/1476013589944078428/Tongue_Demon.webp?ex=699f9446&is=699e42c6&hm=2e9974c5a7e9519df9b07dc874671a7cc372482d49c798b5f92f52da7cb2a66c&) apareceu perto de você!\nㅤ\n➤ [❤️] - HP do oni: 50.000.\n➤ [🩸] - Ele o ataca com força total, causando 35.000 de dano!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 50.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-decapitar\" para finalizá-lo!\nㅤ\n➤ [❗] - É necessário finalizar 3 oni deste nível para continuar o exame final!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um oni [mutante](https://cdn.discordapp.com/attachments/886736221747965982/1476013881515184160/Hand_Demon_grinning_after_recognizing_Tanjiro27s_mask.webp?ex=699f948c&is=699e430c&hm=466f25e0fa04cb2e29515f8c633242bbcba095f05c18b5446577590767148184&) apareceu perto de você!\nㅤ\n➤ [❤️] - HP do oni: 70.000.\n➤ [🩸] - Ele o ataca com força total, causando 45.000 de dano!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 70.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-decapitar\" para finalizá-lo!\nㅤ\n➤ [❗] - É necessário finalizar 2 oni deste nível para continuar o exame final!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um oni [poderoso](https://cdn.discordapp.com/attachments/886736221747965982/1476014145110278174/Horned_Demon.webp?ex=699f94cb&is=699e434b&hm=e4c4ab0a1e27634ef521949123a9dcecee67039b74c9a70f60f55ae32b3dd427&) apareceu perto de você!\nㅤ\n➤ [❤️] - HP do oni: 75.000.\n➤ [🩸] - Ele o ataca com força total, causando 55.000 de dano!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 75.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-decapitar\" para finalizá-lo!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um oni [destrutivo](https://cdn.discordapp.com/attachments/886736221747965982/1476014702650720456/Mantis_Demon_descending_a_mountain.webp?ex=699f9550&is=699e43d0&hm=d878b2d54451b0eb694ea966c4f4353f2a1562a7d4eeaa54d1a7b525784b0aa3&) apareceu perto de você!\nㅤ\n➤ [❤️] - HP do oni: 200.000.\n➤ [🩸] - Ele o ataca com suas garras de louva-deus, causando 90.000 de dano e 10.000 por sangramento se acertar!\n➤ [⭐] - Defesas convencionais não funcionam contra esse oni! Você deve usar defesas das respirações ou desviar de seus ataques!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 200.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-decapitar\" para finalizá-lo!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um oni [monstruoso](https://cdn.discordapp.com/attachments/886736221747965982/1476014976010420314/Daughter_Spider_Demon_Anime.webp?ex=699f9591&is=699e4411&hm=6e3f01b95bdb532ec63688cf781f5f152de578bd07496ae2720810bd07285e87&) apareceu perto de você!\nㅤ\n➤ [❤️] - HP do oni: 225.000.\n➤ [🩸] - Ela o ataca com suas teias na tentativa de prendê-lo em um casulo que causa 120.000 e efeito de prisão por 1 turno!\n➤ [⭐] - Defesas convencionais e técnicas HK não funcionam contra esse oni! Você deve usar defesas das respirações ou desviar de seus ataques!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 225.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-decapitar\" para finalizá-la!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um [Ex-Lua Inferior](https://cdn.discordapp.com/attachments/886736221747965982/1476015797313994852/Kyogai27s_Lower_Moon_Six_eye.webp?ex=699f9655&is=699e44d5&hm=65042eb9b7108bd02101238ee1c936e7706334bfee70054b693e92b4c1fecd5f&) apareceu perto de você!\nㅤ\n➤ [❤️] - HP do oni: 300.000.\n➤ [🩸] - Ele atacará um inocente próximo na intenção de matá-lo em um único golpe!\n➤ [⭐] - Técnicas HK não funcionam contra esse oni!\n➤ [❗] - Ataque-o para causar 300.000 de dano o mais rápido o possível! Se não conseguir fazê-lo em 3 turnos, a missão será falha!\n➤ [⚠️] - Não se esqueça de usar \"-decapitar\" para finalizá-lo!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um [Ex-Lua Inferior](https://cdn.discordapp.com/attachments/886736221747965982/1476017014010282125/Slasher_uses_his_Blood_Demon_Art.webp?ex=699f9777&is=699e45f7&hm=cab0fa034aa8ed472b3b173ef6f5d317904c1c8117a92e8e2a750759cde2dd25&) apareceu perto de você!\nㅤ\n➤ [❤️] - HP do oni: 375.000.\n➤ [🩸] - Ele o ataca diversas vezes com sua imensa velocidade, causando 180.000 de dano!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 225.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-decapitar\" para finalizá-lo!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "slayer1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Uma caçadora [Mizunoto](https://i.redd.it/what-breath-could-master-ozaki-v0-ig2mo60dg5tf1.jpg?width=1200&format=pjpg&auto=webp&s=b92a4aa5d7acada704fe5df088d2533b4f7d44f2) apareceu diante de você!\nㅤ\n➤ [❤️] - HP do slayer: 80.000.\n➤ [⚔️] - Ela o ataca com sua nichirin, causando 65.000 de dano!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 80.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-devorar\" para finalizá-lo!\n\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "slayer2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um caçador [Kanoto](https://cdn.discordapp.com/attachments/886736221747965982/1476017626403700887/Murata_holding_off_the_controlled_Demon_Slayers.webp?ex=699f9809&is=699e4689&hm=e9d17781ae4b3b43a56c572b23cd3cc9e91ee8dfb332ea085baea0b8fe8e6398&) apareceu diante de você!\nㅤ\n➤ [❤️] - HP do slayer: 100.000.\n➤ [⚔️] - Ele o ataca com sua nichirin, causando 75.000 de dano!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 100.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\n➤ [⚠️] - Não se esqueça de usar \"-devorar\" para finalizá-lo!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "slayer3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Vários caçadores [Mizunoe](https://media.discordapp.net/attachments/979141953478348862/999086268052934796/Kimetsu-no-Yaiba-15-17.jpg) aparecem diante de você!\nㅤ\n➤ [❤️] - HP dos slayers: 85.000.\n➤ [⚔️] - Todos os caçadores o atacam ao mesmo tempo, causando 150.000 de dano!\n➤ [❗] - Desvie ou defenda seus ataques e então retribua com um ataque em área para causar 100.000 de dano o mais rápido o possível! Se não conseguir, eles atacarão você em conjunto novamente!\n➤ [⚠️] - Não se esqueça de usar \"-devorar\" para finalizá-los!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "slayer4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um caçador [Kinoe](https://tenor.com/view/demon-slayer-kimetsu-no-yaiba-manga-series-tanjiro-kamado-fight-gif-17177009) apareceu diante de você!\nㅤ\n➤ [❤️] - HP do slayer: 350.000.\n➤ [⚔️] - Ele o ataca com a respiração da água, causando 120.000 de dano!\n➤ [⚠️] - Não se esqueça de usar \"-devorar\" para finalizá-lo!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "slayer5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um [Ex-Hashira](https://tenor.com/view/urokodaki-gif-23265623) apareceu diante de você!\nㅤ\n➤ [❤️] - HP do slayer: 650.000.\n➤ [⚔️] - Ele o ataca com a respiração da água, causando 180.000 de dano!\n➤ [🛡️] - Com as formas de respiração, ele defenderá o primeiro ataque que você usará. Dessa forma, será necessário defender ou desviar dos 2 primeiros ataques dele antes de poder causar dano!\n➤ [⚠️] - Não se esqueça de usar \"-devorar\" para finalizá-lo!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "seduzir": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Em determinado momento do combate, o corpo sedutor do usuário torna-se ainda mais notável — uma característica capaz de trazer a distração e, dependendo do caso, até mesmo a [submissão.](https://imgur.com/a/yNuti1r)\nㅤ\n➤ [⭐] - Contra adversários de raça oposta, eles perderão seus turnos de ataque. Já contra aqueles da mesma raça, eles terão de usar um roll 100. Com resultado abaixo de 45, eles perderão a vontade de lutar e o combate se encerra.\n➤ [📌] - Usável apenas 1 vez em seu turno de ataque, sem perdê-lo. Usável apenas 1 vez em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni-e1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um oni [especial](https://tenor.com/bVzqI.gif) apareceu diante de você!\nㅤ\n➤ [♥️] - Vida do Oni: 125.000\n➤ [🩸] - Ele o ataca com força total, causando 75.000 de dano!\n➤ [⭐] - Técnicas HK não funcionam contra esse oni!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 125.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "oni-e2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Um Oni [destrutivo](https://tenor.com/bVEfv.gif) apareceu diante de você!\nㅤ\n➤ [♥️] - Vida do Oni: 440.000\n➤ [🩸] - Ele o ataca com força total, causando 120.000 de dano!\n➤ [⭐] - Técnicas HK não funcionam contra esse oni!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 440.000 de dano o mais rápido o possível! Se não conseguir, ele atacará você novamente, até que um de vocês morra primeiro!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "slayer-e1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Uma [Kunoichi](https://tenor.com/bPPSn.gif) apareceu diante de você!\nㅤ\n➤ [♥️] - Vida do Slayer: 190.000\n➤ [⚔️] - Ele o ataca com sua nichirin, causando 85.000 de dano!\n➤ [⭐] - Técnicas HK não funcionam contra ela!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 190.000 de dano o mais rápido o possível! Se não conseguir, ela atacará você novamente, até que um de vocês morra primeiro!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "slayer-e2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Uma [Tsuguko](https://tenor.com/view/flower-breathing-kanao-demon-slayer-kanao-vs-douma-manga-demon-slayer-gif-25066022) apareceu diante de você!\nㅤ\n➤ [♥️] - Vida do Slayer: 580.000\n➤ [⚔️] - Ele o ataca com sua respiração, causando 160.000 de dano!\n➤ [⭐] - Técnicas HK não funcionam contra ela!\n➤ [❗] - Desvie ou defenda seu ataque e então retribua para causar 580.000 de dano o mais rápido o possível! Se não conseguir, ela atacará você novamente, até que um de vocês morra primeiro!\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "tambor1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou a Kekkijutsu do Tambor: Usuário bateu em seu tambor, e fez uma rajada de ar.\nㅤ\n➤ [❤️] - Adversário perde 40.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 2 para saber quantos golpes conseguiu lançar.\n➤ [⭐] - É necessário ter reflexos nível 2 para desviar das rajadas. Cada rajada requer um desvio.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 2 turnos para usar novamente.\nㅤ\n➤ [🏚️] - É necessário estar na [Mansão Tsuzumi](https://media.discordapp.net/attachments/1083781820807647242/1089221402864922694/Kyogai_Drum_Slash_attack.gif) para utilizar essa técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "tambor2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou a Kekkijutsu do Tambor: Usuário rodopiou a sala para evitar ser atingido.\nㅤ\n➤ [❌] - Usuário anulou os ataques adversários.\n➤ [⭐] - A cada 3 turnos, um usável é recuperado desta técnica.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🏚️] - É necessário estar na [Mansão Tsuzumi](https://tenor.com/view/fight-kyogai-tanjiro-gif-19751465), para utilizar essa técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "tambor3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou a Kekkijutsu do Tambor: Usuário puxou o adversário contra a parede.\nㅤ\n➤ [⛓️] - Adversários ficarão imobilizados por 1 turno, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 100.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível reagir.\n➤ [📌] - Usável apenas 1 vez em batalha.\nㅤ\n➤ [🏚️] - É necessário estar na [Mansão Tsuzumi](https://tenor.com/view/action-demon-kamado-tanjiro-kimetsu-no-yaiba-demon-slayer-gif-17240117), para utilizar essa técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "tambor4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "***【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou a Kekkijutsu do Tambor: Modificando completamente a sala.\nㅤ\n➤ [⭐] - Usuário jogou seu adversário para outro local da mansão.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [💢] - Impossível reagir.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n➤ [🏚️] - É necessário estar na [Mansão Tsuzumi](https://tenor.com/view/kyogai-gif-25007362), para utilizar essa técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "tambor5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou a Kekkijutsu do Tambor: Moveu a sala para diversos lados e direções!\nㅤ\n➤ [❤️] - Adversário perde 20.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 5 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 75.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 2 turnos para usar novamente.\nㅤ\n➤ [🏚️] - É necessário estar na [Mansão Tsuzumi](https://media.discordapp.net/attachments/1038598774286712872/1040784045728071710/Screenshot_20221111-212341_Chrome.jpg), para utilizar essa técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "tambor6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "***【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Utilizou a Kekkijutsu do Tambor: Usuário começa a bater em todos os seus tambores, assim lançando garras em todas as direções e lados.\nㅤ\n➤ [❤️] - Adversário perde 35.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 5 para saber quantos golpes conseguiu lançar.\n➤ [⭐] - Ao serem atingidos, adversários devem usar um roll 2, recebendo 15.000 de dano adicional para cada número por impactos sofridos.\n➤ [🌀] - Usuário Gastou 50.000 de Energia\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender. Ao desviar, o adversário receberá metade do dano total do golpe. {Dano garantido}.\n➤ [📌] - Usável apenas 1 vez em batalha e apenas aos 50% de HP ou abaixo.\nㅤ\n➤ [🏚️] - É necessário estar na [Mansão Tsuzumi](https://media.discordapp.net/attachments/1083781820807647242/1089224777035694111/Kyogai_uses_Rapid_Drumming.gif), para utilizar essa técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】***"
+        }
+      ]
+    },
+    "peixe": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Invocou um peixe a partir de um vaso de sua [kekkijutsu!](https://media.discordapp.net/attachments/979141953478348862/1200609987374882848/Demon20Slayer20treta20do20PEixe20CGI.png?ex=65c6ce2f&is=65b4592f&hm=0b945161ab6da32edf09d487f62198bee48e6341868f607d367e8d39a38e40e0&)\nㅤ\n➤ [❤️] - O peixe possuí 280.000 de HP.\n➤ [⭐] - Ao ser invocado, o peixe atacará imediatamente o adversário, causando 70.000 de dano num ataque impossível defender.\n➤ [⛓️] - Sendo acertado por este ataque, o adversário ficará imobilizado, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⚡️] - A cada 2 turnos, o peixe defenderá ou desviará do ataque adversário.\n➤ [📈] - Caso o peixe não seja morto dentro de 3 turnos, seus ataques causarão +10.000 de dano e ele reagirá aos ataques 1 turno mais cedo.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "trocar-corpo": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Foi decapitado e sua [outra parte](https://tenor.com/view/daki-daki-demon-slayer-kimetsu-no-yaiba-demon-slayer-gif-24623186) surge!\nㅤ\n➤ [❤️] - Usuário ganhou +400.000 de HP. A partir do uso disto, o usuário receberá uma redução de -20.000 de dano em todos os seus ataques.\n➤ [⛓️] - Ao utilizar disto, o adversário deve usar um roll 10. Roll de 7 ou acima, o adversário poderá executar um ataque ao qual não poderá ser reagido pelo usuário. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [📌] - Usável apenas 1 vez em batalha e apenas após ser decapitado.\n\n➤ [😈] - É necessário ser decapitado e ser a Lua Superior 6 para trocar de corpo.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】 **"
+        }
+      ]
+    },
+    "fios-vermelhos": {
+      "button": {
+        "key": "fio",
+        "label": "Se você não entende seu papel, não há razão para você viver.",
+        "style": "danger"
+      },
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Imbuiu o próprio sangue nos seus fios, [aumentando sua força e resistência.](https://cdn.discordapp.com/attachments/1041443384339992596/1104177345411174510/b900a6650dc203504c38ec52ec71c88f.gif?ex=669ee149&is=669d8fc9&hm=5cbd9664c40e319ae927b16c50260b5cff7f89e8f42428f24b08d3458c885801&)\nㅤ\n➤ [📖] - O usuário passa a criar fios vermelhos que contém seu próprio sangue, os deixando ainda mais afiados e aumentando sua resistência.\nㅤ\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas ataques de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [🛡️] - O usuário ganha uma resistência de 10.000.\n➤ [🔓] - Técnicas desbloqueadas: \"-rui4\", \"-rui5\", \"-rui6\" e \"-rui7\".\n➤ [📌] - Usável apenas 1 vez por batalha. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "zohakuten": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ninchi Yūgō](https://media.discordapp.net/attachments/910564946511810592/1265517635966210088/Zohakuten_and_his_wooden_dragons.gif?ex=66a1cca4&is=66a07b24&hm=734a4c81b609ba423d5b310df49de5b7de2ff776b991614fd67024e2e50a0307&=)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - O clone que representa a raiva do usuário manipula a carne dos outros clones e se funde a eles, dando origem ao clone que representa a emoção do ódio do usuário. Sendo este, claro, mais poderoso que todos os clones anteriores.\nㅤ\n➤ [❤️] - Este clone possui 40% do HP máximo do usuário. Para usar deste comando, é necessário que todos os clones do comando \"-hantengu1\" estejam mortos.\n➤ [🔓] - Técnicas desbloqueadas: \"-hantengu7\", \"-hantengu8\" e \"-hantengu9\". A técnica \"-hantengu7\" poderá ser usada mesmo que o clone já esteja morto. Já as outras, não.\n➤ [❗] - Usuário poderá usar apenas as técnicas deste clone enquanto ele estiver vivo.\n➤ [⚡️] - O clone pode desviar ou defender ataques, porém poderá utilizar técnicas apenas desta kekkijutsu e o reflexo de um nível inferior ao do usuário. Além disso, também poderá se regenerar, usando a regeneração de um nível inferior ao do usuário.\n➤ [📌] - Usável apenas 1 vez por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "urami": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ikidōri](https://media.discordapp.net/attachments/919665780289855508/1265522732372590613/1000.png?ex=66a1d163&is=66a07fe3&hm=27f9c5baf3a63dadf79d9105e4e5388ae8ec09ecd9a581dcafd9b29e28898856&=&format=webp&quality=lossless&width=831&height=468))\" — Manipulação de Carne.\nㅤ\n➤ [📖] - O último recurso do usuário é um clone que representa a personificação do seu próprio ressentimento. Ele serve como uma \"armadura\" que envolve todo o usuário escondendo-o diretamente em seu coração, sendo capaz de momentaneamente proteger o usuário até mesmo do sol.\nㅤ\n➤ [❤️] - Este clone possui 250.000 de HP. O usuário que o invocou recupera 100.000 de HP.\n➤ [⛓️] - Pode ser usado para reagir a decapitação, fazendo a presença demoníaca deste clone surgir repentinamente e paralisar o adversário por 1 turno. {Caso não seja usado desta forma, este efeito não se aplica}.\n➤ [❤️] - A cada 2 turnos, o clone atacará o adversário, causando 70.000 de dano impossível de ser defendido.\n➤ [⚡️] - Este clone não pode reagir a nenhum ataque. O usuário não poderá atacar no mesmo turno que ele.\n➤ [📌] - Usável apenas 1 vez por batalha, mas apenas quando o clone do comando \"-zohakuten\" estiver morto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jigoku niku kopī](https://tenor.com/view/demons-slayer-kimetsu-kimetsu-no-yaiba-demon-enmu-gif-23489728)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - Usuário se funde com o ambiente e cria um corpo falso através de sua carne demoníaca.\nㅤ\n➤ [❤️] - Este clone possui 15% do HP máximo do usuário.\n➤ [🔓] - Técnicas desbloqueadas: \"-enmu2\" e \"-enmu3\". Ao ser decapitado, desbloqueará \"-enmu4\".\n➤ [⚡️] - O clone pode desviar ou defender ataques, porém utilizando somente do reflexo 1 nível inferior ao do usuário. Além disso, também poderá se regenerar utilizando 1 nível abaixo da regeneração do usuário.\n➤ [⭐] - O clone consegue atacar com a Kekkijutsu do usuário, mas continuará gastando usáveis.\n➤ [📌] - Usável apenas 1 vez por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kyōsei Kontō Saimin no Sasayaki](https://tenor.com/view/enmu-sleep-durma-gif-24866327)\" — Oneirocinese.\nㅤ\n➤ [📖] - Usuário libera um sussurro pela boca em sua mão, que diz \"Vá dormir\" para induzir o inimigo num sono forçado.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 85.000 de HP.\n➤ [💤] - Usuário deverá utilizar roll 10, com resultado igual ou acima de 8 o ataque fará o adversário perder um turno de ataque.\n➤ [🌀] - Usuário gastou 45.000 de energia.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite de uso.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário anulou o ataque adversário.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [📌] - Usável 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Seishin-tekina kaku](https://media.discordapp.net/attachments/1059955664526524497/1197577342168604672/Screenshot_20240118_123409.jpg?ex=65bbc5d0&is=65a950d0&hm=7709ac2ee0dfe1acb990527ae6f3c71d911c9c141a5bc4b745700603bb0b2517&)\" — Oneirocinese.\nㅤ\n➤ [📖] - Usuário invade o reino dos sonhos que criou para danificar o núcleo espiritual de sua vítima, a matando mentalmente.\nㅤ\n➤ [❤️] - Adversário perde 120.000 de HP. {Não conta redução, por ser um ataque mental}\n➤ [👁️] - Necessário que adversário esteja sob efeito de stun de \"-enmu2\" ou \"-enmu7\".\n➤ [💢] - Impossível qualquer tipo de reação.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [📌] - Usável apenas 1 vez em cada oponente, sem perder o turno.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu4": {
+      "button": {
+        "key": "Enmu4",
+        "label": "Ativar ornamento",
+        "style": "primary"
+      },
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jigoku no niku no yūgō](https://media.discordapp.net/attachments/1059955664526524497/1197571310549737522/Screenshot_20240118_124032.jpg?ex=65bbc032&is=65a94b32&hm=483487762794875848e947a7e75b5c08674556dc425d7713f36079c4431ae4b4&)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - Após a morte do seu corpo falso, o usuário consegue se fundir totalmente ao ambiente, ganhando maior controle sobre sua carne.\nㅤ\n➤ [♥️] - Usuário ganhou +80.000 de vida.\n➤ [⚡] - Usuário ganhou +200.000 de velocidade.\n➤ [🌀] - Usuário ganhou +100.000 de energia.\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas ataques de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [🔓] - Técnicas desbloqueadas: \"-enmu5\", \"-enmu6\", \"-enmu7\", \"-enmu8\", \"-enmu9\" e \"-enmu10\".\n➤ [📌] - Usável apenas 1 vez por batalha. Necessário ter usado enmu1 primeiro e ter o clone decapitado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jigoku no nikutai kōgeki](https://media.discordapp.net/attachments/1059955664526524497/1197590227598979171/Screenshot_20240118-124448_Chrome.jpg?ex=65bbd1d0&is=65a95cd0&hm=5d4d4153fc08a9fae9c6d16bec74d7165e84fb76ac9669ce139e60d301abf576&)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - Usuário manipula sua carne, criando tentáculos para atacar seus oponentes ou bloquear ataques.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 75.000 de HP.\n➤ [🌀] - Usuário gastou 65.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Usável apenas 4 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário.\n➤ [🌀] - Usuário gastou 45.000 de energia no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jigoku no niku no rōgoku](https://media.discordapp.net/attachments/1059955664526524497/1197584901420089434/Screenshot_20240118_124251.jpg?ex=65bbccda&is=65a957da&hm=2d5ac7cc714b1aa2184cf090882fcd27b16640ca2944ea91a172472d97a57047&)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - Usuário manipula sua carne para agarrar o oponente, esmagando seus membros enquanto o imobiliza.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [⛓️] - Adversário ficará preso por 1 turno caso seja atingido pelo golpe, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [❤️‍🩹] - Se o adversário for um humano, correrá o risco de acabar quebrando o braço ao ser acertado por essa técnica, sendo necessário utilizar \"choose 1 braço, 1 braço, 2 braços, não, não, não, não, não, não\", sendo necessário passar 3 dias no hospital para se recuperar após isso. Se o adversário usa duas espadas, ele ainda conseguirá utilizar respiração, porém o dano dos ataques será reduzido em metade da força dele.\n➤ [🌀] - Usuário gastou 65.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu7": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kyōsei Kontō Suimin - Manakoki](https://tenor.com/view/enmu-demon-slayer-gif-26177447)\" — Oneirocinese.\nㅤ\n➤ [📖] - Usuário cria uma grande coluna feita de sua carne, repleta de olhos com a escrita \"Sonhe\", que induzem os inimigos que olharem diretamente a um sono forçado.\nㅤ\n➤ [❤️] - Adversário perde 110.000 de HP.\n➤ [💤] - Usuário deverá utilizar roll 10, com resultado igual ou superior a 8 o ataque fará o adversário ficar vulnerável por 1 turno em sono profundo.  {Técnicas HK ou Stun não poderão ser usadas}\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [👁️] - A técnica não surtirá efeito em adversários cegos de dois olhos.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [🌀] - Usuário gastou 140.000 de energia no uso da técnica.\n➤ [📌] - Sem limite de usáveis, porém deve-se esperar 8 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Niku nage](https://tenor.com/view/demon-slayer-enmu-oni-gif-27111814)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - Usuário cria um grande tentáculo através de sua carne para agarrar o oponente em grande altura e então o arremessar contra o chão.\nㅤ\n➤ [❤️] - Adversário perdeu 70.000 de HP.\n➤ [⛓️] - Por conta do impacto, o adversário deverá usar um roll 10. Roll de 4 ou abaixo, perderá o turno de ataque. Com roll de 5 ou acima, receberá dano adicional de +25.000.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu9": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kaihi yūgō](https://media.discordapp.net/attachments/1059955664526524497/1197574973112471662/Screenshot_20240118_124107.jpg?ex=65bbc39b&is=65a94e9b&hm=41f530c2d3b5e8884eed715d6d0fdb03b89ba9325e93682bc3caa5a57c9528b8&)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - Usuário se funde ao ambiente para evitar o ataque inimigo.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [🌀] - Usuário gastou 25.000 de energia no uso da técnica.\n➤ [📌] - Usável 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "enmu10": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Gōmon no yume](https://cdn.discordapp.com/attachments/1195398245346705531/1348128218573438996/88a0b03e19824fce894dd4e757e994c4.gif?ex=67ce55be&is=67cd043e&hm=c9d9d695b2c9084af10641b74d9370746c99581162fae8d83f8319ad54e606de&)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - Usuário utiliza de uma grande massa de sua carne demoníaca para esmagar o adversário.\nㅤ\n➤ [❤️] - Adversário perde 120.000 de HP.\n➤ [🌀] - Usuário gastou 120.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "repousar-castelo1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Criou uma fogueira e [acampou](https://media.discordapp.net/attachments/1203747675002896414/1205587539751342160/Screenshot_20240204_154024.jpg?ex=65d8e9e4&is=65c674e4&hm=f34eea64b69be7b07da11bc237fdefd768090bf3e0feff3058baac01f28b014a&) para repousar e eliminar sangramentos.\nㅤ\n➤ [❗] - Crie um lembrete de 10 ou 20 minutos. Descansar por 10 minutos cura 30% do HP total, recupera 1 usável de cada reação e cura lesões de nível médio. Descansar por 15 minutos cura 50% do HP total, recupera 2 usáveis de cada reação, cura lesões até o nível preocupante e concerta espadas lascadas. Isso não recupera ataques com um único usável ou técnicas exclusivas de família. Habilidades ou \"modos\" não serão recuperados por ainda serem considerados como estando ativados.\n➤ [💊] - Usuários de perícia médica recebem +10% de cura bônus que é aplicada também para aliados que descansarem junto com ele. Isso não acumula.\n➤ [⚠️] - O oni da Biwa pode teleportar um oni até o local, interrompendo o descanso automaticamente.\n➤ [📌] - Usável quantas vezes forem necessárias no castelo, não podendo ser utilizado sequencialmente.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para fazer isto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "repousar-castelo2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - [Descansou](https://tenor.com/view/akaza-kimetsu-no-yaiba-demon-slayer-gif-24893621) em sua sala.\nㅤ\n➤ [❗] - Crie um lembrete de 15 ou 30 minutos. Descansar por 15 minutos recupera 30% do HP total e recupera 1 usável de cada reação. Descansar por 30 minutos cura 50% do HP total e 2 usáveis de cada reação. Isso não recupera ataques com um único usável ou técnicas exclusivas de família. Habilidades ou \"modos\" não serão recuperados por ainda serem considerados como estando ativados.\n➤ [☀️] - Usuário recuperará -5% de HP total caso tenha sido atingido por uma lâmina carmesim, e -10% de HP total se for atingido pela respiração do sol. As duas reduções não podem ser aplicadas ao mesmo tempo.\n➤ [⚠️] - Adversários podem invadir o local e interromper o descanso do usuário. Caso isso aconteça, o descanso será equivalente ao de 15 minutos.\n➤ [📌] - Usável quantas vezes forem necessárias no castelo, não podendo ser utilizado sequencialmente.\nㅤ\n➤ [🏯] - É necessário estar dentro do castelo infinito para fazer isto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

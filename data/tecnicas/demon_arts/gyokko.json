@@ -1,0 +1,86 @@
+{
+  "requires": [
+    {
+      "roles": [
+        "1014650965456064603",
+        "1046456972326731846",
+        "1126163200728105070",
+        "886386400197500969",
+        "886394311690829864",
+        "918688640094330960",
+        "886394537059160075"
+      ]
+    }
+  ],
+  "commands": {
+    "gyokko1": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jigoku no Muchi](https://tenor.com/view/demon-slayer-kimetsu-no-yaiba-swordsmith-village-muichiro-tokito-upper-moon-5-gif-2511220965989024352)\" — Vasos de Porcelana.\nㅤ\n➤ [📖] - O usuário atira a partir de seus diversos potes lâminas de água altamente pressurizadas afim de atingir seu adversário.\nㅤ\n➤ [❤️] - Adversário perde 60.000 de HP.\n➤ [🩸] - Adversário perde 10.000 HP adicionais por [1 turno] pelo sangramento causado.\n➤ [🌀] - Usuário gastou 60.000 de energia no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Sem limite para uso.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyokko2": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Senbonbari Gyosatsu](https://cdn.discordapp.com/attachments/886736221747965982/1112823632150925412/Thousand_Needle_Fish_Kill_Anime.gif?ex=66a00345&is=669eb1c5&hm=7e8e66b11c1935689d41003be821a89ba4a2b2ef3020316d56b115dacffd49af&)\" — Vasos de Porcelana.\nㅤ\n➤ [📖] - O usuário invoca peixes demônios de seus vasos que cospem uma grande quantidade de agulhas venenosas. O veneno contém propriedades paralisantes que imobilizam o alvo.\nㅤ\n➤ [🧪] - Adversário perde 5.000 de HP para cada acerto por conta do veneno injetado.\n➤ [🎲] - Usuário deverá usar um roll 20 para saber quantos golpes conseguiu lançar.\n➤ [⛓️] - Com um roll de 15 ou acima, o adversário ficará paralisado por 1 turno. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [☣️] - Caso o adversário tenha resistência a venenos, o dano total desta técnica é reduzida pela metade.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 2 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyokko3": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Takotsubo Jigoku](https://cdn.discordapp.com/attachments/886736221747965982/1112823632838799471/Octopus_Vase_Hell_Anime.gif?ex=66a00345&is=669eb1c5&hm=11ac3b6092530791ceb2cd1cd0e7d961f5eaa03aab3a7a644eedf8e7ef2ad567&)\" — Vasos de Porcelana.\nㅤ\n➤ [📖] - O usuário manifesta tentáculos gigantes de seus potes para restringir seus alvos. Estes tentáculos são fortes o bastante para destruírem uma cabana e são extremamente resistentes.\nㅤ\n➥ — Forma de Ataque:\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [⛓️] - Adversário ficará preso por 1 turno caso seja atingido pelo golpe, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário gastou 80.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➥ — Forma de Defesa:\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e contra-atacou, causando 30.000 de dano.\n➤ [⛓️] - Adversário ficará preso por 1 turno caso seja atingido pelo golpe, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⭐] - Se for bloqueado com uma nichirin lascada, ela quebrará instantâneamente.\n➤ [🌀] - Usuário gastou 40.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyokko4": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jiki no Sōsaku](https://cdn.discordapp.com/attachments/873222931159855115/1441952408489033808/Gyokko_dodges_Muichiro27s_attack.webp?ex=6923aa54&is=692258d4&hm=92d97d3febcf3f3f60333732d42981b4c4e8009fb6bac8cb23daee3bbaa7119a&)\" — Vasos de Porcelana.\nㅤ\n➤ [📖] - O usuário imediatamente cria outro vaso de porcelana para desaparecer e surgir nele de maneira similar a um teleporte.\nㅤ\n➤ [🛡️] - Usuário desviou do ataque adversário.\n➤ [🌀] - Usuário gastou 30.000 de energia no uso da técnica.\n➤ [📌] - Usável 4 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyokko5": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ichiman Kakkūnengyo](https://cdn.discordapp.com/attachments/1483583617996161227/1578804868368572507/Ten_Thousand_Gliding_Slime-Fish_29.webp?ex=6b16d99d&is=6b15881d&hm=7101bf447bbc84e69d58df6d0850e496eaced15ec52f82b43ff3ef6ea264ea8f&)\" — Vasos de Porcelana\nㅤ\n➤ [📖] - O usuário invoca um total de dez mil peixes limo de múltiplos potes para atacarem o alvo e devorarem-no por inteiro, deixando nada além de seus ossos. Quando os peixes são cortados, liberam veneno antes de desintegrarem completamente. Esse veneno é percutâneo, significando com que eles possam ser absorvidos pela pele para matarem o alvo.\nㅤ\n➤ [❤️] - Adversário perde 150.000 de HP. A técnica ganha +5.000 de dano a cada 500.000 de velocidade que o usuário tiver.\n➤ [⭐] - Caso contra-ataque a técnica, o adversário terá que reagir ao veneno liberado pelos peixes limo. Este veneno retira 60.000 de HP por 2 turnos.\n➤ [🌀] - Usuário gastou 80.000 de energia no uso da técnica.\n➤ [⚡️] - É necessário ter 500.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [💪] - A força do usuário não é somada no calculo do dano desta técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyokko6": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Suigokubachi](https://cdn.discordapp.com/attachments/1556396615239991416/1578806077292814429/Water_Prison_Pot_29.webp?ex=6b16dabd&is=6b15893d&hm=817f7b185dcca964c64bdad7bbad6862f2d9fa2dc4884d211a0e2f443d04731a&)\" — Vasos de Porcelana.\nㅤ\n➤ [📖] - O usuário cria uma estrutura similar a um vaso feito de água que prende o alvo. A água sufoca o alvo e o impede de usar qualquer técnica de respiração, dificultando a quebra do vaso para escapar.\nㅤ\n➤ [🛡️] - Usuário bloqueou o ataque adversário e tentou prender seu oponente.\n➤ [⛓️] - O vaso contém 250.000 de HP ou 10% do HP total do usuário e, caso não seja quebrado em 4 turnos, o adversário morrerá. Caso pego, qualquer ataque do adversário acertará apenas o vaso até que ele seja destruído. Em compensação, o usuário desta técnica não poderá atacar seu adversário até que o vaso seja destruído.\n➤ [⭐] - A água presente no vaso anula a concentração total, impedindo o uso do comando \"-respirar\". Após a quebra desta prisão, o alvo permanece sem os benefícios da concentração total por 2 turnos.\n➤ [🌀] - Usuário gastou 50.000 de energia no uso da técnica.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyokko7": {
+      "button": {
+        "key": "Gyokko7",
+        "label": "Eu mesmo vou te mandar pro inferno, pirralho presunçoso!",
+        "style": "primary"
+      },
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kirāmāman](https://tenor.com/view/demon-slayer-uppermoon-gyokko-kimetsu-no-yaiba-gyokko-upper-moon-five-demon-slayer-kimetsu-no-yaiba-gif-26820521)\" — Vasos de Porcelana.\nㅤ\n➤ [📖] - O usuário descamou o seu corpo e revelou sua verdadeira forma, aumentando imensamente seu poder.\nㅤ\n➤ [❤️] - Usuário ganhou +80.000 de HP.\n➤ [⚡️] - Usuário ganhou +200.000 de velocidade.\n➤ [🌀] - Usuário ganhou +100.000 de energia.\n➤ [🛡️] - Usuário ganha uma resistência de 20.000.\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [⭐] - Após a ativação deste modo, pelos próximos 3 turnos, qualquer ataque físico que acerte o adversário o transformará em peixe. {HK. Para este efeito, não é permitido o uso de ataques indefensáveis ou indesviáveis}.\n➤ [📌] - Usável apenas 1 vez em batalha e apenas aos 50% de HP ou abaixo. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    },
+    "gyokko8": {
+      "responses": [
+        {
+          "weight": 1,
+          "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jinsatsu Gyorin](https://cdn.discordapp.com/attachments/1556396615239991416/1578807675888603166/Gyokko_using_Killer_Fish_Scales.webp?ex=6b16dc3a&is=6b158aba&hm=3ec66249964ffb0e1210be09892c88175c48de4eb15ee1bb555eac318be5810b&)\" — Vasos de Porcelana.\nㅤ\n➤ [📖] - Em sua verdadeira forma, o usuário executa uma onda de ataques físicos de longo alcance que se tornam ainda mais poderosos pela sua imensa velocidade e constituição corporal anormal. Através de suas escamas especiais, o usuário pode manipular sua direção e atacar em ângulos muito estranhos, fazendo deste ataque extremamente imprevisível.\nㅤ\n➤ [❤️] - Adversário perde 10.000 de HP para cada golpe.\n➤ [🎲] - Usuário deverá usar um roll 16 para saber quantos golpes conseguiu lançar.\n➤ [🌀] - Usuário gastou 70.000 de energia no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender caso não seja um caçador marcado.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n➤ [🐠] - É necessário usar \"-gyokko7\" para fazer uso desta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ]
+    }
+  }
+}

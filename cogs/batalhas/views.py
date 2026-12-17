@@ -1,0 +1,140 @@
+import discord
+
+from cogs.batalhas.combat import (
+    FIGHT,
+)
+from utils import GameView, embed, interaction_error
+
+FORMS = {
+    "tecnica": ("Usar uma técnica", [("move", "Comando (ex. agua1 ou soco)", True)]),
+    "adicionar": (
+        "Adicionar combatente",
+        [
+            ("name", "Menção, ID do jogador ou nome de NPC", True),
+            ("maximum", "Vida máxima em K (obrigatória para NPC)", False),
+            ("hp", "Vida atual em K", False),
+        ],
+    ),
+    "remover": ("Remover combatente", [("slot", "Número do combatente", True)]),
+    "vida": (
+        "Alterar vida",
+        [("slot", "Número do combatente", True), ("change", "Dano -30 ou cura +30", True)],
+    ),
+    "habilidade": (
+        "Usar habilidade",
+        [
+            ("slot", "Número do combatente", True),
+            ("name", "Habilidade", True),
+            ("uses", "Usos máximos (no primeiro uso)", False),
+            ("cooldown", "Recarga em turnos (0 a 9)", False),
+            ("active", "Duração em turnos (0 a 9)", False),
+        ],
+    ),
+}
+BUTTONS = {
+    "luta": [
+        ("atacar", "⚔️", "Atacar", "primary"),
+        ("tecnica", "✨", "Técnica", "primary"),
+        ("defender", "🛡️", "Defender", "success"),
+        ("desviar", "💨", "Desviar", "secondary"),
+        ("fugir", "🏃", "Fugir", "danger"),
+        ("recuperar", "💙", "Recuperar", "success"),
+        ("habilidades", "🔮", "Habilidades", "secondary"),
+        ("finalizar", "🏆", "Decapitar", "success"),
+    ],
+    "pvp": [
+        ("adicionar", "➕", "Adicionar", "primary"),
+        ("remover", "➖", "Remover", "secondary"),
+        ("vida", "❤️", "Vida", "success"),
+        ("habilidade", "🔮", "Habilidade", "primary"),
+        ("proximo", "⏭️", "Próximo turno", "primary"),
+        ("fim", "🏁", "Encerrar", "danger"),
+    ],
+}
+
+
+def bar(current, maximum, color="🟩"):
+    full = (current * 10 + maximum - 1) // maximum if maximum else 0
+    return f"{color * full}{'⬛' * (10 - full)} **{current}/{maximum}K**"
+
+
+def fight_embed(state, member):
+    enemy = FIGHT["enemies"][state["enemy"]]
+    result = embed(
+        state["end"] or f"⚔️ Batalha de missão • Rodada {state['turn']}", state["log"], 0x9D343E
+    )
+    result.add_field(
+        name=member.display_name, value=bar(state["hp"], state["maximum"]), inline=False
+    )
+    result.add_field(
+        name=state["resource"], value=bar(state["pool"], state["capacity"], "🟦"), inline=False
+    )
+    result.add_field(name=enemy["name"], value=bar(state["enemy_hp"], enemy["hp"]), inline=False)
+    result.set_footer(text="Night Vision • A batalha usa uma cópia da ficha")
+    return result
+
+
+def pvp_embed(state):
+    turn = state["turn"]
+    title = "🏁 PVP encerrado" if state["end"] else f"⚔️ PVP • Turno {turn}"
+    info = "Use os botões para acompanhar a batalha."
+    if state["limit"]:
+        info = f"Limite de {state['limit']} turnos."
+        if turn > state["limit"]:
+            info += " ⏰ Tempo esgotado."
+    result = embed(title, info)
+    for slot, fighter in sorted(state["fighters"].items()):
+        lines = [f"**{fighter['name']}**", bar(fighter["hp"], fighter["maximum"])]
+        for name, skill in fighter["skills"].items():
+            uses = f"{skill['limit'] - skill['used']}/{skill['limit']}" if skill["limit"] else "∞"
+            lines.append(f"`{name}` · {uses} usos · ⏳ {skill['cooldown']} · ✨ {skill['active']}")
+        result.add_field(name=f"Combatente {slot}", value="\n".join(lines), inline=False)
+    result.set_footer(text="⏳ Recarga • ✨ Turnos ativos")
+    return result
+
+
+class PanelForm(discord.ui.Modal):
+    def __init__(self, cog, kind, action, revision):
+        title, fields = FORMS[action]
+        super().__init__(title=title, timeout=180)
+        self.cog = cog
+        self.kind = kind
+        self.action = action
+        self.revision = revision
+        for key, label, required in fields:
+            self.add_item(
+                discord.ui.TextInput(label=label, custom_id=key, required=required, max_length=60)
+            )
+
+    async def on_submit(self, interaction):
+        values = {field.custom_id: field.value.strip() for field in self.children}
+        await self.cog.handle(interaction, self.kind, self.action, values, self.revision)
+
+    async def on_error(self, interaction, error):
+        await interaction_error(interaction, error)
+
+
+class BattleView(GameView):
+    def __init__(self, cog, kind, state=None):
+        # A versão sem estado trata os mesmos IDs depois de reiniciar o bot.
+        super().__init__(timeout=None if state is None else 300)
+        self.kind = kind
+        self.cog = cog
+        for action, emoji, label, style in BUTTONS[kind]:
+            if kind == "luta" and state is not None:
+                if (action == "finalizar") != (state["enemy_hp"] == 0):
+                    continue
+                if action == "recuperar":
+                    label = "Descansar" if state["resource"] == "Energia" else "Respirar"
+            button = discord.ui.Button(
+                label=label,
+                emoji=emoji,
+                style=discord.ButtonStyle[style],
+                custom_id=f"murata:{kind}:{action}",
+            )
+            button.callback = self.click
+            self.add_item(button)
+
+    async def click(self, interaction):
+        action = interaction.data["custom_id"].split(":")[-1]
+        await self.cog.handle(interaction, self.kind, action)
