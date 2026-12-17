@@ -14,7 +14,7 @@ from game import (
     use_item,
     weighted_choice,
 )
-from utils import card, embed, role_ids, update_role
+from utils import card, embed, profile_roles, update_role
 
 TABLES = load_data("rolls")
 ROLL_ALIASES = {
@@ -91,7 +91,7 @@ class Inventario(commands.Cog):
             ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower()
         ) as db:
             player = await db.player(ctx.author.id)
-            amount, effect = use_item(player, role_ids(ctx.author), field, quantidade)
+            amount, effect = use_item(player, profile_roles(ctx.author), field, quantidade)
             await db.save(ctx.author.id, player)
             if field in config.SLOT_ROLES:
                 await update_role(ctx, ctx.author, config.SLOT_ROLES[field])

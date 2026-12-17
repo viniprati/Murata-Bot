@@ -15,7 +15,15 @@ from game import (
     normalize,
     reset_player,
 )
-from utils import guild_owner, registrar_only, report, role_ids, update_role
+from utils import (
+    guild_owner,
+    guild_permission,
+    profile_roles,
+    registrar_only,
+    report,
+    role_ids,
+    update_role,
+)
 
 from .historico import audit_page, transactions_page
 
@@ -29,7 +37,7 @@ class Administracao(commands.Cog):
         fields = {"setar": STATS, "addroll": tuple(INITIAL), "setinv": ITEMS}[command]
         if normalize(campo) == "all":
             if command == "setar":
-                fields = main_stats(role_ids(membro))
+                fields = main_stats(profile_roles(membro))
             elif command == "addroll":
                 fields = BASIC_ROLLS
         else:
@@ -74,7 +82,7 @@ class Administracao(commands.Cog):
         await report(ctx, f"VIP {vip.title()} {action}", f"{membro.mention}\n{changes}")
 
     @commands.command(aliases=["reset", "resetar-membro"], ignore_extra=False)
-    @commands.has_guild_permissions(mention_everyone=True)
+    @guild_permission("mention_everyone")
     async def resetar(self, ctx, membro: discord.Member):
         """Zera a ficha e reaplica os rolls iniciais e benefícios VIP."""
         async with ctx.bot.db.admin(ctx.guild.id, ctx.author.id, ctx.invoked_with.lower()) as db:

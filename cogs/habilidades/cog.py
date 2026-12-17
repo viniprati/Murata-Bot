@@ -4,7 +4,7 @@ import discord
 from discord.ext import commands
 
 from game import SKILLS, GameError, normalize, skill_id
-from utils import embed, guild_owner, registrar_only, report
+from utils import embed, guild_owner, guild_permission, registrar_only, report
 
 
 class Habilidades(commands.Cog):
@@ -45,7 +45,7 @@ class Habilidades(commands.Cog):
         )
 
     @commands.command(ignore_extra=False)
-    @commands.has_guild_permissions(manage_messages=True)
+    @guild_permission("manage_messages")
     async def sethabmax(self, ctx, habilidade: int, maximo: int):
         """Ajusta o número de vagas de uma habilidade."""
         async with ctx.bot.db.admin(ctx.guild.id, ctx.author.id, ctx.invoked_with.lower()) as db:

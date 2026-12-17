@@ -7,7 +7,7 @@ from game import (
     image_url,
     normalize,
 )
-from utils import allowed, embed, role_ids
+from utils import allowed, embed, profile_roles, role_ids
 
 from .views import ProfileView
 
@@ -56,7 +56,7 @@ class Ficha(commands.Cog):
                 raise GameError("O anexo precisa ser uma imagem ou GIF.")
             url = attachment.url
         link = image_url(url)
-        roles = role_ids(ctx.author)
+        roles = profile_roles(ctx.author)
         pictures = {entry[1] for role, entry in config.CLASSES.items() if role in roles}
         if not pictures:
             raise GameError("É preciso ter um cargo de classe para atualizar a imagem.")

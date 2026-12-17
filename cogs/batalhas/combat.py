@@ -54,11 +54,11 @@ def known_abilities(roles, skills):
     return names
 
 
-def verify_move(state, name, uid, roles, moves=MOVES):
+def verify_move(state, name, uid, roles, moves=MOVES, *, guild_id=None):
     if name not in moves or name not in TECHNIQUES:
         raise GameError("Golpe indisponível no modo automático. Consulte o botão Habilidades.")
     move = moves[name]
-    check_access(TECHNIQUES[name], uid, roles)
+    check_access(TECHNIQUES[name], uid, roles, guild_id=guild_id)
     if move["resource"] not in ("ambos", state["resource"]):
         raise GameError("Esse golpe usa outro recurso.")
     if state["pool"] < move["cost"]:
@@ -70,7 +70,7 @@ def verify_move(state, name, uid, roles, moves=MOVES):
     return move
 
 
-def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOVES):
+def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOVES, guild_id=None):
     if state["end"]:
         raise GameError("A luta já terminou.")
     if state["enemy_hp"] == 0:
@@ -86,7 +86,7 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
     move = {}
     power = state["attack"]
     if action == "tecnica":
-        move = verify_move(state, technique, uid, roles, moves)
+        move = verify_move(state, technique, uid, roles, moves, guild_id=guild_id)
         power = move["damage"] + state["strength"]
         state["used"][technique] = state["used"].get(technique, 0) + 1
         state["ready"][technique] = state["turn"] + move.get("cooldown", 0) + 1

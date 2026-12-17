@@ -19,9 +19,32 @@ def role_ids(member):
     return {r.id for r in member.roles}
 
 
+def profile_roles(member):
+    """Usa os atributos de humano no teste sem exigir um cargo de classe da Night Vision."""
+    roles = role_ids(member)
+    if member.guild.id == config.TEST_GUILD_ID and roles.isdisjoint(config.CLASSES):
+        roles.add(config.HUMAN)
+    return roles
+
+
+def has_guild_permission(member, permission):
+    return member.guild.id == config.TEST_GUILD_ID or getattr(member.guild_permissions, permission)
+
+
+def guild_permission(permission):
+    async def predicate(ctx):
+        if ctx.guild is None:
+            raise commands.NoPrivateMessage()
+        if not has_guild_permission(ctx.author, permission):
+            raise commands.MissingPermissions([permission])
+        return True
+
+    return commands.check(predicate)
+
+
 def is_registrar(member):
     """Considera apenas os cargos do membro no servidor em que ele está interagindo."""
-    if member.guild_permissions.manage_nicknames:
+    if has_guild_permission(member, "manage_nicknames"):
         return True
     return config.TEST_REGISTRAR_ROLE_ID in role_ids(member)
 
@@ -55,7 +78,9 @@ def card(data, member):
 
 def guild_owner():
     async def predicate(ctx):
-        return ctx.guild is not None and ctx.author.id == ctx.guild.owner_id
+        return ctx.guild is not None and (
+            ctx.guild.id == config.TEST_GUILD_ID or ctx.author.id == ctx.guild.owner_id
+        )
 
     return commands.check(predicate)
 

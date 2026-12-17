@@ -102,6 +102,7 @@ class Batalhas(commands.Cog):
                             role_ids(member),
                             move,
                             moves=await db.moves() if action == "tecnica" else {},
+                            guild_id=guild,
                         )
                     elif action == "adicionar":
                         await self.add_member(db, state, values)
@@ -142,7 +143,7 @@ class Batalhas(commands.Cog):
         moves = []
         for name in moveset:
             try:
-                verify_move(state, name, member.id, roles, moveset)
+                verify_move(state, name, member.id, roles, moveset, guild_id=member.guild.id)
             except GameError:
                 continue
             moves.append(f"`{name}`")

@@ -1,6 +1,6 @@
 from discord.ext import commands
 
-from utils import embed, is_registrar
+from utils import embed, has_guild_permission, is_registrar
 
 
 class Ajuda(commands.Cog):
@@ -26,7 +26,6 @@ class Ajuda(commands.Cog):
             inline=False,
             value="`!tecnicas` • `-guia agua` • `-agua1` • `-soco` • `-lenda agua`\n`!luta oni1` • `!luta reset` • `-marca-agua`",
         )
-        perms = ctx.author.guild_permissions
         if is_registrar(ctx.author):
             result.add_field(
                 name="Registros",
@@ -38,9 +37,9 @@ class Ajuda(commands.Cog):
                 inline=False,
                 value="`-setar @membro vida + 10` • `!setinv @membro ts 2`\n`!addroll @membro resp +1` • `!setvip @membro rui`\n`!sethab @membro 6` • `!habusuarios` • `!pvp`",
             )
-        if perms.manage_messages:
+        if has_guild_permission(ctx.author, "manage_messages"):
             result.add_field(name="Vagas", value="`!sethabmax 6 15`")
-        if perms.mention_everyone:
+        if has_guild_permission(ctx.author, "mention_everyone"):
             result.add_field(name="Recomeçar", value="`!resetar @membro`")
         await ctx.send(embed=result)
 

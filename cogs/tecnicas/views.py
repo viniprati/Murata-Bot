@@ -87,7 +87,8 @@ class OrnamentView(OwnerView):
         self.add_item(button)
 
     async def activate(self, interaction):
-        check_access(self.entry, interaction.user.id, role_ids(interaction.user))
+        member = interaction.user
+        check_access(self.entry, member.id, role_ids(member), guild_id=member.guild.id)
         if self.is_finished():
             raise GameError("Este ornamento já foi ativado.")
         self.stop()
@@ -98,6 +99,6 @@ class OrnamentView(OwnerView):
 
 async def send_technique(ctx, name):
     entry = resolve_technique(name)
-    check_access(entry, ctx.author.id, role_ids(ctx.author))
+    check_access(entry, ctx.author.id, role_ids(ctx.author), guild_id=ctx.guild.id)
     view = OrnamentView(ctx.author.id, entry) if "button" in entry else None
     await ctx.send(technique_text(entry, ctx.author), view=view)

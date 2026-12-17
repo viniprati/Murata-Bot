@@ -63,7 +63,9 @@ Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz,
 
 ## Equipe do servidor
 
-O Murata reconhece como registrador quem tem **Gerenciar apelidos** ou o cargo de teste `1582944150746304602` (`TEST_REGISTRAR_ROLE_ID` em `config.py`). O bot verifica os cargos do membro no servidor atual a cada comando e interação de PVP. Para testar, atribua o cargo e confira a seção **Registradores** em `!ajuda`. Se usar `ALLOWED_GUILD_IDS`, inclua o ID do servidor de teste nessa lista.
+No **servidor de teste** `1442105700246491189` (`TEST_GUILD_ID`), qualquer membro pode usar todos os comandos, inclusive os administrativos. As confirmações de reset, os custos e os limites de uso continuam valendo. Sem cargo de classe, os ajustes da ficha usam os atributos de humano. O SQLite separa os dados dos jogadores pelo ID do servidor. Se usar `ALLOWED_GUILD_IDS`, inclua o servidor de teste nessa lista.
+
+Nos demais servidores, valem as permissões abaixo. O Murata reconhece como registrador quem tem **Gerenciar apelidos** ou o cargo `1582944150746304602` (`TEST_REGISTRAR_ROLE_ID` em `config.py`).
 
 | Permissão do usuário | Comandos |
 | --- | --- |
