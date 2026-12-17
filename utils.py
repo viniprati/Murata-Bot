@@ -19,6 +19,24 @@ def role_ids(member):
     return {r.id for r in member.roles}
 
 
+def is_registrar(member):
+    """Considera apenas os cargos do membro no servidor em que ele está interagindo."""
+    if member.guild_permissions.manage_nicknames:
+        return True
+    return config.TEST_REGISTRAR_ROLE_ID in role_ids(member)
+
+
+def registrar_only():
+    async def predicate(ctx):
+        if ctx.guild is None:
+            raise commands.NoPrivateMessage()
+        if not is_registrar(ctx.author):
+            raise commands.MissingPermissions(["manage_nicknames"])
+        return True
+
+    return commands.check(predicate)
+
+
 def embed(title, description="", color=config.COLOR):
     return discord.Embed(title=title, description=description, color=color).set_footer(
         text="🌙 Night Vision • Murata"

@@ -15,14 +15,14 @@ from game import (
     normalize,
     reset_player,
 )
-from utils import guild_owner, report, role_ids, update_role
+from utils import guild_owner, registrar_only, report, role_ids, update_role
 
 from .historico import audit_page, transactions_page
 
 
 class Administracao(commands.Cog):
     @commands.command(aliases=["addroll", "setinv"], usage="@membro campo [+/−] valor")
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def setar(self, ctx, membro: discord.Member, campo: str, *, valor: str):
         """Define ou ajusta atributos, rolls (addroll) e consumíveis (setinv)."""
         command = ctx.invoked_with.lower()
@@ -43,7 +43,7 @@ class Administracao(commands.Cog):
         await report(ctx, f"Alteração • {command}", f"{membro.mention}\n{summary}")
 
     @commands.command(ignore_extra=False)
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def setvip(self, ctx, membro: discord.Member, vip: str, acao: str = "add"):
         """Concede ou remove um VIP e seus benefícios."""
         vip = normalize(vip)
@@ -107,7 +107,7 @@ class Administracao(commands.Cog):
         )
 
     @commands.command(ignore_extra=False)
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def setfamilia(self, ctx, membro: discord.Member, familia: str, acao: str = "add"):
         """Registra uma família confirmada pela equipe. Use remove para desvincular."""
         if normalize(acao) not in ("add", "remove", "remover"):
@@ -122,7 +122,7 @@ class Administracao(commands.Cog):
         )
 
     @commands.command(aliases=["histórico"], ignore_extra=False)
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def historico(self, ctx, membro: discord.Member, campo: str = "", pagina: int = 1):
         """Alterações administrativas recebidas pelo jogador, com filtro opcional."""
         if campo.isdecimal():
@@ -133,7 +133,7 @@ class Administracao(commands.Cog):
         await ctx.send(embed=audit_page(entries, pagina))
 
     @commands.command(ignore_extra=False)
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def logs(self, ctx, registrador: discord.Member, pagina: int = 1):
         """Consulta as alterações feitas pelo registrador."""
         async with ctx.bot.db.session(ctx.guild.id) as db:
@@ -141,7 +141,7 @@ class Administracao(commands.Cog):
         await ctx.send(embed=audit_page(entries, pagina))
 
     @commands.command(aliases=["transações"], ignore_extra=False)
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def transacoes(self, ctx, membro: discord.Member, pagina: int = 1):
         """Lista entradas e saídas do inventário."""
         async with ctx.bot.db.session(ctx.guild.id) as db:

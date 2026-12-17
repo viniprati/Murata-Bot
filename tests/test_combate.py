@@ -102,8 +102,12 @@ def test_pvp():
     assert "3" not in s["fighters"]
 
 
-async def test_painel_e_modal(bot, member, invoke):
-    member.guild_permissions.manage_nicknames = True
+@pytest.mark.parametrize("via_cargo", [False, True])
+async def test_painel_e_modal(bot, member, invoke, via_cargo):
+    if via_cargo:
+        member.roles.append(SimpleNamespace(id=config.TEST_REGISTRAR_ROLE_ID))
+    else:
+        member.guild_permissions.manage_nicknames = True
     await invoke("!pvp 10")
     cog = bot.get_cog("Batalhas")
     i = SimpleNamespace(
@@ -117,7 +121,10 @@ async def test_painel_e_modal(bot, member, invoke):
     assert "Oni" in i.response.edit_message.call_args.kwargs["embed"].fields[0].value
     with pytest.raises(GameError, match="mudou"):
         await cog.handle(i, "pvp", "adicionar", values, modal.revision)
-    member.guild_permissions.manage_nicknames = False
+    if via_cargo:
+        member.roles.pop()
+    else:
+        member.guild_permissions.manage_nicknames = False
     with pytest.raises(GameError):
         await cog.handle(i, "pvp", "proximo")
 

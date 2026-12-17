@@ -16,6 +16,7 @@ ALLOWED_GUILD_IDS = frozenset(
 LOG_CHANNEL_ID = int(os.getenv("LOG_CHANNEL_ID", "1555696552822177862") or 0)
 PREFIXES = ("!", "-")
 COLOR = 0x204C81
+TEST_REGISTRAR_ROLE_ID = 1582944150746304602
 
 # IDs da Night Vision. Nos JSONs os IDs são strings para preservar a precisão.
 HUMAN = 1014636837555408986

@@ -1,6 +1,6 @@
 from discord.ext import commands
 
-from utils import embed
+from utils import embed, is_registrar
 
 
 class Ajuda(commands.Cog):
@@ -27,7 +27,7 @@ class Ajuda(commands.Cog):
             value="`!tecnicas` • `-guia agua` • `-agua1` • `-soco` • `-lenda agua`\n`!luta oni1` • `!luta reset` • `-marca-agua`",
         )
         perms = ctx.author.guild_permissions
-        if perms.manage_nicknames:
+        if is_registrar(ctx.author):
             result.add_field(
                 name="Registros",
                 inline=False,

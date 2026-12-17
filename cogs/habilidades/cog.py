@@ -4,7 +4,7 @@ import discord
 from discord.ext import commands
 
 from game import SKILLS, GameError, normalize, skill_id
-from utils import embed, guild_owner, report
+from utils import embed, guild_owner, registrar_only, report
 
 
 class Habilidades(commands.Cog):
@@ -23,7 +23,7 @@ class Habilidades(commands.Cog):
         await ctx.send(embed=embed("📚 Habilidades • uso por servidor", "\n".join(lines)))
 
     @commands.command(usage="[remove] @membro ID ou nome")
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def sethab(self, ctx, *, busca: str):
         """Atribui ou remove uma habilidade pelo ID, nome ou apelido."""
         targets = re.findall(r"<@!?\d+>|(?<!\S)\d{17,20}(?!\S)", busca)
@@ -65,7 +65,7 @@ class Habilidades(commands.Cog):
         await report(ctx, "Limites restaurados", "As habilidades dos membros foram preservadas.")
 
     @commands.command(aliases=["habmigrate", "migrarhab"])
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def habusuarios(self, ctx, pagina: int = 1):
         """Lista os membros com habilidades. O registro é automático."""
         async with ctx.bot.db.session(ctx.guild.id) as db:
@@ -79,7 +79,7 @@ class Habilidades(commands.Cog):
         )
 
     @commands.command()
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def registrarhab(self, ctx, membro: discord.Member):
         """Confere o registro automático de um membro."""
         async with ctx.bot.db.session(ctx.guild.id) as db:

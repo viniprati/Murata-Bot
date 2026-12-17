@@ -43,7 +43,7 @@ O bot ativa chaves estrangeiras e o modo WAL ao abrir o arquivo. Cada operação
 
 ## Comandos e registros
 
-Qualquer jogador pode consultar `!familias` e `!status`. Os comandos da tabela exigem **Gerenciar apelidos** e respondem no canal de uso. Para consultar o histórico da equipe, prefira um canal privado.
+Qualquer jogador pode consultar `!familias` e `!status`. Os comandos da tabela exigem [acesso de registrador](../README.md#equipe-do-servidor) e respondem no canal de uso. Para consultar o histórico da equipe, prefira um canal privado.
 
 | Comando | Resultado |
 | --- | --- |

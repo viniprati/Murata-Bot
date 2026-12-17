@@ -15,7 +15,7 @@ from cogs.batalhas.combat import (
     verify_move,
 )
 from game import GameError, normalize
-from utils import allowed, embed, role_ids
+from utils import allowed, embed, is_registrar, registrar_only, role_ids
 
 from .views import BUTTONS, FORMS, BattleView, PanelForm, fight_embed, pvp_embed
 
@@ -43,7 +43,7 @@ class Batalhas(commands.Cog):
         await self.open_panel(ctx, "luta", ctx.author.id, normalize(inimigo))
 
     @commands.command(ignore_extra=False)
-    @commands.has_guild_permissions(manage_nicknames=True)
+    @registrar_only()
     async def pvp(self, ctx, turnos: str = "0"):
         """Abre o painel de combate dos registradores neste canal."""
         await self.open_panel(ctx, "pvp", ctx.channel.id, normalize(turnos))
@@ -79,7 +79,7 @@ class Batalhas(commands.Cog):
     async def handle(self, interaction, kind, action, values=None, revision=None):
         guild = interaction.guild_id
         member = interaction.user
-        if not allowed(guild) or (kind == "pvp" and not member.guild_permissions.manage_nicknames):
+        if not allowed(guild) or (kind == "pvp" and not is_registrar(member)):
             raise GameError("Você não pode usar este painel.")
         owner = member.id if kind == "luta" else interaction.channel_id
         message = interaction.message.id

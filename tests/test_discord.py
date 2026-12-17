@@ -97,6 +97,43 @@ async def test_permissoes_e_comandos(invoke, bot, member):
         await invoke("!status")
 
 
+async def test_cargo_registrador_de_teste(invoke, bot, member):
+    target = member.mention
+    member.roles.append(SimpleNamespace(id=1582944150746304602))
+    assert not member.guild_permissions.manage_nicknames
+    help_message = await invoke("!ajuda")
+    fields = {f.name for f in help_message.call_args.kwargs["embed"].fields}
+    assert {"Registros", "Registradores"} <= fields
+    assert not {"Vagas", "Recomeçar"} & fields
+
+    await invoke(f"!setar {target} vida 120")
+    await invoke(f"-setinv {target} ts 1")
+    await invoke(f"!sethab {target} 6")
+    await invoke(f"!setfamilia {target} Kamado")
+    await invoke(f"!logs {target}")
+    await invoke(f"!historico {target} vida")
+    await invoke(f"!transacoes {target}")
+    await invoke(f"!registrarhab {target}")
+    await invoke("!habusuarios")
+    async with bot.db.session(1) as db:
+        assert (await db.player(member.id))["Vida"] == 120
+        assert await db.skills(member.id) == [6]
+        assert (await db.affiliations(member.id))["familias"] == ["Kamado"]
+
+    for command in ("!sethabmax 6 40", f"!resetar {target}", "!habsetup force", "!resetartudo 1"):
+        with pytest.raises(commands.CheckFailure):
+            await invoke(command)
+    member.guild.id = 2
+    with pytest.raises(commands.CheckFailure):
+        await invoke(f"!setar {target} vida 0")
+    member.guild.id = 1
+    member.roles.pop()
+    with pytest.raises(commands.MissingPermissions):
+        await invoke(f"!setar {target} vida 0")
+    help_message = await invoke("!ajuda")
+    assert "Registradores" not in {f.name for f in help_message.call_args.kwargs["embed"].fields}
+
+
 async def test_rollback_cargo_indisponivel(invoke, member, bot):
     member.guild.get_role = lambda role: None
     member.guild_permissions.manage_nicknames = True

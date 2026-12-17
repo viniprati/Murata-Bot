@@ -63,14 +63,16 @@ Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz,
 
 ## Equipe do servidor
 
+O Murata reconhece como registrador quem tem **Gerenciar apelidos** ou o cargo de teste `1582944150746304602` (`TEST_REGISTRAR_ROLE_ID` em `config.py`). O bot verifica os cargos do membro no servidor atual a cada comando e interação de PVP. Para testar, atribua o cargo e confira a seção **Registradores** em `!ajuda`. Se usar `ALLOWED_GUILD_IDS`, inclua o ID do servidor de teste nessa lista.
+
 | Permissão do usuário | Comandos |
 | --- | --- |
-| Gerenciar apelidos | `-setar @membro vida 250`, `-setar @membro all + 10`, `!addroll @membro resp +3`, `!setinv @membro ts 2` |
-| Gerenciar apelidos | `!setvip @membro akaza`, `!setvip @membro rui remove` |
-| Gerenciar apelidos | `!setfamilia @membro Kamado`, `!setfamilia @membro Kamado remove` |
-| Gerenciar apelidos | `!historico @membro vida`, `!transacoes @membro`, `!logs @registrador` |
-| Gerenciar apelidos | `!sethab @membro 6`, `!sethab remove mundo transparente @membro`, `!habusuarios 1`, `!registrarhab @membro` |
-| Gerenciar apelidos | `!pvp 10`, `!pvp retomar`, `!pvp reset` |
+| Registrador | `-setar @membro vida 250`, `-setar @membro all + 10`, `!addroll @membro resp +3`, `!setinv @membro ts 2` |
+| Registrador | `!setvip @membro akaza`, `!setvip @membro rui remove` |
+| Registrador | `!setfamilia @membro Kamado`, `!setfamilia @membro Kamado remove` |
+| Registrador | `!historico @membro vida`, `!transacoes @membro`, `!logs @registrador` |
+| Registrador | `!sethab @membro 6`, `!sethab remove mundo transparente @membro`, `!habusuarios 1`, `!registrarhab @membro` |
+| Registrador | `!pvp 10`, `!pvp retomar`, `!pvp reset` |
 | Gerenciar mensagens | `!sethabmax 6 15` |
 | Mencionar todos | `!resetar @membro` |
 | Dono do servidor | `!habsetup` e `!resetartudo` exibem o procedimento de confirmação |
