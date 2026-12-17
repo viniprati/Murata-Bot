@@ -33,6 +33,17 @@ Para iniciar com o ambiente virtual ativo, execute `python main.py`. O banco é 
 
 **Primeiro teste no Discord** — envie `!ajuda`, abra `-status` e clique em **Itens**. Depois consulte `!guia agua`. Os prefixos `!` e `-` funcionam nos mesmos comandos e não requerem sincronização de comandos de barra.
 
+## Hospedagem na Discloud
+
+O [discloud.config](discloud.config) usa `main.py`, tipo `bot`, [Python 3.13](https://docs.discloud.com/configurations/discloud.config/versions) e 2 GB de RAM (`RAM=2000`).
+
+1. Instale as dependências e preencha o [arquivo .env](https://docs.discloud.com/faq/general-questions/.env-file) conforme o início rápido. Se quiser limitar o Murata à Night Vision, preencha `ALLOWED_GUILD_IDS`. Mantenha `DATABASE_PATH=local/murata.sqlite3`.
+2. Para o **primeiro envio**, execute `python -m scripts.empacotar_discloud --com-env` na raiz. Isso gera `dist/Murata-Discloud-privado.zip` com o token. Envie esse arquivo somente ao [painel da Discloud](https://discloud.com/dashboard/app/create), em **Upload ZIP**. Apague a cópia privada do ZIP após o envio e mantenha o seu `.env` local protegido.
+3. Pare qualquer outra instância do mesmo bot antes de iniciar a hospedada. Confira as mensagens `SQLite pronto` e `Murata conectado como` nos logs. Teste `!ajuda` e `!status` no Discord. Se o login falhar, confira o token e os dois intents indicados no início rápido.
+4. Para **atualizar** o código, execute `python -m scripts.empacotar_discloud` sem opções. Envie `dist/Murata-Discloud.zip` como [commit da aplicação existente](https://docs.discloud.com/faq/general-questions/how-to-commit). Esse ZIP omite o `.env` e a pasta `local/`, preservando os arquivos remotos nesses caminhos. O [arquivo .discloudignore](.discloudignore) também exclui esses dados em clientes que o utilizam.
+
+Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz, além dos módulos, catálogos e migrações. O primeiro envio cria um banco vazio se ainda não houver um. Para levar fichas existentes, transfira uma cópia consistente do banco separadamente, com o bot parado. Faça backup antes de remover, recriar ou atualizar a aplicação.
+
 ## Comandos
 
 | Objetivo | Exemplos |

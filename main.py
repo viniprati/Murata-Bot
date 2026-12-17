@@ -44,6 +44,7 @@ class Murata(commands.Bot):
                 continue
             if entry.suffix == ".py" or (entry / "__init__.py").is_file():
                 await self.load_extension(f"cogs.{entry.stem}")
+        logger.info("SQLite pronto. %d módulos carregados.", len(self.extensions))
 
     async def close(self):
         try:
@@ -83,5 +84,5 @@ class Murata(commands.Bot):
 
 if __name__ == "__main__":
     if not config.DISCORD_TOKEN:
-        raise SystemExit("Defina DISCORD_TOKEN no arquivo .env antes de iniciar o Murata.")
-    Murata().run(config.DISCORD_TOKEN)
+        raise SystemExit("Defina DISCORD_TOKEN no ambiente ou no .env ao lado de main.py.")
+    Murata().run(config.DISCORD_TOKEN, root_logger=True)
