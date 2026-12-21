@@ -56,13 +56,21 @@ Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz,
 | Consultar rolls | `!rolls-iniciais`, `!ultimo-roll` |
 | Sortear | `!prodigio`, `!sentido`, `!familia-humano`, `!familia-oni`, `!resp`, `!demon`, `!marca`, `!marechi` |
 | Doar ou usar | `!doar resp @membro 1`, `!doar ts @membro all`, `!usar statusextra 10`, `!usar slotfam` |
-| Consultar habilidades | `!hablist` mostra os 31 IDs e as vagas disponíveis |
+| Consultar habilidades | `!hablist`, `!hablist humano`, `!hablist oni`, `!hablist neutra` |
 | Consultar famílias disponíveis | `!familias` |
 | Explorar o RPG | `!tecnicas`, `!tecnicas agua`, `-guia agua`, `-guia akaza`, `-lenda vento` |
 | Executar ações | `-agua1`, `-agua 1`, `-soco`, `-desvio2`, `-marca-agua`, `-akaza10` |
 | Lutar em missão | `!luta oni1`, `!luta retomar`, `!luta reset` |
 
 `!marca` consome um roll. `-marca agua` e `-marca-agua` mostram a técnica da marca. Antes de sortear, doar ou usar um item, o Murata verifica se pode enviar mensagens e incorporar links no canal. Se o Discord falhar depois de salvar um sorteio, consulte `!ultimo-roll` antes de tentar de novo. Um registrador continua responsável por aplicar os cargos e os atributos.
+
+### Catálogos interativos
+
+Os catálogos atualizam a mesma mensagem. Só quem abriu o painel pode trocar as abas. Clique de novo na aba selecionada para atualizar os dados. Após cinco minutos sem interação, execute o comando novamente.
+
+- `!hablist` abre os botões **Humano**, **Oni** e **Neutra**. Cada aba separa habilidades comuns e extras. Ao lado do ID e do nome, a fração mostra vagas ocupadas e limite. 🟢 indica duas ou mais vagas, 🟡 a última, 🔴 nenhuma e ♾️ uma habilidade sem limite. Quando há cotas, confira a linha do seu grupo. A cor considera o total do servidor e as cotas disponíveis. Registros sem classificação aparecem em **Sem grupo**.
+- `!maestrias [@membro]` separa as escolas de **Caçadores** e **Onis**. A aba **Progresso** mostra apenas as maestrias registradas para o personagem consultado.
+- `!equipamentos` abre **Todos**. Use **Meus itens** e **Equipado** para conferir o inventário e o destaque da ficha. Os atalhos `!equipamentos meus` e `!equipamentos equipado` abrem essas abas diretamente.
 
 ### Ficha e equipamentos
 
