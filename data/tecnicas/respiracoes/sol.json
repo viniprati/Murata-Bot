@@ -127,6 +127,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Jū San no kata](https://static.wikia.nocookie.net/kimetsu-no-yaiba/images/b/b3/Sun_Breathing_-_Thirteenth_Form.png/revision/latest?cb=20211104015406)\" — Respiração do Sol, 13ª Forma.\nㅤ\n➤ [📖] - O usuário continuamente usa todas as doze formas da Respiração do Sol em repetitiva sucessão para aumentar a precisão e agilidade de seus movimentos e ataques. Esta forma foi criada apenas com o propósito de matar o Rei dos Demônios, já que a repetição de todas as doze formas miram para destruir todos os doze órgãos vitais do Kibutsuji (sete corações e cinco cérebros) que se movem livremente dentro do corpo dele.\nㅤ\n➤ [💔] - Adversário perde todo seu HP.\n➤ [⭐] - Ao usar de qualquer reação defensiva ou evasiva a este golpe, o adversário perderá metade de seu HP atual.\n➤ [📉] - Ao utilizar esta forma, o usuário não poderá usar outras formas da Respiração do Sol por 2 turnos e perderá 1 usável em cada forma desta respiração.\n➤ [💨] - Usuário gastou 1.500.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 1 vez a cada 72 horas.\nㅤ\n➤ [☀️] - Técnica exclusiva do Filho do Sol.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1115082204888956939",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     }
   }

@@ -38,6 +38,30 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Numa batalha, o usuário acaba por invocar seu verdadeiro potencial!\nㅤ\n➤ [❤️] - Usuário ganhou +90.000 de HP.\n➤ [⚡️] - Usuário ganhou +300.000 de velocidade.\n➤ [👁️] - Usuário desviará automaticamente de todos os ataques durante 2 turnos.\n➤ [💪] - A partir do uso deste modo, o usuário causará +10.000 de dano em todas as formas da Respiração do Trovão.\n➤ [💢] - Adversário não poderá desviar do próximo ataque da Respiração do Trovão.\n➤ [💨] - Usuário gastou 100.000 de fôlego para usar deste modo.\n➤ [📌] - Usável apenas 1 vez em batalha. Não pode ser desativado.\nㅤ\n➤ [⛈️] - Modo exclusivo da família [Agatsuma.](https://tenor.com/view/zenitsu-zenitsu-agatsuma-demon-slayer-kimetsu-no-yaiba-gif-14668491)\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014644686134181898",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        },
+        {
+          "roles": [
+            "1014723187231170641",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "agatsuma2": {
@@ -45,6 +69,19 @@
         {
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - O usuário em batalha entra em um modo de foco absoluto, onde sua hesitação dá lugar a seu verdadeiro potencial!\nㅤ\n➤ [❤️] - Usuário ganhou +120.000 de HP.\n➤ [⚡️] - Usuário ganhou +500.000 de velocidade.\n➤ [👁️] - Usuário ganhará 2 esquivas que desviam até mesmo de ataques indesviáveis.\n➤ [💪] - A partir do uso deste modo, o usuário causará +10.000 de dano em todas as formas da Respiração do Trovão.\n➤ [💢] - Adversário não poderá desviar ou defender o próximo ataque da Respiração do Trovão.\n➤ [💨] - Usuário gastou 100.000 de fôlego para usar deste modo.\n➤ [📌] - Usável apenas 1 vez em batalha. Não pode ser desativado.\nㅤ\n➤ [⛈️] - Modo exclusivo do [Hashira do Trovão.](https://imgur.com/a/TJraTSl)\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1115067674108624976",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     },
@@ -165,6 +202,19 @@
         {
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usuário ao sentir um grande ódio de seu oponente desperta uma [sede de sangue](https://tenor.com/view/demon-slayer-demon-slayer-s2-demon-slayer-season-2-kimetsu-no-yaiba-kimetsu-no-yaiba-season-2-gif-13569020584904114606) inabalável!\nㅤ\n➤ [😠] - Usuário de forma impensável irá tentar abrir uma brecha contra seu adversário, ambos devem usar um roll 10, o maior roll poderá acertar um ataque sem permitir reação. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [💪] - Usuário causará +20.000 de dano em todos os seus ataques.\n➤ [❌] - Usuário se torna capaz de defender ataques de até 100.000 de dano com \"-defesa-oni3\".\n➤ [📍] - A partir do uso válido deste comando, o usuário não poderá mais fugir da batalha e seu adversário precisará esperar 5 turnos antes de tentar fugir novamente.\n➤ [📌] - Usável apenas 1 vez por batalha e apenas aos 30% de HP ou abaixo. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014637213771902986",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     },

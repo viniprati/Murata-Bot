@@ -14,6 +14,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Enviou a grande estátua de Boddhisattva para [prender](https://media.discordapp.net/attachments/1035311837899661372/1197554554129088602/buddha3.jpg?ex=66a11597&is=669fc417&hm=8c76627ef5db71714acffe6690851a7eb2afcf588856e327d31636a09e6a0d74&format=webp&width=876&height=473&) seu adversário. — Criocinese.\nㅤ\n➤ [📖] - A grande estátua de Boddhisattva tenta prender seu adversário com as mãos.\nㅤ\n➤ [❤️] - Adversário não perde HP.\n➤ [⛓️] - Adversário ficará imobilizado por 1 turno, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário não gastou energia no uso da técnica.\n➤ [💢] - Se usado após a estátua executar um golpe no turno anterior, esta técnica se torna impossível de defender.\n➤ [📌] - Sem limite para uso, mas é usável apenas enquanto o comando \"-doma9\" estiver ativo.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014651149183357020",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "clones": {
@@ -33,6 +46,19 @@
         {
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kaminari no Rōgoku](https://cdn.discordapp.com/attachments/1358183404390187099/1566974334348562513/hantengu-power-up-ft5fi8iyxigzfn58.gif?ex=6aea7e12&is=6ae92c92&hm=f6e3f30b20369ebd9f711c2803d9eb5014739fdfdd4945c375cddb5266990964&)\" — Geração de Eletricidade.\nㅤ\n➤ [📖] - Um dos clones do usuário usa sua Khakkhara para gerar eletricidade poderosa o bastante para atordoar o adversário.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP.\n➤ [⛓️] - Adversário ficará imobilizado por 1 turno, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [🌀] - Usuário não gastou energia no uso da técnica.\n➤ [⭕] - Acerta até 2 adversários em batalha.\n➤ [📌] - Sem limite para uso, mas é usável apenas enquanto o comando \"-hantengu1\" estiver ativo. Apenas um clone pode atacar por turno.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014649625707298847",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     },
@@ -58,6 +84,30 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Tentou prender seu adversário com um dragão!\nㅤ\n➤ [📖] - Zohakuten cria múltiplos [dragões de madeira](https://tenor.com/view/zohakuten-kimetsu-no-yaiba-demon-slayer-upper-moon-4-upper-rank-four-gif-11556956447177457277) menores a partir de um de seus principais, como forma de estender o alcance de seu ataque rapidamente afim de desferir um golpe surpresa.\nㅤ\n➤ [❤️] - O dragão possui 350.000 de HP. Venenos ou efeitos de sangramento não funcionarão contra ele.\n➤ [💔] - Caso o adversário seja atingido e não destrua o dragão em 4 turnos, ele será devorado, perdendo todo seu HP.\n➤ [‼️] - Contra dois adversários, o aliado de seu oponente pode ajudá-lo a destruir o dragão, perdendo seu turno de ataque no processo.\n➤ [🌀] - Usuário gastou 120.000 de energia no uso da técnica.\n➤ [📌] - Usável enquanto Zohakuten estiver vivo, mas deve-se esperar 3 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014649625707298847",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        },
+        {
+          "roles": [
+            "1115076403273146368",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "sentido-apurado": {
@@ -81,6 +131,19 @@
         {
           "weight": 4,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Tentou despertar sua sede de sangue e [obteve sucesso!](https://tenor.com/view/akaza-side-eye-akaza-season-3-gif-5082340556556815375)\nㅤ\n➤ [😈] - O comando \"-sede-de-sangue\" torna-se disponível após este.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014637213771902986",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     },

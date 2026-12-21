@@ -15,6 +15,7 @@ def category_key(name):
 
 
 GUIDES = load_data("guias")
+PARTIAL_BREATHS = load_data("respiracoes_parciais")
 ORNAMENTS = load_data("ornamentos")
 TECHNIQUES = {}
 CATEGORIES = {}
@@ -47,6 +48,7 @@ ALIASES = {
     "ru1": "rui1",
     "arma-sombria1": "arma-sombra",
     "arma-sombria2": "arma-sombra2",
+    **{k.replace("hantengu", "hatengu"): k for k in CATEGORIES["hantengu"]},
     **{k.replace("gyutaro", "gyotaro"): k for k in CATEGORIES["gyutaro"]},
     **{k.replace("-raro", "-rara"): k for k in CATEGORIES["sorteios"] if k.endswith("-raro")},
     **{k.replace("chama", "chamas"): k for k in CATEGORIES["chama"]},
