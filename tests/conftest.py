@@ -30,7 +30,12 @@ async def bot(tmp_path, monkeypatch):
 
 @pytest.fixture
 def member():
-    guild = SimpleNamespace(id=1, owner_id=100, get_channel=lambda k: None)
+    guild = SimpleNamespace(
+        id=1,
+        owner_id=100,
+        get_channel=lambda k: None,
+        me=SimpleNamespace(guild_permissions=discord.Permissions.all()),
+    )
     user = Mock(
         spec=discord.Member,
         id=123456789012345678,
@@ -54,7 +59,12 @@ def invoke(bot, member):
             author=author or member,
             content=content,
             guild=member.guild,
-            channel=SimpleNamespace(id=8, mention="<#8>"),
+            channel=SimpleNamespace(
+                id=8,
+                mention="<#8>",
+                type=discord.ChannelType.text,
+                permissions_for=lambda who: who.guild_permissions,
+            ),
             _state=bot._connection,
             mentions=[member],
             attachments=[],
