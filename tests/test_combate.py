@@ -308,3 +308,18 @@ async def test_pvp_recusa_id_invalido(bot, name):
             await bot.get_cog("Batalhas").add_member(
                 db, {"fighters": {}}, {"name": name, "maximum": "100", "hp": ""}
             )
+
+
+def test_gastar_o_ultimo_recurso_na_missao():
+    human = start_fight(PLAYER | {"Fôlego": 10}, {config.HUMAN}, "oni8")
+    take_turn(human, "tecnica", 10, {config.HUMAN}, "soco", dice=(9, 1, 1))
+    assert human["pool"] == 0 and "Desmaio" in human["end"]
+    oni = start_fight(PLAYER | {"Energia": 10}, {config.ONI}, "oni8")
+    take_turn(oni, "tecnica", 10, {config.ONI}, "soco", dice=(9, 1, 1))
+    assert oni["pool"] == 0 and not oni["end"]
+    with pytest.raises(GameError, match="Descansar"):
+        take_turn(oni, "atacar", 10, {config.ONI})
+    take_turn(oni, "recuperar", 10, {config.ONI}, dice=(9, 1, 1))
+    assert oni["pool"] == 10 and oni["turn"] == 3
+    take_turn(oni, "atacar", 10, {config.ONI}, dice=(9, 1, 1))
+    assert oni["turn"] == 4

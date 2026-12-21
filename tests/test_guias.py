@@ -53,3 +53,18 @@ async def test_variantes_e_artes_demoniacas(invoke, member):
         assert a.to_dict() == b.to_dict()
     result = (await invoke("-guia akaza")).call_args.kwargs["embed"]
     assert result.to_dict() == card(GUIDES["akaza"], member).to_dict()
+
+
+async def test_consulta_das_respiracoes_sem_efeitos_publicados(invoke, member):
+    from types import SimpleNamespace
+
+    for key, role, last in [
+        ("nevoa-negra", 1542320487781236817, 7),
+        ("chama-negra", 1542320541476593674, 9),
+    ]:
+        member.roles.append(SimpleNamespace(id=role))
+        card = (await invoke(f"!guia {key}")).call_args.kwargs["embed"]
+        assert f"<@&{role}>" in card.description and f"!{key}{last}" in card.description
+        assert "ainda não executa" in card.description
+        status = (await invoke("!status")).call_args.kwargs["embed"]
+        assert any(key.replace("-", " ").title() in f.value for f in status.fields)
