@@ -48,12 +48,15 @@ Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz,
 
 | Objetivo | Exemplos |
 | --- | --- |
+| Cadastrar ou editar seu personagem | `!criarficha`, `!editarficha` |
+| Ver e destacar equipamentos | `!equipamentos`, `!itens`, `!equipar obanai`, `!desequipar` |
+| Consultar maestrias | `!maestrias [@membro]`, `!maestria água`, `!maestria lua-superior`, `!maestria lua-hashira` |
 | Consultar jogador | `-status`, `-status @membro`, `!inv`, `!habilidades`, `!top` |
 | Trocar imagem da classe | `!imagemstatus https://exemplo.com/imagem.gif` ou anexe uma imagem à mensagem |
 | Consultar rolls | `!rolls-iniciais`, `!ultimo-roll` |
 | Sortear | `!prodigio`, `!sentido`, `!familia-humano`, `!familia-oni`, `!resp`, `!demon`, `!marca`, `!marechi` |
 | Doar ou usar | `!doar resp @membro 1`, `!doar ts @membro all`, `!usar statusextra 10`, `!usar slotfam` |
-| Consultar habilidades | `!hablist` mostra os 30 IDs e as vagas disponíveis |
+| Consultar habilidades | `!hablist` mostra os 31 IDs e as vagas disponíveis |
 | Consultar famílias disponíveis | `!familias` |
 | Explorar o RPG | `!tecnicas`, `!tecnicas agua`, `-guia agua`, `-guia akaza`, `-lenda vento` |
 | Executar ações | `-agua1`, `-agua 1`, `-soco`, `-desvio2`, `-marca-agua`, `-akaza10` |
@@ -61,7 +64,13 @@ Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz,
 
 `!marca` consome um roll. `-marca agua` e `-marca-agua` mostram a técnica da marca. Antes de sortear, doar ou usar um item, o Murata verifica se pode enviar mensagens e incorporar links no canal. Se o Discord falhar depois de salvar um sorteio, consulte `!ultimo-roll` antes de tentar de novo. Um registrador continua responsável por aplicar os cargos e os atributos.
 
-Se o membro tiver vários cargos de classe, `!imagemstatus` altera a imagem da classe exibida em `!status`. Humano e Aluno compartilham a mesma imagem.
+### Ficha e equipamentos
+
+Em `!criarficha`, clique em **Preencher ficha**, informe o nome e confira a prévia privada. Idade, gênero, história e imagem são opcionais. Ao confirmar, os dados ficam públicos em `!status`. Se o bot já registrou rolls ou atributos, o cadastro mantém o progresso. Use `!editarficha` para mudar os dados pessoais do personagem. As abas **Status**, **Habilidades** e **Itens** atualizam a mesma mensagem.
+
+O status separa **Estilo de luta** de **Equipamentos**. Um jogador pode destacar um item que possui. O destaque é visual. O limite usual é um estilo ativo, ou dois para o Hashira do Som. O painel avisa se os cargos ultrapassam o limite. O bot registra o leque e as foices quando observa os respectivos cargos. O oni conserva esses itens e o uso das técnicas ao trocar de estilo. A equipe pode registrar a espada de Obanai sem depender da respiração ou do posto.
+
+A imagem da classe tem prioridade sobre a imagem padrão do cadastro. Se o membro tiver vários cargos de classe, `!imagemstatus` altera a imagem da classe exibida em `!status`. Humano e Aluno compartilham a mesma imagem.
 
 ## Equipe do servidor
 
@@ -76,10 +85,17 @@ Nos demais servidores, valem as permissões abaixo. O Murata reconhece como regi
 | Registrador | `!setfamilia @membro Kamado`, `!setfamilia @membro Kamado remove` |
 | Registrador | `!historico @membro vida`, `!transacoes @membro`, `!logs @registrador` |
 | Registrador | `!sethab @membro 6`, `!sethab remove mundo transparente @membro`, `!habusuarios 1`, `!registrarhab @membro` |
+| Registrador | `!resethab @membro [grupo]` |
+| Registrador | `!setitem @membro obanai`, `!removeitem @membro obanai` |
+| Registrador | `!setmaestria @membro água 2`, `!setmaestria @membro água remove` |
 | Registrador | `!pvp 10`, `!pvp retomar`, `!pvp reset` |
 | Gerenciar mensagens | `!sethabmax 6 15` |
 | Mencionar todos | `!resetar @membro` |
 | Dono do servidor | `!habsetup` e `!resetartudo` exibem o procedimento de confirmação |
+
+O grupo de `!resethab` aceita `comuns`, `extras` ou `todas` (padrão). O registrador confere a seleção e confirma em até 90 segundos. Se a lista mudar, será preciso emitir o comando de novo. A remoção libera as vagas dos registros removidos e preserva atributos, rolls, equipamentos, maestrias e benefícios automáticos do posto. O histórico administrativo guarda cada remoção.
+
+A equipe valida os treinos, o posto, o nível, os atributos e a vitória sobre a lenda antes de registrar o nível da maestria. `!maestrias` lista as 26 escolas e `!maestria escola` explica os aprimoramentos. Cada técnica de texto apresenta os efeitos pertinentes na mesma mensagem. Consulte [o que a missão calcula](docs/migracao.md#batalhas) antes de aplicar modificadores manualmente.
 
 Para ajustes, `10` define o valor, `+10` soma e `- 10` subtrai. Vida, Velocidade, Fôlego, Energia e Status Extra são registrados em milhares. Para 250.000 de vida, use `250`. O ajuste `all` em `-setar` depende do cargo de classe.
 
