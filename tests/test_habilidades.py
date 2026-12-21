@@ -160,9 +160,9 @@ async def test_cota_inclui_titulares_antigos_disponiveis_no_servidor(bot, invoke
     member.guild.get_member = cached
     with pytest.raises(commands.CommandInvokeError, match="grupo"):
         await invoke(f"!sethab {member.mention} 25")
-    card = (await invoke("!hablist")).call_args.kwargs["embed"]
+    card = (await invoke("!hablist neutra")).call_args.kwargs["embed"]
     assert (
         len(card.description) < 4096
         and "∞" in card.description
-        and "humanos 3, onis 3" in card.description
+        and "Humanos **3/3** · Onis **0/3**" in card.description
     )

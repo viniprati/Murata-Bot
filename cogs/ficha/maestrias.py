@@ -2,22 +2,6 @@ from maestrias import MASTERIES, active_level
 from utils import embed, role_ids
 
 
-def mastery_list(member, levels):
-    result = embed(
-        f"Maestrias • {member.display_name}",
-        "Use `!maestria água` para conhecer os aprimoramentos. A fração indica o progresso registrado.\n"
-        "O treino exige nível 35, atributos máximos, vitória contra a lenda e 4 h por dia, um dia por aprimoramento.",
-    )
-    for group in ("Caçadores", "Onis"):
-        lines = [
-            f"`{key}` · {school['name']} · **{levels.get(key, 0)}/{len(school['upgrades'])}**"
-            for key, school in MASTERIES.items()
-            if school["group"] == group
-        ]
-        result.add_field(name=group, value="\n".join(lines), inline=False)
-    return result
-
-
 def mastery_card(member, key, level):
     school = MASTERIES[key]
     active = active_level(key, level, role_ids(member), member.guild.id)

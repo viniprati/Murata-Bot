@@ -8,7 +8,8 @@ from maestrias import MASTERIES, mastery_id
 from utils import allowed, embed, profile_roles, registrar_only, report, require_embed, role_ids
 
 from .cadastro import Registration
-from .maestrias import mastery_card, mastery_list
+from .catalogos import EquipmentCatalog, MasteryCatalog
+from .maestrias import mastery_card
 from .views import ProfileView
 
 
@@ -49,22 +50,18 @@ class Ficha(commands.Cog):
     @commands.command(ignore_extra=False)
     async def maestrias(self, ctx, membro: discord.Member = None):
         """Mostra o catálogo e o progresso registrado."""
-        member = membro or ctx.author
-        async with self.bot.db.session(ctx.guild.id) as db:
-            levels = await db.masteries(member.id)
-        await ctx.send(embed=mastery_list(member, levels))
+        await MasteryCatalog(ctx, membro or ctx.author).send(ctx)
 
     @commands.command()
     async def maestria(self, ctx, *, escola: str = ""):
         """Consulta os requisitos e os efeitos de uma maestria."""
+        if not escola:
+            await MasteryCatalog(ctx, ctx.author).send(ctx)
+            return
+        key = mastery_id(escola)
         async with self.bot.db.session(ctx.guild.id) as db:
             levels = await db.masteries(ctx.author.id)
-        if escola:
-            key = mastery_id(escola)
-            result = mastery_card(ctx.author, key, levels.get(key, 0))
-        else:
-            result = mastery_list(ctx.author, levels)
-        await ctx.send(embed=result)
+        await ctx.send(embed=mastery_card(ctx.author, key, levels.get(key, 0)))
 
     @commands.command()
     @registrar_only()
@@ -87,17 +84,13 @@ class Ficha(commands.Cog):
             f"{membro.mention} · {MASTERIES[key]['name']} · nível {level}",
         )
 
-    @commands.command()
-    async def equipamentos(self, ctx):
-        """Lista equipamentos disponíveis e seus códigos."""
-        lines = [f"`{key}` · {item['name']}" for key, item in EQUIPMENT.items()]
-        await ctx.send(
-            embed=embed(
-                "⚔️ Equipamentos",
-                "\n".join(lines)
-                + "\n\nConfira `!itens` e use `!equipar código` para destacar um item.",
-            )
-        )
+    @commands.command(ignore_extra=False)
+    async def equipamentos(self, ctx, categoria: str = "todos"):
+        """Mostra o catálogo, o inventário de equipamentos e o item em destaque."""
+        key = normalize(categoria)
+        if key not in EquipmentCatalog.tabs:
+            raise GameError("Escolha `todos`, `meus` ou `equipado`.")
+        await EquipmentCatalog(ctx).send(ctx, key)
 
     @commands.command(aliases=["removeitem"])
     @registrar_only()

@@ -4,20 +4,11 @@ import discord
 from discord.ext import commands
 
 import config
-from database.repositories.habilidades import QUOTAS, SUPERIOR_ONE
+from database.repositories.habilidades import QUOTAS
 from game import SKILLS, GameError, normalize, skill_id
 from utils import embed, guild_owner, guild_permission, registrar_only, report, role_ids
 
-from .views import ResetSkills
-
-
-async def refresh_groups(db, guild):
-    ids = set(await db.grouped_users())
-    if hasattr(guild, "get_role") and (role := guild.get_role(SUPERIOR_ONE)):
-        ids.update(member.id for member in role.members if not member.bot)
-    for uid in ids:
-        if member := guild.get_member(uid):
-            await db.sync_skill_group(uid, role_ids(member))
+from .views import ResetSkills, SkillCatalog, refresh_groups
 
 
 class Habilidades(commands.Cog):
@@ -39,25 +30,23 @@ class Habilidades(commands.Cog):
             view=ResetSkills(ctx, membro, scope, snapshot),
         )
 
-    @commands.command()
-    async def hablist(self, ctx):
-        """Lista IDs e vagas de todas as habilidades."""
-        async with ctx.bot.db.session(ctx.guild.id) as db:
-            await refresh_groups(db, ctx.guild)
-            counts = await db.counts()
-        lines = []
-        for i, skill in SKILLS.items():
-            used, maximum = counts[i]
-            extra = " • extra" if skill["extra"] else ""
-            if i in QUOTAS:
-                a, b = QUOTAS[i]
-                extra += (
-                    f" · humanos {a}, onis {b}" if i in (8, 25) else f" · comuns {a}, quebra {b}"
-                )
-            lines.append(
-                f"`{i:02d}` {skill['emoji']} {skill['name']} • {skill['group']}{extra} · **{used}/{maximum if maximum is not None else '∞'}**"
+    @commands.command(ignore_extra=False)
+    async def hablist(self, ctx, categoria: str = ""):
+        """Consulta as vagas de habilidades por categoria."""
+        key = normalize(categoria)
+        key = {
+            "humana": "humano",
+            "humanas": "humano",
+            "humanos": "humano",
+            "onis": "oni",
+            "neutras": "neutra",
+            "neutro": "neutra",
+        }.get(key, key)
+        if key and key not in SkillCatalog.tabs:
+            raise GameError(
+                f"Use `{ctx.prefix}hablist humano`, `{ctx.prefix}hablist oni` ou `{ctx.prefix}hablist neutra`."
             )
-        await ctx.send(embed=embed("📚 Habilidades • uso por servidor", "\n".join(lines)))
+        await SkillCatalog(ctx).send(ctx, key or None)
 
     @commands.command(usage="[remove] @membro ID ou nome")
     @registrar_only()

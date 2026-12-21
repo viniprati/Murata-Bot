@@ -181,3 +181,9 @@ async def test_vip_e_slot_sem_cargos_do_servidor_oficial(bot, tester, invoke):
         assert (await db.player(tester.id))["StatusExtra"] == 0
     tester.add_roles.assert_not_called()
     tester.remove_roles.assert_not_called()
+
+
+async def test_hablist_conta_neutras_sem_cargo_no_servidor_teste(tester, invoke):
+    await invoke(f"!sethab {tester.mention} 8")
+    card = (await invoke("!hablist neutra")).call_args.kwargs["embed"]
+    assert "Humanos **1/7** · Onis **0/7**" in card.description
