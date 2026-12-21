@@ -1,10 +1,13 @@
+import asyncio
 import re
 from types import SimpleNamespace
 from unittest.mock import AsyncMock
 
+import discord
 import pytest
 from discord.ext import commands
 
+import config
 from cogs.inventario.cog import TABLES
 from cogs.tecnicas.catalog import GUIDES, ORNAMENTS, TECHNIQUES, check_access, technique_text
 from cogs.tecnicas.views import OrnamentView
@@ -81,6 +84,37 @@ async def test_marca_consume_roll_sem_exibir_saldo(invoke, bot, member):
         assert (await db.player(member.id))["MarcaRoll"] == 0
     resp = (await invoke("!resp")).call_args.kwargs["embed"]
     assert any(field.name == "Rolls restantes" for field in resp.fields)
+
+
+async def test_sem_permissao_para_exibir_resultado_nao_gasta_saldo(invoke, bot, member):
+    async with bot.db.session(1) as db:
+        await db.save(member.id, {"Timeskip": 2})
+    member.guild.me.guild_permissions.embed_links = False
+    for cmd in ("!resp", "!usar ts", "!marca"):
+        with pytest.raises(commands.CommandInvokeError, match="Incorporar links"):
+            await invoke(cmd)
+    member.roles.append(SimpleNamespace(id=1014642555020906516))
+    await invoke("-marca agua")
+    async with bot.db.session(1) as db:
+        player = await db.player(member.id)
+        assert (player["RespRoll"], player["MarcaRoll"], player["Timeskip"]) == (3, 1, 2)
+        assert "UltimoRoll" not in player
+
+
+async def test_primeira_variacao_com_e_sem_numero(invoke):
+    for command in ("-soco", "-soco 1", "-soco1", "!tecnica soco 1"):
+        sent = await invoke(command)
+        assert "20.000" in sent.call_args.args[0]
+
+
+async def test_tecnicas_numeradas_com_espaco(invoke, member):
+    for command in ("-soco 2", "-soco2", "!técnica soco 2"):
+        sent = await invoke(command)
+        assert "35.000" in sent.call_args.args[0]
+    member.roles.append(SimpleNamespace(id=1014647922102653008))
+    for command in ("-chama 1", "-chamas 1", "!técnica chamas1"):
+        sent = await invoke(command)
+        assert "Shiranui" in sent.call_args.args[0]
 
 
 async def test_permissoes_e_comandos(invoke, bot, member):
@@ -211,3 +245,86 @@ async def test_imagem_por_classe(invoke, member, bot):
     async with bot.db.session(1) as db:
         p = await db.player(member.id)
         assert p["Apa"] == "https://exemplo.com/perfil.gif" and "ApaOni" not in p
+
+
+async def test_imagem_atualiza_so_a_classe_visivel(invoke, member, bot):
+    await invoke("!imagemstatus https://example.org/humano.png")
+    member.roles.append(SimpleNamespace(id=config.HYBRID))
+    await invoke("!imagemstatus <https://example.org/hibrido.png>")
+    status = (await invoke("!status")).call_args.kwargs["embed"]
+    assert status.image.url == "https://example.org/hibrido.png"
+    member.roles.pop()
+    status = (await invoke("!status")).call_args.kwargs["embed"]
+    assert status.image.url == "https://example.org/humano.png"
+
+
+async def test_imagem_ou_cor_invalida_nao_quebra_ficha_legada(invoke, member, bot):
+    async with bot.db.session(1) as db:
+        await db.save(member.id, {"Cor": "nil", "Apa": "0", "Vida": 56})
+    status = (await invoke("!status")).call_args.kwargs["embed"]
+    assert status.color.value == config.COLOR and not status.image.url
+    assert any(f.name == "Vida" and f.value == "56K" for f in status.fields)
+
+
+async def test_consulta_de_cargo_libera_banco_e_preserva_outros_vips(invoke, member, bot):
+    member.guild_permissions.manage_nicknames = True
+    role = SimpleNamespace(id=config.VIP_ROLES["rui"], is_assignable=lambda: True)
+    fresh = SimpleNamespace(
+        roles=[SimpleNamespace(id=config.VIP_ROLES["akaza"])], add_roles=AsyncMock()
+    )
+
+    async def fetch(uid):
+        async with asyncio.timeout(1), bot.db.session(2) as db:
+            await db.save(uid, {"Pontos": 5})
+        return fresh
+
+    member.guild.get_role = lambda uid: role
+    member.guild.fetch_member = fetch
+    await invoke(f"!setvip {member.mention} rui")
+    fresh.add_roles.assert_awaited_once()
+    async with bot.db.session(1) as db:
+        assert (await db.affiliations(member.id))["vips"] == ["akaza", "rui"]
+
+
+async def test_slot_concorrente_e_falha_da_api(invoke, member, bot):
+    role = SimpleNamespace(id=config.SLOT_ROLES["SlotRK"], is_assignable=lambda: True)
+    member.guild.get_role = lambda uid: role
+    member.guild.fetch_member = AsyncMock(return_value=member)
+    async with bot.db.session(1) as db:
+        await db.save(member.id, {"SlotRK": 2})
+    failure = discord.Forbidden(SimpleNamespace(status=403, reason="Forbidden"), "Sem permissão")
+    member.add_roles = AsyncMock(side_effect=failure)
+    with pytest.raises(commands.CommandInvokeError) as error:
+        await invoke("!usar slotrk")
+    assert error.value.original is failure
+    member.add_roles = AsyncMock(side_effect=lambda r, **kwargs: member.roles.append(r))
+    results = await asyncio.gather(
+        *(invoke("!usar slotrk") for _ in range(2)), return_exceptions=True
+    )
+    assert sum(isinstance(r, commands.CommandInvokeError) for r in results) == 1
+    member.add_roles.assert_awaited_once()
+    async with bot.db.session(1) as db:
+        assert (await db.player(member.id))["SlotRK"] == 1
+        assert [r[1] for r in await db.transactions(member.id)].count("usar") == 1
+
+
+async def test_timeout_na_troca_de_vip_libera_banco_e_desfaz_bonus(
+    invoke, member, bot, monkeypatch
+):
+    monkeypatch.setattr("utils.ROLE_UPDATE_TIMEOUT", 0.02)
+    member.guild_permissions.manage_nicknames = True
+    role = SimpleNamespace(id=config.VIP_ROLES["rui"], is_assignable=lambda: True)
+    member.guild.get_role = lambda uid: role
+    member.guild.fetch_member = AsyncMock(return_value=member)
+
+    async def slow_update(*args, **kwargs):
+        await asyncio.Event().wait()
+
+    member.add_roles = slow_update
+    async with asyncio.timeout(2):
+        with pytest.raises(commands.CommandInvokeError, match="Confira o cargo"):
+            await invoke(f"!setvip {member.mention} rui")
+        async with bot.db.session(1) as db:
+            assert await db.character(member.id) is None
+            assert await db.transactions(member.id) == []
+            assert await db.history(actor=member.id) == []

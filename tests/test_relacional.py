@@ -19,6 +19,23 @@ AKAZA = 1014651158150783039
 LEGACY = Path(__file__).parent / "fixtures" / "legado.sql"
 
 
+async def test_encerramento_aguarda_transacao_e_reabertura_concorrente(database):
+    async with database.session(1) as db:
+        await db.save(PLAYER, {"Pontos": 42})
+        closing = asyncio.create_task(database.close())
+        await asyncio.sleep(0)
+        assert not closing.done()
+        await db.save(PLAYER, {"Pontos": 43})
+    await closing
+    with pytest.raises(RuntimeError, match="fechada"):
+        async with database.session(1):
+            pytest.fail("O banco já foi fechado.")
+    await asyncio.gather(database.open(), database.open())
+    async with database.session(1) as db:
+        assert (await db.player(PLAYER))["Pontos"] == 43
+        assert await db.one("PRAGMA integrity_check") == ("ok",)
+
+
 def old_database(path):
     player = DEFAULTS | {
         "Vida": 400,

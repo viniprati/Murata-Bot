@@ -10,11 +10,27 @@ from game import (
     adjust,
     apply_vip,
     field_name,
+    image_url,
     main_stats,
     reset_player,
     skill_id,
     use_item,
 )
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "https://example.org:abc/a",
+        "https://example.org:70000/a",
+        "https://:secret@example.org/a",
+        "https://.bad..host/a",
+        "https://example.org/a<b",
+    ],
+)
+def test_imagem_rejeita_endereco_invalido(url):
+    with pytest.raises(GameError, match="link direto"):
+        image_url(url)
 
 
 def test_ajustes():
