@@ -40,7 +40,9 @@ class Tecnicas(commands.Cog):
         if name == "tecnica":
             name = normalize(forma)
         elif name in ("lendas", "lenda"):
-            name = "lenda-" + normalize(forma)
+            name = "lenda-" + category_key(forma)
+        elif name + "1" in ALIASES and forma.strip().isdecimal():
+            name += forma.strip()
         elif name in FAMILIES:
             suffix = normalize(forma)
             if name == "desvio" and suffix.startswith("sentido"):

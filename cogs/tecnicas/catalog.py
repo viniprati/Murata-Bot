@@ -34,14 +34,16 @@ for path in sorted((ROOT / "data" / "tecnicas").rglob("*.json")):
     elif path.parent.name == "demon_arts":
         DEMON_ARTS.add(path.stem)
 
-FAMILIES = {re.sub(r"\d+$", "", key) for key in TECHNIQUES if key[-1].isdigit()}
-FAMILIES -= TECHNIQUES.keys() | {"sentido", "marca", "demon"}
 ALIASES = {
-    "arma-sombra1": "arma-sombra",
+    # Algumas séries começam sem o número, como soco, soco2 e soco3.
+    **{
+        key + "1": key
+        for key in TECHNIQUES
+        if not key[-1].isdigit() and key + "2" in TECHNIQUES and key + "1" not in TECHNIQUES
+    },
     "chicote1": "chicote",
     "peixe1": "peixe",
     "fios-vermelho": "fios-vermelhos",
-    "corrente-espada1": "corrente-espada",
     "ru1": "rui1",
     "arma-sombria1": "arma-sombra",
     "arma-sombria2": "arma-sombra2",
@@ -50,6 +52,10 @@ ALIASES = {
     **{k.replace("chama", "chamas"): k for k in CATEGORIES["chama"]},
     **{k.replace("trovao-negro", "trovaonegro"): k for k in CATEGORIES["trovao-negro"]},
 }
+FAMILIES = {
+    re.sub(r"\d+$", "", key) for key in TECHNIQUES.keys() | ALIASES.keys() if key[-1].isdigit()
+}
+FAMILIES -= TECHNIQUES.keys() | ALIASES.keys() | {"sentido", "marca", "demon"}
 
 
 def check_access(entry, uid, roles, *, guild_id=None):
@@ -72,9 +78,15 @@ def technique_text(entry, member):
     return text
 
 
-def resolve_technique(name):
+def technique_key(name):
     name = normalize(name).lstrip("!-")
-    name = ALIASES.get(name, name)
+    name = re.sub(r"\s+(?=\d+$)", "", name)
+    name = re.sub(r"\s+", "-", name)
+    return ALIASES.get(name, name)
+
+
+def resolve_technique(name):
+    name = technique_key(name)
     if name not in TECHNIQUES:
         raise GameError("Técnica desconhecida. Consulte `!tecnicas` ou `!guia`.")
     return TECHNIQUES[name]

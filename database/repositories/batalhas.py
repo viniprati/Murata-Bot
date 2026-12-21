@@ -18,6 +18,23 @@ MISSION_KEYS = (
 
 
 class Batalhas(Repository):
+    async def panel_message(self, kind, owner):
+        row = await self.one(
+            "SELECT mensagem_id FROM batalhas WHERE servidor_id=? AND tipo=? AND dono_id=?",
+            self.id,
+            kind,
+            owner,
+        )
+        return row[0] if row else None
+
+    async def replace_panel_message(self, kind, owner, previous, revision, message):
+        cursor = await self.conn.execute(
+            """UPDATE batalhas SET mensagem_id=?
+               WHERE servidor_id=? AND tipo=? AND dono_id=? AND mensagem_id=? AND revisao=?""",
+            (message, self.id, kind, owner, previous, revision),
+        )
+        return cursor.rowcount == 1
+
     async def moves(self):
         rows = await self.rows(
             """SELECT comando,dano,custo,recurso,usos,recarga,indefensavel,inevitavel
@@ -162,8 +179,9 @@ class Batalhas(Repository):
             (self.id, bid, slot, pid, npc, fighter["hp"], fighter["maximum"]),
         )
 
-    async def end_panel(self, kind, owner):
+    async def end_panel(self, kind, owner, *, message=None):
         await self.conn.execute(
-            "DELETE FROM batalhas WHERE servidor_id=? AND tipo=? AND dono_id=?",
-            (self.id, kind, owner),
+            """DELETE FROM batalhas WHERE servidor_id=? AND tipo=? AND dono_id=?
+               AND (? IS NULL OR mensagem_id=?)""",
+            (self.id, kind, owner, message, message),
         )
