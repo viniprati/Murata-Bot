@@ -739,6 +739,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Rotacionou seu corpo e efetuou um [corte](https://cdn.discordapp.com/attachments/548284641380007976/1513919392201572432/2f61066984feb167940a07138005d250.gif?ex=6a297ace&is=6a28294e&hm=a856413467c64c02e423a400ce95019b000df3ad73b86f4b32b371bf2a1e4715&) limpo e veloz contra seu alvo!\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [⭐] - Caso o usuário use a respiração da água, trovao, sol, lua, chamas ou som. Poderá realizar um golpe ainda mais veloz, tornando-o impossível defender.\n➤ [💨] - Usuário gastou 50.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1518739275997511770",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "kendo2": {
@@ -747,6 +760,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - avança contra seu adversário e realiza uma forte [estocada!](https://cdn.discordapp.com/attachments/548284641380007976/1513919392507760862/shinobus-physical-strength-or-lack-thereof-really-doesnt-v0-lxjrvrh4cq7f1.jpg?ex=6a297ace&is=6a28294e&hm=87b540778bb115b2b5ee9347818efc60e6d9829c16e2136145a20d13fa28680b&)\nㅤ\n➤ [❤️] - Adversário perde 90.000 de HP.\n➤ [⭐] - Caso o usuário use a respiração do inseto, serpente, fera, sol. O usuário poderá atacar novamente apenas com outros golpes de espada.\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1518739275997511770",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "kendo3": {
@@ -754,6 +780,19 @@
         {
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Bloqueou com destreza! o [golpe](https://cdn.discordapp.com/attachments/548284641380007976/1513919391786602618/giyuu-gif-3.gif?ex=6a297ace&is=6a28294e&hm=b6eb9ddc125f9acaf3a4766c4aa028b73e0a878a2c0979e0c036f45f98f1a868&) inimigo.\nㅤ\n➤ [🛡️] - Defendeu o ataque adversário e contra-atacou, causando 30.000 de dano.\n➤ [⭐] - Caso o usuário use a respiração da água, pedra, amor, sol, lua. Defenderá tão rapidamente que o contra-ataque se tornará garantido.\n➤ [💨] - Usuário gastou 45.000 de fôlego no uso da técnica.\n➤ [📌] - Usável apenas 3 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1518739275997511770",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     },
@@ -813,7 +852,7 @@
           "roles": [
             "1014636837555408986",
             "1115072994411298946",
-            "046456972326731846",
+            "1046456972326731846",
             "1126163200728105070",
             "886386400197500969",
             "886394311690829864",

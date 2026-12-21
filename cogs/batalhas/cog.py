@@ -17,6 +17,7 @@ from cogs.batalhas.combat import (
     verify_move,
 )
 from game import GameError, normalize, snowflake
+from maestrias import upgraded_moves
 from utils import PANEL_DB_WAIT, allowed, embed, is_registrar, registrar_only, role_ids
 
 from .views import BUTTONS, FORMS, BattleButton, BattleView, PanelForm, fight_embed, pvp_embed
@@ -125,10 +126,21 @@ class Batalhas(commands.Cog):
                     raise GameError(
                         f"O painel mudou. Use os botões atualizados ou `!{kind} retomar`."
                     )
+                roles = role_ids(member)
+                moves = {}
+                if kind == "luta" and (
+                    action == "habilidades" or (action == "tecnica" and values is not None)
+                ):
+                    await db.sync_equipment(owner, roles)
+                    roles = await db.learned_roles(owner, roles)
+                    moves = upgraded_moves(
+                        await db.moves(), await db.masteries(owner), roles, guild
+                    )
                 if values is None and action in FORMS:
                     form = PanelForm(self, kind, action, state["revision"])
                 elif action == "habilidades":
-                    details = self.details(state, member, await db.skills(owner), await db.moves())
+                    await db.sync_skill_group(owner, roles)
+                    details = self.details(state, member, await db.skills(owner), moves, roles)
                 else:
                     if kind == "luta":
                         move = values["move"] if values else None
@@ -136,9 +148,9 @@ class Batalhas(commands.Cog):
                             state,
                             action,
                             owner,
-                            role_ids(member),
+                            roles,
                             move,
-                            moves=await db.moves() if action == "tecnica" else {},
+                            moves=moves,
                             guild_id=guild,
                         )
                     elif action == "adicionar":
@@ -173,8 +185,7 @@ class Batalhas(commands.Cog):
         add_fighter(state, name, maximum, values["hp"])
 
     @staticmethod
-    def details(state, member, skills, moveset):
-        roles = role_ids(member)
+    def details(state, member, skills, moveset, roles):
         moves = []
         for name in moveset:
             try:

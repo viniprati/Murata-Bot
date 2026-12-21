@@ -1,0 +1,14 @@
+{
+  "nevoa-negra": {
+    "name": "Névoa Negra",
+    "role": "1542320487781236817",
+    "forms": [1, 2, 3, 4, 5, 6, 7],
+    "extra_role": "1014644040962158732"
+  },
+  "chama-negra": {
+    "name": "Chama Negra",
+    "role": "1542320541476593674",
+    "forms": [1, 2, 3, 4, 5, 9],
+    "extra_role": "1014642768242552842"
+  }
+}

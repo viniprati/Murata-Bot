@@ -1,0 +1,1133 @@
+{
+  "lua-superior": {
+    "name": "Lua · Superior 1",
+    "group": "Onis",
+    "requires": "Requer `1115075795141005374`, `1053340029822455909`, `1231955623424426065`, atributos máximos e vitória sobre Katsua Tsugikuni.",
+    "upgrades": [
+      {
+        "commands": [
+          "lua1"
+        ],
+        "text": "Lua 1 causa 60 mil de dano base na forma de ataque."
+      },
+      {
+        "commands": [
+          "lua2"
+        ],
+        "text": "Lua 2 pode atacar uma vez por combate."
+      },
+      {
+        "commands": [
+          "lua3"
+        ],
+        "text": "Lua 3 torna-se indefensável."
+      },
+      {
+        "commands": [
+          "lua4"
+        ],
+        "text": "Lua 4 anula ataques de aproximação uma vez por combate."
+      },
+      {
+        "commands": [
+          "lua5"
+        ],
+        "text": "Lua 5 acerta todos sem dividir o dano."
+      },
+      {
+        "commands": [
+          "lua6"
+        ],
+        "text": "Lua 6 imobiliza e causa sangramento de 15 mil por dois turnos."
+      },
+      {
+        "commands": [
+          "lua9"
+        ],
+        "text": "Lua 9 atinge até três inimigos com o dano integral em cada um."
+      },
+      {
+        "commands": [
+          "nichirin-carne1"
+        ],
+        "text": "Nichirin de Carne 1 fica disponível a 90% de vida, qualquer que seja o horário."
+      },
+      {
+        "commands": [
+          "nichirin-carne3"
+        ],
+        "text": "Nichirin de Carne 3 impede reação mesmo com o usuário preso."
+      }
+    ]
+  },
+  "trovao-negro": {
+    "name": "Trovão Negro",
+    "group": "Onis",
+    "requires": "Requer `1115077134231285861`, `1053341947928002741`, atributos máximos e vitória sobre Shadow.",
+    "upgrades": [
+      {
+        "commands": [
+          "trovao-negro1"
+        ],
+        "text": "Forma 1 indefensável e mais 10 mil de dano."
+      },
+      {
+        "commands": [
+          "trovao-negro2"
+        ],
+        "text": "Forma 2 permite defesa ou desvio."
+      },
+      {
+        "commands": [
+          "trovao-negro3"
+        ],
+        "text": "Forma 3 causa metade do dano quando defendida."
+      },
+      {
+        "commands": [
+          "trovao-negro5"
+        ],
+        "text": "Forma 5 passa a usar rolagem 13."
+      },
+      {
+        "commands": [
+          "trovao-negro6"
+        ],
+        "text": "Forma 6 causa 75% do dano no primeiro uso."
+      },
+      {
+        "commands": [
+          "*"
+        ],
+        "text": "Superior 6 ganha mais 20 mil contra alvos sob o efeito de descascar, que também perdem 10 mil de resistência."
+      }
+    ],
+    "exclusive": "1115076689060438016"
+  },
+  "doma": {
+    "name": "Criocinese · Douma",
+    "group": "Onis",
+    "requires": "Requer Superior 2 (`1115075980122411068`) ou `1014652407059320842`, atributos máximos e vitória sobre Douma Sunday.",
+    "upgrades": [
+      {
+        "commands": [
+          "doma1"
+        ],
+        "text": "Doma 1 ganha 10 mil nas duas formas."
+      },
+      {
+        "commands": [
+          "doma4"
+        ],
+        "text": "Doma 4 ganha 10 mil e a rolagem de aprisionamento cai em um."
+      },
+      {
+        "commands": [
+          "doma5"
+        ],
+        "text": "Doma 5 ganha um uso e pode reagir a ataques consumindo esse uso normalmente."
+      },
+      {
+        "commands": [
+          "doma9"
+        ],
+        "text": "O Buddha de Doma 9 recebe 25% de HP em vez de 20% e mais 250 mil de HP."
+      },
+      {
+        "commands": [
+          "doma3",
+          "doma8"
+        ],
+        "text": "Superior 2 soma força total em Doma 8. Doma 3 ganha micropartículas que impedem uma forma de respiração a cada dez turnos, além de efeitos de ambiente."
+      }
+    ],
+    "exclusive": "1115075980122411068"
+  },
+  "akaza": {
+    "name": "Morte Destrutiva · Akaza",
+    "group": "Onis",
+    "requires": "Requer Superior 3 (`1115076220309229568`) ou `1014652407059320842`, atributos máximos e vitória sobre Soyama Gal.",
+    "upgrades": [
+      {
+        "commands": [
+          "akaza1"
+        ],
+        "text": "Akaza 1 pode atacar duas vezes por combate, com base de 70 mil."
+      },
+      {
+        "commands": [
+          "akaza2"
+        ],
+        "text": "Akaza 2 mantém o dano inteiro mesmo acima de 10 e reduz a recarga em um turno."
+      },
+      {
+        "commands": [
+          "akaza3"
+        ],
+        "text": "Akaza 3 torna-se indefensável e ganha um uso."
+      },
+      {
+        "commands": [
+          "akaza5"
+        ],
+        "text": "Akaza 5 atordoa se atingir em cheio ou se houver defesa com as mãos nuas."
+      },
+      {
+        "commands": [
+          "akaza8"
+        ],
+        "text": "Akaza 8 acerta dois adversários. Com rolagem 4, causa 25% do dano mesmo sob defesa."
+      },
+      {
+        "commands": [
+          "akaza9"
+        ],
+        "text": "Akaza 9 divide o dano entre dois alvos ou atinge um só. Contra um alvo no primeiro uso, causa 85% mesmo sob defesa."
+      },
+      {
+        "commands": [
+          "akaza10"
+        ],
+        "text": "Superior 3 com ornamento escolhe o efeito quando há um adversário, ou recebe ambos com mais de dois. Nos três primeiros turnos escolhe o alvo diretamente e reage sem consumir usos."
+      }
+    ],
+    "exclusive": "1115076220309229568"
+  },
+  "nakime": {
+    "name": "Castelo Infinito · Nakime",
+    "group": "Onis",
+    "requires": "Requer Superior 4 (`1115076403273146368`) ou `1014652407059320842`, atributos máximos e vitória sobre Yoshiki.",
+    "upgrades": [
+      {
+        "commands": [
+          "nakime1"
+        ],
+        "text": "Nakime 1 passa a 80 mil de dano base e ganha um uso."
+      },
+      {
+        "commands": [
+          "nakime2"
+        ],
+        "text": "Nakime 2 ganha reações automáticas, dois usos extras e bônus de 20 mil."
+      },
+      {
+        "commands": [
+          "nakime3"
+        ],
+        "text": "Nakime 3 permite desviar de um ataque inevitável uma vez por combate, com seis turnos de recarga nesse caso."
+      },
+      {
+        "commands": [
+          "nakime4"
+        ],
+        "text": "Nakime 4 ganha 10 mil de dano e aumenta em um a rolagem de perda de turno."
+      },
+      {
+        "commands": [
+          "nakime5"
+        ],
+        "text": "Superior 4 pode anular ataques com Nakime 5 a cada dez turnos, sem consumir usos."
+      }
+    ],
+    "exclusive": "1115076403273146368"
+  },
+  "hantengu": {
+    "name": "Manifestação Emocional · Hantengu",
+    "group": "Onis",
+    "requires": "Requer Superior 4 (`1115076403273146368`) ou `1014652407059320842`, atributos máximos e vitória sobre Yoshiki.",
+    "upgrades": [
+      {
+        "commands": [
+          "hantengu1",
+          "hantengu3"
+        ],
+        "text": "Karaku de Hantengu 1 pode proteger clones com Hantengu 3 a cada seis turnos. Clones compartilham os benefícios de `1346260122346983434` quando presente."
+      },
+      {
+        "commands": [
+          "hantengu3"
+        ],
+        "text": "Hantengu 3 passa a 90 mil de dano base."
+      },
+      {
+        "commands": [
+          "hantengu4"
+        ],
+        "text": "Hantengu 4 usa rolagem 7."
+      },
+      {
+        "commands": [
+          "hantengu5"
+        ],
+        "text": "Hantengu 5 faz o alvo perder o turno de ataque. O efeito adicional cai pela metade contra audição aprimorada."
+      },
+      {
+        "commands": [
+          "hantengu6"
+        ],
+        "text": "Hantengu 6 torna-se indefensável."
+      },
+      {
+        "commands": [
+          "zohakuten",
+          "dragao"
+        ],
+        "text": "Superior 4 libera `-dragao`. Após a queda de Zohakuten, inimigos precisam decapitar e obter 6+ em 10. Se falharem, ele retorna com 15% de HP e um grito sem reação que paralisa e causa 70 mil de dano sem contar força."
+      }
+    ],
+    "exclusive": "1115076403273146368"
+  },
+  "tamayo": {
+    "name": "Feitiço de Sangue · Tamayo",
+    "group": "Onis",
+    "requires": "Requer `1064919111307640872`, atributos máximos e vitória sobre Tamayo.",
+    "upgrades": [
+      {
+        "commands": [
+          "tamayo1"
+        ],
+        "text": "Tamayo 1 ganha dois usos."
+      },
+      {
+        "commands": [
+          "tamayo2"
+        ],
+        "text": "Tamayo 2 ganha um uso extra em ambas as formas."
+      },
+      {
+        "commands": [
+          "tamayo3"
+        ],
+        "text": "Tamayo 3 impede reação."
+      }
+    ]
+  },
+  "gyokko": {
+    "name": "Vasos de Porcelana · Gyokko",
+    "group": "Onis",
+    "requires": "Requer Superior 5 (`1115076542394019943`) ou `1014652407059320842`, atributos máximos e vitória sobre Gyokko.",
+    "upgrades": [
+      {
+        "commands": [
+          "gyokko1"
+        ],
+        "text": "Gyokko 1 ganha 10 mil de dano."
+      },
+      {
+        "commands": [
+          "gyokko2"
+        ],
+        "text": "Gyokko 2 torna-se indefensável com 16+ e reduz a recarga em um turno."
+      },
+      {
+        "commands": [
+          "gyokko5"
+        ],
+        "text": "Gyokko 5 aplica dano e veneno integrais contra defesa física. O novo dano base aguarda confirmação."
+      },
+      {
+        "commands": [
+          "gyokko6"
+        ],
+        "text": "Gyokko 6 ganha 150 mil de HP."
+      },
+      {
+        "commands": [
+          "gyokko7"
+        ],
+        "text": "Durante Gyokko 7, golpes físicos de Kekkijutsu também transformam alvos em peixes."
+      },
+      {
+        "commands": [
+          "gyokko4",
+          "peixe"
+        ],
+        "text": "Superior 5 libera `-peixe` com mais 100 mil de HP e metade do bônus de dano nos ataques. Gyokko 4 pode desviar de ataques inevitáveis duas vezes por combate, recebendo metade do dano."
+      }
+    ],
+    "exclusive": "1115076542394019943"
+  },
+  "hairo": {
+    "name": "Umbracinese · Hairo",
+    "group": "Onis",
+    "requires": "Requer o cargo (`873644681957875723`), atributos máximos e vitória sobre Hairo.",
+    "upgrades": [
+      {
+        "commands": [
+          "hairo1"
+        ],
+        "text": "Lobos de Hairo 1 permitem escolha entre 15% de HP ou mais 150 mil de HP. Dano base de 70 mil."
+      },
+      {
+        "commands": [
+          "hairo3"
+        ],
+        "text": "Hairo 3 torna-se indefensável e ganha 10 mil de dano."
+      },
+      {
+        "commands": [
+          "hairo5"
+        ],
+        "text": "Hairo 5 ativa a 60%, ou 70% com ornamento."
+      },
+      {
+        "commands": [
+          "hairo6"
+        ],
+        "text": "Hairo 6 passa a 110 mil de dano base e ganha dois usos."
+      },
+      {
+        "commands": [
+          "hairo9"
+        ],
+        "text": "Hairo 9 ganha um uso."
+      },
+      {
+        "commands": [
+          "arma-sombra",
+          "arma-sombra2",
+          "arma-sombra3"
+        ],
+        "text": "Libera `-arma-sombra1` a `-arma-sombra3`."
+      }
+    ]
+  },
+  "nezuko": {
+    "name": "Sangue Explosivo · Nezuko",
+    "group": "Onis",
+    "requires": "Requer `1014652407059320842`, atributos máximos e vitória sobre a Lenda Local Universal.",
+    "upgrades": [
+      {
+        "commands": [
+          "nezuko1"
+        ],
+        "text": "Sangramento de Nezuko 1 dura mais um turno."
+      },
+      {
+        "commands": [
+          "nezuko2"
+        ],
+        "text": "Nezuko 2 cura 50 mil por uso no próprio personagem ou aliado."
+      },
+      {
+        "commands": [
+          "nezuko4"
+        ],
+        "text": "Nezuko 4 torna-se indefensável e ganha 10 mil, com um turno extra de queima."
+      },
+      {
+        "commands": [
+          "nezuko6"
+        ],
+        "text": "Nezuko 6 exige 7+ para escapar da paralisia."
+      },
+      {
+        "commands": [
+          "nezuko9"
+        ],
+        "text": "Nezuko 9 elimina humanos instantaneamente."
+      }
+    ]
+  },
+  "gyutaro": {
+    "name": "Hematocinese · Gyutaro",
+    "group": "Onis",
+    "requires": "Requer Superior 6 (`1115076689060438016`) ou `1014652407059320842`, atributos máximos e vitória sobre Gyutaro e Daki.",
+    "upgrades": [
+      {
+        "commands": [
+          "*"
+        ],
+        "text": "A resistência a venenos reduz somente 25% do dano."
+      },
+      {
+        "commands": [
+          "gyutaro1"
+        ],
+        "text": "Gyutaro 1 torna-se indefensável e acerta dois adversários."
+      },
+      {
+        "commands": [
+          "gyutaro3"
+        ],
+        "text": "Gyutaro 3 passa a 45 mil de dano base."
+      },
+      {
+        "commands": [
+          "gyutaro4"
+        ],
+        "text": "Gyutaro 4 torna-se fisicamente indefensável e usa rolagem 8."
+      },
+      {
+        "commands": [
+          "gyutaro5"
+        ],
+        "text": "Gyutaro 5 ganha um turno de veneno, sem acumular com o bônus do Superior 6."
+      },
+      {
+        "commands": [
+          "*"
+        ],
+        "text": "Superior 6 aplica 75% no primeiro uso de Gyutaro 5 mesmo contra desvio. Com `1169778650732822530`, ganha 10 mil em todas as técnicas."
+      }
+    ],
+    "exclusive": "1115076689060438016"
+  },
+  "daki": {
+    "name": "Faixas Obi · Daki",
+    "group": "Onis",
+    "requires": "Requer Superior 6 (`1115076689060438016`) ou `1014652407059320842`, atributos máximos e vitória sobre Gyutaro e Daki.",
+    "upgrades": [
+      {
+        "commands": [
+          "daki1"
+        ],
+        "text": "Daki 1 ganha 20 mil de dano."
+      },
+      {
+        "commands": [
+          "daki4"
+        ],
+        "text": "Daki 4 com ornamento ganha 60 mil de HP."
+      },
+      {
+        "commands": [
+          "daki3"
+        ],
+        "text": "Daki 3 torna-se indefensável."
+      },
+      {
+        "commands": [
+          "daki5"
+        ],
+        "text": "Daki 5 aplica dano inteiro contra mãos nuas e dobra o sangramento."
+      },
+      {
+        "commands": [
+          "daki2"
+        ],
+        "text": "Superior 6 pode usar Daki 2 como contra-ataque duas vezes por combate, com base de 40 mil."
+      }
+    ],
+    "exclusive": "1115076689060438016"
+  },
+  "sol": {
+    "name": "Sol",
+    "group": "Caçadores",
+    "requires": "Exige marca do caçador completa, cargo `1014674770052268073` e vitória sobre Kazura Kamado.",
+    "upgrades": [
+      {
+        "commands": [
+          "*"
+        ],
+        "text": "Reduz o custo de fôlego pela metade."
+      },
+      {
+        "commands": [
+          "sol2"
+        ],
+        "text": "Sol 2 ganha 10 mil de dano."
+      },
+      {
+        "commands": [
+          "sol3"
+        ],
+        "text": "Sol 3 causa 50 mil ao defender aproximação."
+      },
+      {
+        "commands": [
+          "sol8"
+        ],
+        "text": "Sol 8 aplica queimadura de 40 mil por um turno."
+      },
+      {
+        "commands": [
+          "sol9"
+        ],
+        "text": "Sol 9 torna-se inevitável."
+      },
+      {
+        "commands": [
+          "sol12"
+        ],
+        "text": "Sol 12 reduz a recarga em dois turnos."
+      },
+      {
+        "commands": [
+          "sol13"
+        ],
+        "text": "Sol 13 preserva os usos das demais formas e dispensa os dois turnos de espera para voltar a respirar. Exige três reações para defesa completa e reduz a recarga de três para dois dias."
+      }
+    ]
+  },
+  "lua-hashira": {
+    "name": "Lua · Hashira",
+    "group": "Caçadores",
+    "requires": "Exige `1563581353843494933`, domínio das cinco formas de `1014649065859993661` e vitória sobre Michikatsu Tsugikuni.",
+    "upgrades": [
+      {
+        "commands": [
+          "lua1"
+        ],
+        "text": "Lua 1 passa a 60 mil nas duas formas."
+      },
+      {
+        "commands": [
+          "lua3"
+        ],
+        "text": "Lua 3 torna-se indefensável."
+      },
+      {
+        "commands": [
+          "lua4"
+        ],
+        "text": "Lua 4 permite duas defesas físicas por combate."
+      },
+      {
+        "commands": [
+          "lua6"
+        ],
+        "text": "Lua 6 causa 25 mil adicionais de sangramento por um turno e atordoa alvos atingidos em cheio."
+      },
+      {
+        "commands": [
+          "lua10"
+        ],
+        "text": "Após Marca da Lua e Mundo Transparente, Lua 10 pode impedir reação uma vez por batalha, com metade do dano base."
+      }
+    ]
+  },
+  "pedra": {
+    "name": "Pedra",
+    "group": "Caçadores",
+    "requires": "Posto `1115067673550790667`. Lenda Peixonauta.",
+    "upgrades": [
+      {
+        "commands": [
+          "pedra1"
+        ],
+        "text": "Pedra 1 ganha 20 mil de dano."
+      },
+      {
+        "commands": [
+          "pedra3"
+        ],
+        "text": "Pedra 3 passa a 50 mil de dano base e permite desvio ou defesa."
+      },
+      {
+        "commands": [
+          "pedra4"
+        ],
+        "text": "Pedra 4 torna-se indefensável em ambas as formas e reduz a recarga em um turno."
+      },
+      {
+        "commands": [
+          "pedra5"
+        ],
+        "text": "Pedra 5 causa metade do dano mesmo contra desvio."
+      },
+      {
+        "commands": [
+          "corrente-espada",
+          "corrente-espada2",
+          "corrente-espada3"
+        ],
+        "text": "Exclusivo do Hashira, libera `-corrente-espada`, `-corrente-espada2` e `-corrente-espada3`."
+      }
+    ],
+    "exclusive": "1115067673550790667"
+  },
+  "vento": {
+    "name": "Vento",
+    "group": "Caçadores",
+    "requires": "Posto `1115067672841961502`. Lenda Wakasa.",
+    "upgrades": [
+      {
+        "commands": [
+          "vento1"
+        ],
+        "text": "Vento 1 torna-se indefensável."
+      },
+      {
+        "commands": [
+          "vento2"
+        ],
+        "text": "Vento 2 ganha 10 mil de dano e torna-se indefensável."
+      },
+      {
+        "commands": [
+          "vento3"
+        ],
+        "text": "Vento 3 torna-se indefensável no ataque. Na defesa anula uma aproximação por combate."
+      },
+      {
+        "commands": [
+          "vento4"
+        ],
+        "text": "Vento 4 passa a 50 mil, torna-se indefensável e impede reação quando usado contra ataques físicos."
+      },
+      {
+        "commands": [
+          "vento7"
+        ],
+        "text": "Vento 7 atinge todos."
+      },
+      {
+        "commands": [
+          "vento9"
+        ],
+        "text": "Vento 9 do Hashira aplica 85% mesmo se desviado."
+      }
+    ],
+    "exclusive": "1115067672841961502"
+  },
+  "agua": {
+    "name": "Água",
+    "group": "Caçadores",
+    "requires": "Posto `1115067113552482315`. Lenda Gato Kanroji.",
+    "upgrades": [
+      {
+        "commands": [
+          "agua1"
+        ],
+        "text": "Água 1 torna-se inevitável e permite sorteio de eliminação instantânea com uma opção de eliminação e três de dano."
+      },
+      {
+        "commands": [
+          "agua2"
+        ],
+        "text": "Água 2 ganha 10 mil de dano e torna-se indefensável."
+      },
+      {
+        "commands": [
+          "agua3"
+        ],
+        "text": "Água 3 passa a 70 mil em ataque e causa metade ao ser defendida. Permite um desvio por combate com 30 mil de dano."
+      },
+      {
+        "commands": [
+          "agua6"
+        ],
+        "text": "Água 6 torna-se indefensável em ataque e permite sair de prisão consumindo um uso defensivo."
+      },
+      {
+        "commands": [
+          "agua7"
+        ],
+        "text": "Água 7 permite contra-ataque garantido de 45 mil contra aproximação."
+      },
+      {
+        "commands": [
+          "agua11"
+        ],
+        "text": "Água 11 torna-se inevitável."
+      },
+      {
+        "commands": [
+          "agua2",
+          "agua10"
+        ],
+        "text": "Em 2 contra 1 o Hashira pode defender aliados uma vez com Água 2, causando dano garantido. Água 10 causa 75% no primeiro uso independentemente da reação."
+      }
+    ],
+    "exclusive": "1115067113552482315"
+  },
+  "nevoa": {
+    "name": "Névoa",
+    "group": "Caçadores",
+    "requires": "Posto `1115067112659099689`. Lenda Sune Kamado.",
+    "upgrades": [
+      {
+        "commands": [
+          "nevoa1"
+        ],
+        "text": "Névoa 1 torna-se indefensável e ganha 10 mil de dano."
+      },
+      {
+        "commands": [
+          "nevoa2"
+        ],
+        "text": "Névoa 2 usa rolagem 9."
+      },
+      {
+        "commands": [
+          "nevoa3"
+        ],
+        "text": "Névoa 3 causa 40 mil contra aproximação."
+      },
+      {
+        "commands": [
+          "nevoa5"
+        ],
+        "text": "Névoa 5 permite dois contra-ataques garantidos de 30 mil sem gastar usos. O ataque torna-se indefensável."
+      },
+      {
+        "commands": [
+          "nevoa6"
+        ],
+        "text": "Névoa 6 também defende."
+      },
+      {
+        "commands": [
+          "nevoa7"
+        ],
+        "text": "Névoa 7 aumenta o dano da respiração em 25% enquanto ativa."
+      },
+      {
+        "commands": [
+          "nevoa7"
+        ],
+        "text": "Para o Hashira, Névoa 7 dura um turno extra e aumenta o dano da respiração em 10 mil até o fim do combate."
+      }
+    ],
+    "exclusive": "1115067112659099689"
+  },
+  "serpente": {
+    "name": "Serpente",
+    "group": "Caçadores",
+    "requires": "Posto `1015052296071168050`. Lenda Sayu.",
+    "upgrades": [
+      {
+        "commands": [
+          "*"
+        ],
+        "text": "Sangramento passa a afetar qualquer Lua Superior."
+      },
+      {
+        "commands": [
+          "serpente1"
+        ],
+        "text": "Serpente 1 torna-se indefensável e ganha 10 mil de dano."
+      },
+      {
+        "commands": [
+          "serpente3"
+        ],
+        "text": "Serpente 3 aprisiona em ataque e a versão defensiva também permite desviar."
+      },
+      {
+        "commands": [
+          "serpente4"
+        ],
+        "text": "Serpente 4 causa 25 mil de sangramento."
+      },
+      {
+        "commands": [
+          "serpente5"
+        ],
+        "text": "Serpente 5 recebe uma opção extra de eliminação instantânea no sorteio."
+      },
+      {
+        "commands": [
+          "estocada-serpente"
+        ],
+        "text": "O Hashira libera `-estocada-serpente`."
+      }
+    ],
+    "exclusive": "1015052296071168050"
+  },
+  "trovao": {
+    "name": "Trovão",
+    "group": "Caçadores",
+    "requires": "Posto `1115067674108624976`. Lenda Ermac Kanroji.",
+    "upgrades": [
+      {
+        "commands": [
+          "trovao1"
+        ],
+        "text": "Trovão 1 torna-se indefensável e ganha 10 mil."
+      },
+      {
+        "commands": [
+          "trovao2"
+        ],
+        "text": "Trovão 2 passa a 70 mil em ataque e 60 mil em defesa."
+      },
+      {
+        "commands": [
+          "trovao3"
+        ],
+        "text": "Trovão 3 permite defender aliados uma vez por luta."
+      },
+      {
+        "commands": [
+          "trovao7"
+        ],
+        "text": "Trovão 7 ganha 50 mil de dano. O alvo perde 20 mil de dano por três turnos."
+      },
+      {
+        "commands": [
+          "agatsuma2"
+        ],
+        "text": "Com HP zerado, o Hashira pode usar `-agatsuma2` uma última vez. Recupera 250 mil de HP, ganha 20 mil de dano e luta dormindo. A lesão aumenta em um turno e causa mais 40 mil de dano. Perde 50 mil de HP por turno. Novo zero significa morte. Se a luta acabar, há 15 min para chegar ao hospital."
+      }
+    ],
+    "exclusive": "1115067674108624976"
+  },
+  "amor": {
+    "name": "Amor",
+    "group": "Caçadores",
+    "requires": "Posto `1014843459020013629`. Lenda Saki.",
+    "upgrades": [
+      {
+        "commands": [
+          "amor1"
+        ],
+        "text": "Amor 1 ganha 10 mil de dano."
+      },
+      {
+        "commands": [
+          "amor2"
+        ],
+        "text": "Amor 2 atinge todos."
+      },
+      {
+        "commands": [
+          "amor3"
+        ],
+        "text": "Amor 3 no ataque reduz a recarga em um turno e torna-se indefensável com 12+. Na defesa, permite defender ou esquivar."
+      },
+      {
+        "commands": [
+          "amor4"
+        ],
+        "text": "Amor 4 passa a 120 mil de dano base, recebe 25% contra invocações e pode reagir uma vez por combate."
+      },
+      {
+        "commands": [
+          "amor5"
+        ],
+        "text": "Amor 5 recebe uma rolagem extra no ataque e um uso extra na defesa."
+      },
+      {
+        "commands": [
+          "amor4",
+          "chicote"
+        ],
+        "text": "O Hashira libera `-chicote` e destrói invocações ao acertar Amor 4, exceto Zohakuten e Doma 9."
+      }
+    ],
+    "exclusive": "1014843459020013629"
+  },
+  "chama": {
+    "name": "Chamas",
+    "group": "Caçadores",
+    "requires": "Posto `930995596393852929`. Lenda Mirai.",
+    "upgrades": [
+      {
+        "commands": [
+          "chama1"
+        ],
+        "text": "Chama 1 torna-se indefensável e ganha 10 mil."
+      },
+      {
+        "commands": [
+          "chama2"
+        ],
+        "text": "Chama 2 torna-se inevitável. A forma defensiva impede reação contra ataques físicos."
+      },
+      {
+        "commands": [
+          "chama4"
+        ],
+        "text": "Chama 4 passa a causar 20 mil de queimadura."
+      },
+      {
+        "commands": [
+          "chama5"
+        ],
+        "text": "Chama 5 aplica queimadura mesmo sob defesa."
+      },
+      {
+        "commands": [
+          "chama9"
+        ],
+        "text": "Para o Hashira, Chama 9 dobra o dano ao atingir 40% do HP."
+      }
+    ],
+    "exclusive": "930995596393852929"
+  },
+  "som": {
+    "name": "Som",
+    "group": "Caçadores",
+    "requires": "Posto `930999386006257714`. Lenda Uzui Levi.",
+    "upgrades": [
+      {
+        "commands": [
+          "som1"
+        ],
+        "text": "Som 1 atordoa inimigos com audição apurada, deixa o alvo vulnerável ao próximo ataque e dobra o dano do estrondo e seus efeitos. Inimigos com audição aprimorada perdem o turno de ataque e sofrem 20 mil extras de estrondo."
+      },
+      {
+        "commands": [
+          "som2"
+        ],
+        "text": "Som 2 ganha 10 mil de dano e anula um ataque uma vez por combate."
+      },
+      {
+        "commands": [
+          "som3"
+        ],
+        "text": "Som 3 reduz a recarga em um turno e lança quatro bombas garantidas."
+      },
+      {
+        "commands": [
+          "som4"
+        ],
+        "text": "Som 4 usa rolagem 25. Acima de 15, corta regeneração por dois turnos."
+      },
+      {
+        "commands": [
+          "esgrima-som"
+        ],
+        "text": "O Hashira libera `-esgrima-som`."
+      }
+    ],
+    "exclusive": "930999386006257714"
+  },
+  "fera": {
+    "name": "Fera",
+    "group": "Caçadores",
+    "requires": "Posto `985201543512985630`. Lenda Inosuke Hashibira.",
+    "upgrades": [
+      {
+        "commands": [
+          "fera1"
+        ],
+        "text": "Fera 1 torna-se indefensável e ganha 10 mil de dano."
+      },
+      {
+        "commands": [
+          "fera2"
+        ],
+        "text": "Fera 2 torna-se indefensável."
+      },
+      {
+        "commands": [
+          "fera3"
+        ],
+        "text": "A defesa de Fera 3 passa a 40 mil de dano base."
+      },
+      {
+        "commands": [
+          "fera5"
+        ],
+        "text": "A defesa de Fera 5 torna-se indefensável e inevitável."
+      },
+      {
+        "commands": [
+          "fera6"
+        ],
+        "text": "Fera 6 torna-se indefensável."
+      },
+      {
+        "commands": [
+          "fera8"
+        ],
+        "text": "Fera 8 reduz o dano recebido a 25%."
+      },
+      {
+        "commands": [
+          "esgrima-fera"
+        ],
+        "text": "O Hashira libera `-esgrima-fera`."
+      }
+    ],
+    "exclusive": "985201543512985630"
+  },
+  "flor": {
+    "name": "Flor",
+    "group": "Caçadores",
+    "requires": "Posto `979181333223985202`. Lenda Emilia Kanroji.",
+    "upgrades": [
+      {
+        "commands": [
+          "flor1"
+        ],
+        "text": "Flor 1 atinge todos e ganha 10 mil."
+      },
+      {
+        "commands": [
+          "flor2"
+        ],
+        "text": "Flor 2 reduz a recarga em um turno e o sangramento passa a 20 mil."
+      },
+      {
+        "commands": [
+          "flor3"
+        ],
+        "text": "Flor 3 torna-se indefensável com 7+."
+      },
+      {
+        "commands": [
+          "flor5"
+        ],
+        "text": "Flor 5 torna o próximo ataque da respiração indefensável. No primeiro uso por combate, o próximo ataque também causa dano dobrado."
+      },
+      {
+        "commands": [
+          "tsuyuri"
+        ],
+        "text": "Após `-tsuyuri`, ganha 10 mil de dano. A cada oito turnos os inimigos gastam dois desvios para evitar o ataque."
+      },
+      {
+        "commands": [
+          "tsuyuri"
+        ],
+        "text": "Para o Hashira, `-tsuyuri` dura um turno extra e recebe um “não” adicional no sorteio."
+      }
+    ],
+    "exclusive": "979181333223985202"
+  },
+  "inseto": {
+    "name": "Inseto",
+    "group": "Caçadores",
+    "requires": "Posto `930999068623261696`. Lenda Flocos Kocho.",
+    "upgrades": [
+      {
+        "commands": [
+          "*"
+        ],
+        "text": "Com `1115084734607917086` o bônus de veneno se aplica a todas as formas."
+      },
+      {
+        "commands": [
+          "*"
+        ],
+        "text": "Resistência a venenos reduz somente 25% do veneno dessa respiração."
+      },
+      {
+        "commands": [
+          "inseto1"
+        ],
+        "text": "Inseto 1 impede defesa com mãos nuas. A tentativa causa dano dobrado e veneno integral, com exceções como `-danificar-nichirin` e `-akaza1`."
+      },
+      {
+        "commands": [
+          "inseto2"
+        ],
+        "text": "Quem receber Inseto 2 perde um nível de reflexo por quatro turnos, ou três com resistência a venenos."
+      },
+      {
+        "commands": [
+          "inseto3"
+        ],
+        "text": "Inseto 3 causa metade do dano quando defendida e veneno integral contra mãos nuas."
+      },
+      {
+        "commands": [
+          "inseto7"
+        ],
+        "text": "Inseto 7 aplica veneno integral contra defesa com mãos nuas."
+      },
+      {
+        "commands": [
+          "estocada",
+          "aplicar-veneno"
+        ],
+        "text": "O Hashira libera `-estocada` e `-aplicar-veneno`."
+      }
+    ],
+    "exclusive": "930999068623261696"
+  }
+}

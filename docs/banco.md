@@ -9,6 +9,10 @@ erDiagram
     usuarios ||--o{ personagens : joga
     servidores ||--o{ personagens : abriga
     personagens ||--|| atributos : possui
+    personagens ||--o| perfis : descreve
+    personagens ||--o{ personagem_equipamentos : possui
+    personagens ||--o{ personagem_maestrias : desenvolve
+    personagens ||--o| grupos_habilidades : classifica
     personagens ||--o{ aparencias : exibe
     personagens ||--o| ultimos_rolls : guarda
     personagens ||--o{ inventarios : possui
@@ -55,24 +59,32 @@ Qualquer jogador pode consultar `!familias` e `!status`. Os comandos da tabela e
 
 Cada página mostra até dez registros em ordem do mais recente ao mais antigo, com horário em UTC. `logs_administrativos` guarda o responsável, o comando e o campo alterado. `transacoes` guarda origem, destino, item e quantidade. Quando uma ponta é o sistema, o ID correspondente fica vazio. A migração e a importação estabelecem os saldos de partida. O histórico começa com as operações seguintes.
 
-Os sorteios continuam sob conferência da equipe. A ficha sincroniza respirações, kekkijutsus e VIPs com os cargos ao abrir a aba de status e quando o Discord informa mudanças de cargo de um personagem cadastrado. A sincronização em si não distribui bônus. Os registradores usam `!setvip` para conceder ou retirar o cargo com os respectivos benefícios.
+Os sorteios continuam sob conferência da equipe. A ficha sincroniza respirações, kekkijutsus e VIPs com os cargos ao abrir a aba de status e quando o Discord informa mudanças de cargo de um personagem cadastrado. O bot também acompanha os cargos de equipamentos e as concessões automáticas do Superior 1. Os registradores usam `!setvip` para conceder ou retirar o cargo com os respectivos benefícios.
 
 ## Atualização do SQLite
 
-A versão atual do esquema é **4**. O Python precisa estar ligado ao SQLite 3.37 ou superior. Confira a versão local com `python -c "import sqlite3; print(sqlite3.sqlite_version)"`.
+A versão atual do esquema é **5**. O Python precisa estar ligado ao SQLite 3.37 ou superior. Confira a versão local com `python -c "import sqlite3; print(sqlite3.sqlite_version)"`.
 
 1. Pare a versão anterior do bot. Confira `DATABASE_PATH` e garanta espaço para uma cópia do arquivo no mesmo diretório.
 2. Inicie a nova versão com `python main.py`. Se o banco estiver vazio, o Murata cria as tabelas. Se encontrar o modelo antigo com `players`, `skills`, `limits` e `panels`, ele salva uma cópia com nome semelhante a `murata.sqlite3.antes-xxxx.sqlite3` antes de converter os dados.
 3. O Murata recria as fichas, os vínculos, os limites e os painéis ativos. Compara as fichas e os painéis lidos com os originais e verifica as chaves estrangeiras antes de confirmar a transação. Uma falha reverte a conversão. Guarde o backup até conferir os dados em `!status`, `!inv` e `!habilidades`.
 4. Se precisar voltar à versão anterior, pare o bot, guarde o banco atualizado e aponte `DATABASE_PATH` da versão anterior para uma cópia do backup. Mudanças feitas depois da atualização existem apenas no banco atualizado.
 
-Reiniciar uma instalação atualizada mantém os dados e a versão. As instruções SQL ficam em [database/migrations](../database/migrations/). Para conferir um arquivo com um cliente SQLite, execute as três consultas abaixo. Os resultados esperados são a versão 4, nenhuma linha de violação e `ok`, respectivamente.
+Reiniciar uma instalação atualizada mantém os dados e a versão. As instruções SQL ficam em [database/migrations](../database/migrations/). Para conferir um arquivo com um cliente SQLite, execute as três consultas abaixo. Os resultados esperados são a versão 5, nenhuma linha de violação e `ok`, respectivamente.
 
 ```sql
 PRAGMA user_version;
 PRAGMA foreign_key_check;
 PRAGMA integrity_check;
 ```
+
+### Atualização da versão 4 para a 5
+
+A migração adiciona o perfil opcional, as maestrias e os equipamentos por personagem. O inventário de consumíveis continua separado. Um índice único permite destacar um equipamento por vez. As revisões de perfil e habilidades impedem que confirmações antigas sobrescrevam dados mais recentes.
+
+Apenas os valores padrão conhecidos das habilidades mudam. Os ajustes por servidor de `limites_habilidades` têm prioridade. O campo `sem_limite` distingue vagas ilimitadas de um máximo explícito igual a zero. Quem estiver acima do limite mantém a habilidade. Novas atribuições dependem de vagas.
+
+A visão `habilidades_efetivas` reúne as atribuições manuais e as automáticas sem duplicar titulares. O bot atualiza os grupos de vagas conforme observa os cargos. A consulta de vagas e novas atribuições com cota também verificam os titulares disponíveis no cache do servidor. Registros antigos sem classificação entram na contagem total. A equipe deve conferir os cargos desses membros antes de preencher as últimas vagas de um grupo.
 
 ## Catálogos e configuração
 

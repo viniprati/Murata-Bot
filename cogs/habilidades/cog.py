@@ -3,22 +3,59 @@ import re
 import discord
 from discord.ext import commands
 
+import config
+from database.repositories.habilidades import QUOTAS, SUPERIOR_ONE
 from game import SKILLS, GameError, normalize, skill_id
-from utils import embed, guild_owner, guild_permission, registrar_only, report
+from utils import embed, guild_owner, guild_permission, registrar_only, report, role_ids
+
+from .views import ResetSkills
+
+
+async def refresh_groups(db, guild):
+    ids = set(await db.grouped_users())
+    if hasattr(guild, "get_role") and (role := guild.get_role(SUPERIOR_ONE)):
+        ids.update(member.id for member in role.members if not member.bot)
+    for uid in ids:
+        if member := guild.get_member(uid):
+            await db.sync_skill_group(uid, role_ids(member))
 
 
 class Habilidades(commands.Cog):
+    @commands.command(aliases=["resetarhabilidades", "resetarhab"], ignore_extra=False)
+    @registrar_only()
+    async def resethab(self, ctx, membro: discord.Member, grupo: str = "todas"):
+        """Remove as habilidades registradas de um membro após confirmação."""
+        scope = normalize(grupo)
+        async with ctx.bot.db.session(ctx.guild.id) as db:
+            snapshot = await db.skill_snapshot(membro.id, scope)
+        if not snapshot[1]:
+            raise GameError("Não há habilidades registradas nessa seleção.")
+        names = "\n".join(f"• {SKILLS[i]['name']}" for i in snapshot[1])
+        await ctx.send(
+            embed=embed(
+                "Confirmar remoção de habilidades",
+                f"{membro.mention} · {scope}\n{names}\n\nOs benefícios de cargos e as maestrias serão mantidos.",
+            ),
+            view=ResetSkills(ctx, membro, scope, snapshot),
+        )
+
     @commands.command()
     async def hablist(self, ctx):
         """Lista IDs e vagas de todas as habilidades."""
         async with ctx.bot.db.session(ctx.guild.id) as db:
+            await refresh_groups(db, ctx.guild)
             counts = await db.counts()
         lines = []
         for i, skill in SKILLS.items():
             used, maximum = counts[i]
             extra = " • extra" if skill["extra"] else ""
+            if i in QUOTAS:
+                a, b = QUOTAS[i]
+                extra += (
+                    f" · humanos {a}, onis {b}" if i in (8, 25) else f" · comuns {a}, quebra {b}"
+                )
             lines.append(
-                f"`{i:02d}` {skill['emoji']} {skill['name']} • {skill['group']}{extra} · **{used}/{maximum}**"
+                f"`{i:02d}` {skill['emoji']} {skill['name']} • {skill['group']}{extra} · **{used}/{maximum if maximum is not None else '∞'}**"
             )
         await ctx.send(embed=embed("📚 Habilidades • uso por servidor", "\n".join(lines)))
 
@@ -36,12 +73,17 @@ class Habilidades(commands.Cog):
             text = text.partition(" ")[2]
         skill = skill_id(text)
         async with ctx.bot.db.admin(ctx.guild.id, ctx.author.id, ctx.invoked_with.lower()) as db:
-            used, maximum = await db.change_skill(member.id, skill, remove)
+            if not remove and (skill in QUOTAS or skill in (11, 14)):
+                await refresh_groups(db, ctx.guild)
+            roles = role_ids(member)
+            if ctx.guild.id == config.TEST_GUILD_ID and roles.isdisjoint(config.CLASSES):
+                roles.add(config.ONI if SKILLS[skill]["group"] == "Oni" else config.HUMAN)
+            used, maximum = await db.change_skill(member.id, skill, remove, roles=roles)
         action = "removida" if remove else "adicionada"
         await report(
             ctx,
             f"Habilidade {action}",
-            f"{member.mention} • #{skill} **{SKILLS[skill]['name']}**\nUso no servidor · {used}/{maximum}",
+            f"{member.mention} • #{skill} **{SKILLS[skill]['name']}**\nUso no servidor · {used}/{maximum if maximum is not None else '∞'}",
         )
 
     @commands.command(ignore_extra=False)
@@ -83,6 +125,7 @@ class Habilidades(commands.Cog):
     async def registrarhab(self, ctx, membro: discord.Member):
         """Confere o registro automático de um membro."""
         async with ctx.bot.db.session(ctx.guild.id) as db:
+            await db.sync_skill_group(membro.id, role_ids(membro))
             ids = await db.skills(membro.id)
         summary = ", ".join(SKILLS[i]["name"] for i in ids) or "Nenhuma habilidade."
         await ctx.send(

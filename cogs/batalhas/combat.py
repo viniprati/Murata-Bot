@@ -4,8 +4,8 @@ import random
 import re
 
 from cogs.tecnicas.catalog import TECHNIQUES, check_access, technique_key
-from config import ONI
-from game import STATUS_ROLES, GameError, load_data, normalize
+from config import MUZAN, ONI
+from game import STATUS_ROLES, GameError, character_class, load_data, normalize
 
 FIGHT = load_data("luta")
 MOVES = load_data("golpes_luta")
@@ -20,7 +20,7 @@ def start_fight(player, roles, enemy):
         raise GameError("Escolha oni1, oni2, oni3, oni4, oni5, oni6 ou oni8.")
     if min(player["Vida"], player["Velocidade"]) <= 0:
         raise GameError("Peça a um registrador para preencher Vida e Velocidade antes de lutar.")
-    if ONI in roles:
+    if character_class(roles) in (ONI, MUZAN):
         resource = "Energia"
         recovery = max((FIGHT["recovery"].get(str(r), 70) for r in roles), default=70)
     else:
@@ -54,7 +54,13 @@ def known_abilities(roles, skills):
     return names
 
 
+def stunned(state):
+    return state["resource"] == "Energia" and state["pool"] == 0 and state["capacity"] > 0
+
+
 def verify_move(state, name, uid, roles, moves=MOVES, *, guild_id=None):
+    if stunned(state):
+        raise GameError("Sem energia. Use Descansar para passar o turno de atordoamento.")
     if name not in moves or name not in TECHNIQUES:
         raise GameError("Golpe indisponível no modo automático. Consulte o botão Habilidades.")
     move = moves[name]
@@ -83,12 +89,16 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
         return
     if action not in ("atacar", "defender", "desviar", "recuperar", "tecnica"):
         raise GameError("Ação inválida para esta rodada.")
+    if stunned(state) and action != "recuperar":
+        raise GameError("Sem energia. Use Descansar para passar o turno de atordoamento.")
     move = {}
-    power = state["attack"]
+    power = state["attack"] + state["strength"]
     if action == "tecnica":
         technique = technique_key(technique or "")
         move = verify_move(state, technique, uid, roles, moves, guild_id=guild_id)
         power = move["damage"] + state["strength"]
+        if move.get("double_at_40") and state["hp"] * 100 <= state["maximum"] * 40:
+            power *= 2
         state["used"][technique] = state["used"].get(technique, 0) + 1
         state["ready"][technique] = state["turn"] + move.get("cooldown", 0) + 1
         state["pool"] -= move["cost"]
@@ -104,9 +114,16 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
     if action in ("atacar", "tecnica"):
         hit = power
         if enemy_action == "defender" and not move.get("unblockable"):
-            hit = 0 if defense >= 6 else (power + 1) // 2
+            hit = (
+                (power * move.get("blocked_percent", 0) + 99) // 100
+                if defense >= 6
+                else (power + 1) // 2
+            )
         if enemy_action == "desviar" and defense >= 7 and not move.get("unavoidable"):
-            hit = 0
+            percent = move.get("dodged_percent", 0)
+            if move.get("first_dodge_percent") and state["used"][technique] == 1:
+                percent = move["first_dodge_percent"]
+            hit = (power * percent + 99) // 100
     elif action == "defender":
         damage = 0 if reaction >= 6 else (damage + 1) // 2
     elif action == "desviar" and damage and reaction >= 7:
@@ -122,7 +139,11 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
         state["log"] += " O oni caiu! Use **Decapitar** para finalizar."
     elif state["hp"] == 0:
         state["end"] = "☠️ Derrota"
+    elif move.get("cost") and state["pool"] == 0 and state["resource"] == "Fôlego":
+        state["end"] = "💨 Desmaio por falta de fôlego"
     else:
+        if stunned(state):
+            state["log"] += " Sem energia. Use Descansar para passar um turno atordoado."
         state["turn"] += 1
 
 

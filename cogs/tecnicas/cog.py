@@ -4,6 +4,7 @@ from cogs.tecnicas.catalog import (
     ALIASES,
     FAMILIES,
     GUIDES,
+    PARTIAL_BREATHS,
     TECHNIQUES,
     category_key,
 )
@@ -13,12 +14,12 @@ from .views import catalog_embed, guide_embed, send_technique, technique_list
 
 
 class Tecnicas(commands.Cog):
-    @commands.command(aliases=["guias", *("guia-" + name for name in GUIDES)])
+    @commands.command(aliases=["guias", *("guia-" + name for name in (*GUIDES, *PARTIAL_BREATHS))])
     async def guia(self, ctx, *, estilo: str = ""):
         """Mostra as formas e comandos de uma respiração ou arte."""
         name = ctx.invoked_with.lower()
         key = category_key(name[5:] if name.startswith("guia-") else estilo)
-        if key in GUIDES:
+        if key in GUIDES or key in PARTIAL_BREATHS:
             result = guide_embed(key, ctx.author, ctx.prefix)
         else:
             result = catalog_embed(ctx.prefix, guides=True)

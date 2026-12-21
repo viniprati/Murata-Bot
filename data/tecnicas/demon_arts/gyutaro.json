@@ -59,6 +59,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Enzan Senkai - Tobi Chigama - Zangai](https://cdn.discordapp.com/attachments/873222931159855115/967045764553519134/b98cf63fbdf648ad8a045b5e30ddc9e971ea2c78r1-400-224_hq.gif?ex=669eff4d&is=669dadcd&hm=679b6893045c56d7e3b27825bc191b491c626a7d1d47e1f87455b589879907aa&)\" — Hematocinese.\nㅤ\n➤ [📖] - O usuário libera de seu corpo decapitado diversas lâminas com o que resta de seu sangue para destruir e matar tudo ao seu redor.\nㅤ\n➤ [❤️] - Adversário perde 350.000 de HP.\n➤ [🧪] - Adversário perde 100.000 de HP adicionais a cada 5 minutos pelo veneno injetado. O veneno pode ser anulado pelo <#1004900295425404950> ou pela técnica \"-nezuko2\".\n➤ [⭕] - Acerta todos os adversários no canal, mas acertará aliados também.\n➤ [💢] - Impossível defender ou desviar. A técnica \"-nezuko4\" é capaz de anular este ataque, mas ela deve ser usada em até 40 segundos a partir da execução válida deste comando.\nㅤ\n➤ [🪡] - É necessário ser decapitado e ser a Lua Superior 6 para usar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1115076689060438016",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     }
   }

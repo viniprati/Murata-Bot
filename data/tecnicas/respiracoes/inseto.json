@@ -43,6 +43,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Gokō no mai: Hyakusoku Jabara](https://imgur.com/a/nW1gHrZ)\" — Respiração do Inseto.\nㅤ\n➤ [📖] - Uma técnica onde o usuário usa de toda a velocidade para correr num padrão de zigue-zague para confundir o oponente e criar uma abertura para poder atravessar diretamente o pescoço do oponente e injetar veneno o bastante para matá-lo, com a força e poder deste golpe sendo aprimorado ainda mais pelo impulso. De tão poderosa, esta técnica pode destruir uma ponte de madeira.\nㅤ\n➤ [⭐] - Usuário causará +10.000 de dano no próximo ataque.\n➤ [💢] - O próximo ataque do usuário será impossível de desviar.\n➤ [❗] - Apenas ataques com dano de 110.000 ou abaixo na forma original podem ser usados posteriormente a esta forma. {Apenas a respiração da serpente é exceção a esta regra. Formas da respiração da pedra não poderão ser usadas após esta.}\n➤ [💨] - Usuário gastou 70.000 de fôlego no uso da técnica.\n➤ [❗] - Não gasta turno de ataque.\n➤ [🦋] - Para utilizar a forma, é necessário ter 800.000 de velocidade.\n➤ [📌] - Usável apenas 2 vezes em batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014643570747117620",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "inseto5": {

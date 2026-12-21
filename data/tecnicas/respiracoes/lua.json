@@ -58,6 +58,18 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Yakkyō - Dzukibae](https://media.discordapp.net/attachments/919665780289855508/1264703110425874442/1000.png?ex=669ed60e&is=669d848e&hm=14928d2dd44d1ff89e35e5a5bfd0ad279517599262f1de71eae9610e34873d49&=&format=webp&quality=lossless&width=399&height=468)\" — Respiração da Lua, 7ª Forma.\nㅤ\n➤ [📖] - Usando sua katana modificada, o usuário executa um corte frontal crescente que libera numerosos cortes retos e curvados que se expandem ainda mais.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [⭐] - Ao desviar parcialmente desta forma, os adversários perderão o turno de ataque.\n➤ [💨] - Usuário gastou 100.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 350.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha, mas acertará seus aliados também.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 3 vezes em batalha\nㅤ\n➤ [🌙] - É necessário ter a kekkijutsu das Luas Caóticas e ter utilizado o comando \"-nichirin-carne1\" para utilizar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1053340029822455909",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "lua7": {
@@ -65,6 +77,18 @@
         {
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Getsuryū Rinbi](https://media.discordapp.net/attachments/919665780289855508/1264705528639000707/latest.png?ex=669ed84f&is=669d86cf&hm=8cdc6422da5b8b677e5f5c1b000ab7d9dedc178089e9604884e5af2d6349f143&=&format=webp&quality=lossless&width=304&height=468)\" — Respiração da Lua, 8ª Forma.\nㅤ\n➤ [📖] - Usando sua katana modificada, o usuário executa um enorme corte curvado de longa distância que cria múltiplas luas crescentes por todo seu caminho.\nㅤ\n➤ [❤️] - Adversário perde 80.000 de HP.\n➤ [💨] - Usuário gastou 80.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 600.000 de velocidade para tentar reagir ao golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [📌] - Sem limite para uso, mas deve-se esperar 1 turno para usar novamente.\nㅤ\n➤ [🌙] - É necessário ter a kekkijutsu das Luas Caóticas e ter utilizado o comando \"-nichirin-carne1\" para utilizar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1053340029822455909",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     },
@@ -74,6 +98,18 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kudaridzuki - Renmen](https://media.discordapp.net/attachments/919665780289855508/1264706553928487013/1000.png?ex=669ed943&is=669d87c3&hm=943df4f6ed9c46168f6d5eb4a507c16c31ff4d86c15ad50aa1cecd95e3f84ac4&=&format=webp&quality=lossless&width=301&height=467)\" — Respiração da Lua, 9ª Forma.\nㅤ\n➤ [📖] - Usando sua katana modificada, o usuário executa múltiplos golpes curvados próximos um do outro, que deixam múltiplas luas crescentes por todo o caminho.\nㅤ\n➤ [❤️] - Adversário perde 100.000 de HP.\n➤ [💨] - Usuário gastou 110.000 de fôlego no uso da técnica.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível desviar.\n➤ [📌] - Usável 4 vezes em batalha, mas deve-se esperar 2 turnos para usar novamente.\nㅤ\n➤ [🌙] - É necessário ter a kekkijutsu das Luas Caóticas e ter utilizado o comando \"-nichirin-carne1\" para utilizar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1053340029822455909",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "lua9": {
@@ -81,6 +117,18 @@
         {
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Senmenzan - Ragetsu](https://media.discordapp.net/attachments/919665780289855508/1264708423057145877/latest.png?ex=669edb01&is=669d8981&hm=2847551ddb891c7aef77aa3d102120954eb6fd526d6047b02e50f526101cb904&=&format=webp&quality=lossless&width=299&height=468)\" — Respiração da Lua, 10ª Forma.\nㅤ\n➤ [📖] - Usando sua katana modificada, o usuário cria três cortes circulares similares a serras com luas crescentes seguindo todo o movimento dos golpes.\nㅤ\n➤ [❤️] - Adversário perde 150.000 de HP.\n➤ [🩸] - Adversário perde 20.000 HP adicionais por [2 turnos] pelo sangramento causado.\n➤ [💨] - Usuário gastou 90.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 450.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta até 2 adversários em batalha caso o usuário queira. Se usado desta forma, ambos os adversários receberão metade do dano total desta técnica. {O usuário pode escolher usar este efeito ou não}.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 1 turno para usar novamente..\nㅤ\n➤ [🌙] - É necessário ter a kekkijutsu das Luas Caóticas e ter utilizado o comando \"-nichirin-carne1\" para utilizar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1053340029822455909",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     },
@@ -90,6 +138,18 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Kyōhen - Tenman Sengetsu](https://media.discordapp.net/attachments/919665780289855508/1264715424746962945/latest.png?ex=669ee186&is=669d9006&hm=9c567e89cf32bcd9a9e59c870d37d405c31d143816685fa6efe187938f02474e&=&format=webp&quality=lossless&width=445&height=467)\" — Respiração da Lua, 14ª Forma.\nㅤ\n➤ [📖] - Usando sua katana alterada, o usuário executa múltiplos cortes curvados que se expandem em todas as direções que crescem incrementalmente em tamanho, criando um vórtice omnidirecional de luas crescentes que rodeiam o usuário.\nㅤ\n➤ [❤️] - Adversário perde 200.000 de HP.\n➤ [💨] - Usuário gastou 125.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 1.000.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 2 turnos para usar novamente.\nㅤ\n➤ [🌙] - É necessário ter a kekkijutsu das Luas Caóticas e ter utilizado o comando \"-nichirin-carne1\" para utilizar esta técnica.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1053340029822455909",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "lua11": {
@@ -97,6 +157,18 @@
         {
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Gekkō - Katawaredzuki](https://media.discordapp.net/attachments/919665780289855508/1264719016249921556/latest.png?ex=669ee4de&is=669d935e&hm=26019fc6cdb66da28fc64f501c3ecc6e59ef2bddfe136ffb9eb1a37879068250&=&format=webp&quality=lossless&width=412&height=468)\" — Respiração da Lua, 16ª Forma.\nㅤ\n➤ [📖] - Usando sua katana alterada, o usuário a movimenta para cima, criando seis cortes curvados que caem vários metros afrente de si, sendo estes tão poderosos a ponto de conseguirem criar crateras com o impacto.\nㅤ\n➤ [❤️] - Adversário perde 50.000 de HP para cada acerto.\n➤ [🎲] - Usuário deverá usar um roll 6 para saber quantos golpes conseguiu lançar.\n➤ [💨] - Usuário gastou 150.000 de fôlego no uso da técnica.\n➤ [⚡️] - É necessário ter 900.000 de velocidade para tentar desviar do golpe.\n➤ [⭕] - Acerta todos os adversários em batalha.\n➤ [💢] - Impossível defender.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 1 turno para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1053340029822455909",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     }

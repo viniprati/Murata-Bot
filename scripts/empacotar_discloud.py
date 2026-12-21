@@ -8,7 +8,16 @@ from zipfile import ZIP_DEFLATED, ZipFile
 from dotenv import dotenv_values
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("discloud.config", "main.py", "config.py", "game.py", "utils.py", "requirements.txt")
+FILES = (
+    "discloud.config",
+    "main.py",
+    "config.py",
+    "game.py",
+    "equipamentos.py",
+    "maestrias.py",
+    "utils.py",
+    "requirements.txt",
+)
 PATTERNS = ("cogs/**/*.py", "data/**/*.json", "database/**/*.py", "database/migrations/*.sql")
 
 

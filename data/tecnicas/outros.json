@@ -172,7 +172,8 @@
       "requires": [
         {
           "roles": [
-            "1231955623424426065",
+            "1053340029822455909",
+            "1046456972326731846",
             "1126163200728105070",
             "886386400197500969",
             "886394311690829864",
@@ -192,7 +193,8 @@
       "requires": [
         {
           "roles": [
-            "1231955623424426065",
+            "1053340029822455909",
+            "1046456972326731846",
             "1126163200728105070",
             "886386400197500969",
             "886394311690829864",
@@ -212,7 +214,8 @@
       "requires": [
         {
           "roles": [
-            "1231955623424426065",
+            "1053340029822455909",
+            "1046456972326731846",
             "1126163200728105070",
             "886386400197500969",
             "886394311690829864",
@@ -475,6 +478,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Invocou um peixe a partir de um vaso de sua [kekkijutsu!](https://media.discordapp.net/attachments/979141953478348862/1200609987374882848/Demon20Slayer20treta20do20PEixe20CGI.png?ex=65c6ce2f&is=65b4592f&hm=0b945161ab6da32edf09d487f62198bee48e6341868f607d367e8d39a38e40e0&)\nㅤ\n➤ [❤️] - O peixe possuí 280.000 de HP.\n➤ [⭐] - Ao ser invocado, o peixe atacará imediatamente o adversário, causando 70.000 de dano num ataque impossível defender.\n➤ [⛓️] - Sendo acertado por este ataque, o adversário ficará imobilizado, não podendo reagir ao próximo ataque. {Técnicas HK ou Stun não poderão ser usadas}.\n➤ [⚡️] - A cada 2 turnos, o peixe defenderá ou desviará do ataque adversário.\n➤ [📈] - Caso o peixe não seja morto dentro de 3 turnos, seus ataques causarão +10.000 de dano e ele reagirá aos ataques 1 turno mais cedo.\n➤ [📌] - Usável apenas 2 vezes em batalha, mas deve-se esperar 5 turnos para usar novamente.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1115076542394019943",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "trocar-corpo": {
@@ -496,6 +512,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Imbuiu o próprio sangue nos seus fios, [aumentando sua força e resistência.](https://cdn.discordapp.com/attachments/1041443384339992596/1104177345411174510/b900a6650dc203504c38ec52ec71c88f.gif?ex=669ee149&is=669d8fc9&hm=5cbd9664c40e319ae927b16c50260b5cff7f89e8f42428f24b08d3458c885801&)\nㅤ\n➤ [📖] - O usuário passa a criar fios vermelhos que contém seu próprio sangue, os deixando ainda mais afiados e aumentando sua resistência.\nㅤ\n➤ [💪] - Usuário causará +10.000 de dano em todas as técnicas ataques de sua kekkijutsu, incluindo aquelas que não contam força.\n➤ [🛡️] - O usuário ganha uma resistência de 10.000.\n➤ [🔓] - Técnicas desbloqueadas: \"-rui4\", \"-rui5\", \"-rui6\" e \"-rui7\".\n➤ [📌] - Usável apenas 1 vez por batalha. Não pode ser desativado.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014650739064328223",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "zohakuten": {
@@ -504,6 +533,19 @@
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ninchi Yūgō](https://media.discordapp.net/attachments/910564946511810592/1265517635966210088/Zohakuten_and_his_wooden_dragons.gif?ex=66a1cca4&is=66a07b24&hm=734a4c81b609ba423d5b310df49de5b7de2ff776b991614fd67024e2e50a0307&=)\" — Manipulação de Carne.\nㅤ\n➤ [📖] - O clone que representa a raiva do usuário manipula a carne dos outros clones e se funde a eles, dando origem ao clone que representa a emoção do ódio do usuário. Sendo este, claro, mais poderoso que todos os clones anteriores.\nㅤ\n➤ [❤️] - Este clone possui 40% do HP máximo do usuário. Para usar deste comando, é necessário que todos os clones do comando \"-hantengu1\" estejam mortos.\n➤ [🔓] - Técnicas desbloqueadas: \"-hantengu7\", \"-hantengu8\" e \"-hantengu9\". A técnica \"-hantengu7\" poderá ser usada mesmo que o clone já esteja morto. Já as outras, não.\n➤ [❗] - Usuário poderá usar apenas as técnicas deste clone enquanto ele estiver vivo.\n➤ [⚡️] - O clone pode desviar ou defender ataques, porém poderá utilizar técnicas apenas desta kekkijutsu e o reflexo de um nível inferior ao do usuário. Além disso, também poderá se regenerar, usando a regeneração de um nível inferior ao do usuário.\n➤ [📌] - Usável apenas 1 vez por batalha.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
         }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014649625707298847",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
+        }
       ]
     },
     "urami": {
@@ -511,6 +553,19 @@
         {
           "weight": 1,
           "text": "**【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】\nㅤ\n➥ — {autor} - Usou... \"[Ikidōri](https://media.discordapp.net/attachments/919665780289855508/1265522732372590613/1000.png?ex=66a1d163&is=66a07fe3&hm=27f9c5baf3a63dadf79d9105e4e5388ae8ec09ecd9a581dcafd9b29e28898856&=&format=webp&quality=lossless&width=831&height=468))\" — Manipulação de Carne.\nㅤ\n➤ [📖] - O último recurso do usuário é um clone que representa a personificação do seu próprio ressentimento. Ele serve como uma \"armadura\" que envolve todo o usuário escondendo-o diretamente em seu coração, sendo capaz de momentaneamente proteger o usuário até mesmo do sol.\nㅤ\n➤ [❤️] - Este clone possui 250.000 de HP. O usuário que o invocou recupera 100.000 de HP.\n➤ [⛓️] - Pode ser usado para reagir a decapitação, fazendo a presença demoníaca deste clone surgir repentinamente e paralisar o adversário por 1 turno. {Caso não seja usado desta forma, este efeito não se aplica}.\n➤ [❤️] - A cada 2 turnos, o clone atacará o adversário, causando 70.000 de dano impossível de ser defendido.\n➤ [⚡️] - Este clone não pode reagir a nenhum ataque. O usuário não poderá atacar no mesmo turno que ele.\n➤ [📌] - Usável apenas 1 vez por batalha, mas apenas quando o clone do comando \"-zohakuten\" estiver morto.\nㅤ\n【 🌙 】━━━━━≼◦Night Vision◦≽━━━━━【 🌙 】**"
+        }
+      ],
+      "requires": [
+        {
+          "roles": [
+            "1014649625707298847",
+            "1046456972326731846",
+            "1126163200728105070",
+            "886386400197500969",
+            "886394311690829864",
+            "918688640094330960",
+            "886394537059160075"
+          ]
         }
       ]
     },
