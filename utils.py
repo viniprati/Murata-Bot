@@ -1,4 +1,6 @@
+import asyncio
 import logging
+from contextlib import asynccontextmanager
 
 import discord
 from discord.ext import commands
@@ -7,6 +9,9 @@ import config
 from game import GameError
 
 logger = logging.getLogger(__name__)
+ROLE_UPDATE_TIMEOUT = 10
+# Reserva tempo para o Discord receber a resposta antes de expirar a interação.
+PANEL_DB_WAIT = 1.5
 
 
 def allowed(guild_id):
@@ -66,6 +71,20 @@ def embed(title, description="", color=config.COLOR):
     )
 
 
+def require_embed(ctx):
+    permissions = ctx.bot_permissions
+    can_send = (
+        permissions.send_messages_in_threads
+        if isinstance(ctx.channel, discord.Thread)
+        else permissions.send_messages
+    )
+    if not can_send or not permissions.embed_links:
+        raise GameError(
+            "Preciso de **Enviar mensagens** e **Incorporar links** neste canal. "
+            "Nenhuma alteração foi feita."
+        )
+
+
 def card(data, member):
     color = int(data.get("color", "204c81").lstrip("#"), 16)
     result = embed(data["title"], data["description"].replace("{autor}", member.mention), color)
@@ -101,28 +120,50 @@ async def report(ctx, title, message):
     await ctx.send(embed=result)
 
 
-async def update_role(ctx, member, role_id, *, remove=False):
+@asynccontextmanager
+async def role_session(ctx, member, role_id, *, remove=False, admin=False):
+    """Consulta o Discord antes da transação e confirma o saldo só após mudar o cargo."""
     role = ctx.guild.get_role(role_id)
     if role is None or not role.is_assignable():
         raise GameError(
             "Cargo indisponível. Verifique o ID, a hierarquia e a permissão de gerenciar cargos."
         )
-    # O evento de mudança de cargo pode chegar depois de um segundo comando.
-    member = await ctx.guild.fetch_member(member.id)
-    if (role in member.roles) != remove:
-        raise GameError("O membro não tem esse cargo." if remove else "O membro já tem esse cargo.")
-    change = member.remove_roles if remove else member.add_roles
-    await change(role, reason=f"Murata • {ctx.command} • {ctx.author.id}")
+    # O cache do Discord pode ainda não refletir o último comando do mesmo membro.
+    key = (ctx.guild.id, member.id)
+    async with ctx.bot.role_locks.setdefault(key, asyncio.Lock()):
+        member = await ctx.guild.fetch_member(member.id)
+        roles = role_ids(member)
+        if (role_id in roles) != remove:
+            raise GameError(
+                "O membro não tem esse cargo." if remove else "O membro já tem esse cargo."
+            )
+        async with ctx.bot.db.session(
+            ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower(), admin=admin
+        ) as db:
+            yield db, roles
+            change = member.remove_roles if remove else member.add_roles
+            try:
+                # A alteração precisa terminar antes do commit. Limita a espera com o banco preso.
+                async with asyncio.timeout(ROLE_UPDATE_TIMEOUT):
+                    await change(role, reason=f"Murata • {ctx.command} • {ctx.author.id}")
+            except TimeoutError as error:
+                raise GameError(
+                    "O Discord não confirmou a troca de cargo a tempo. "
+                    "O saldo foi mantido. Confira o cargo antes de repetir."
+                ) from error
 
 
 async def interaction_error(interaction, error):
     text = str(error) if isinstance(error, GameError) else "Não consegui atualizar o painel."
     if not isinstance(error, GameError):
         logger.error("Falha na interação", exc_info=error)
-    if interaction.response.is_done():
-        await interaction.followup.send(text, ephemeral=True)
-    else:
-        await interaction.response.send_message(text, ephemeral=True)
+    try:
+        if interaction.response.is_done():
+            await interaction.followup.send(text, ephemeral=True)
+        else:
+            await interaction.response.send_message(text, ephemeral=True)
+    except discord.HTTPException:
+        logger.warning("Não consegui responder à interação %s", interaction.id)
 
 
 class GameView(discord.ui.View):

@@ -14,7 +14,7 @@ from game import (
     use_item,
     weighted_choice,
 )
-from utils import card, embed, profile_roles, update_role
+from utils import card, embed, profile_roles, require_embed, role_session
 
 TABLES = load_data("rolls")
 ROLL_ALIASES = {
@@ -38,15 +38,17 @@ class Inventario(commands.Cog):
         trigger = ctx.invoked_with.lower()
         name = ROLL_ALIASES.get(trigger, normalize(trigger))
         if name == "marca" and argumento:
+            from cogs.tecnicas.catalog import category_key
             from cogs.tecnicas.views import send_technique
 
-            await send_technique(ctx, "marca-" + normalize(argumento))
+            await send_technique(ctx, "marca-" + category_key(argumento))
             return
         if argumento:
             raise GameError(f"Use `{ctx.prefix}{trigger}` sem argumentos.")
         if name not in ROLLS:
             await ctx.send(embed=card(TABLES["rolls-iniciais"][0], ctx.author))
             return
+        require_embed(ctx)
         field = ROLLS[name]
         outcome = weighted_choice(TABLES[name])
         result = card(outcome, ctx.author)
@@ -59,7 +61,13 @@ class Inventario(commands.Cog):
             await db.save(ctx.author.id, player)
         if name != "marca":
             result.add_field(name="Rolls restantes", value=f"{name} · {player[field]}")
-        await ctx.send(embed=result)
+        try:
+            await ctx.send(embed=result)
+        except discord.HTTPException as error:
+            raise GameError(
+                "O roll foi salvo, mas não consegui exibir o resultado. "
+                "Use `!ultimo-roll` para consultá-lo sem gastar outro."
+            ) from error
 
     @commands.command(name="ultimo-roll", aliases=["ultimoroll"])
     async def ultimo_roll(self, ctx):
@@ -75,6 +83,7 @@ class Inventario(commands.Cog):
         """Doa rolls ou consumíveis. Aceita a quantidade all."""
         if membro.bot:
             raise GameError("Bots não podem receber doações.")
+        require_embed(ctx)
         field = field_name(item, DONATABLE)
         amount = await ctx.bot.db.donate(ctx.guild.id, ctx.author.id, membro.id, field, quantidade)
         await ctx.send(
@@ -87,19 +96,32 @@ class Inventario(commands.Cog):
     @commands.command(ignore_extra=False)
     async def usar(self, ctx, item: str, quantidade: int = 1):
         """Usa timeskip, halfskip, statusextra, slotfam ou slotrk."""
+        require_embed(ctx)
         field = field_name(item, ITEMS)
-        async with ctx.bot.db.session(
-            ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower()
-        ) as db:
+
+        async def consume(db, roles):
             player = await db.player(ctx.author.id)
-            amount, effect = use_item(player, profile_roles(ctx.author), field, quantidade)
+            amount, effect = use_item(player, roles, field, quantidade)
             await db.save(ctx.author.id, player)
-            if field in config.SLOT_ROLES:
-                await update_role(ctx, ctx.author, config.SLOT_ROLES[field])
+            return amount, effect, player[field]
+
+        if field in config.SLOT_ROLES:
+            # Evita consultar o Discord sem saldo. A transação confere o saldo novamente.
+            async with ctx.bot.db.session(ctx.guild.id) as db:
+                player = await db.player(ctx.author.id)
+                if quantidade != 1 or player[field] < 1:
+                    raise GameError(f"Use um slot por vez. Você tem {player[field]} de {field}.")
+            async with role_session(ctx, ctx.author, config.SLOT_ROLES[field]) as (db, roles):
+                amount, effect, remaining = await consume(db, roles)
+        else:
+            async with ctx.bot.db.session(
+                ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower()
+            ) as db:
+                amount, effect, remaining = await consume(db, profile_roles(ctx.author))
         await ctx.send(
             embed=embed(
                 f"🎒 {amount} × {field}",
-                f"{ctx.author.mention} • {effect}\nRestam **{player[field]}**.",
+                f"{ctx.author.mention} • {effect}\nRestam **{remaining}**.",
             )
         )
 

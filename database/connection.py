@@ -5,6 +5,8 @@ from pathlib import Path
 
 import aiosqlite
 
+from game import GameError
+
 from .migrate import migrate
 from .repositories import Guild
 
@@ -16,8 +18,11 @@ class Database:
         self.conn = None
 
     async def open(self, *, preview=False):
-        if self.conn is not None:
-            return
+        async with self._lock:
+            if self.conn is None:
+                self.conn = await self._connect(preview)
+
+    async def _connect(self, preview):
         if sqlite3.sqlite_version_info < (3, 37):
             raise RuntimeError(
                 f"O Murata exige SQLite 3.37 ou superior. Versão atual {sqlite3.sqlite_version}."
@@ -25,29 +30,38 @@ class Database:
         path = Path(":memory:") if preview else self.path
         if not preview:
             path.parent.mkdir(parents=True, exist_ok=True)
-        self.conn = await aiosqlite.connect(path, timeout=10)
+        conn = await aiosqlite.connect(path, timeout=10)
         try:
             # A prévia do importador também simula as migrações, sem alterar o arquivo original.
             if preview and self.path.is_file():
                 uri = self.path.resolve().as_uri() + "?mode=ro"
                 async with aiosqlite.connect(uri, uri=True) as source:
-                    await source.backup(self.conn)
-            await self.conn.execute("PRAGMA foreign_keys=ON")
-            await self.conn.execute_fetchall("PRAGMA journal_mode=WAL")
-            await migrate(self.conn, path)
+                    await source.backup(conn)
+            await conn.execute("PRAGMA foreign_keys=ON")
+            await conn.execute_fetchall("PRAGMA journal_mode=WAL")
+            await migrate(conn, path)
+            return conn
         except BaseException:
-            await self.close()
+            await conn.close()
             raise
 
     async def close(self):
-        if self.conn:
-            await self.conn.close()
-            self.conn = None
+        async with self._lock:
+            if self.conn is not None:
+                await self.conn.close()
+                self.conn = None
 
     @asynccontextmanager
-    async def session(self, guild, *, actor=None, command=None, admin=False):
+    async def session(self, guild, *, actor=None, command=None, admin=False, wait_timeout=None):
         # Evita que corrotinas compartilhem a mesma transação.
-        async with self._lock:
+        try:
+            async with asyncio.timeout(wait_timeout):
+                await self._lock.acquire()
+        except TimeoutError as error:
+            raise GameError("O banco está ocupado. Tente de novo em instantes.") from error
+        try:
+            if self.conn is None:
+                raise RuntimeError("A conexão com o banco está fechada.")
             try:
                 await self.conn.execute("BEGIN IMMEDIATE")
                 repo = Guild(self.conn, guild, actor=actor, command=command, admin=admin)
@@ -57,6 +71,8 @@ class Database:
             except BaseException:
                 await self.conn.rollback()
                 raise
+        finally:
+            self._lock.release()
 
     def admin(self, guild, actor, command):
         return self.session(guild, actor=actor, command=command, admin=True)
