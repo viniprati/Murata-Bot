@@ -1,8 +1,10 @@
+import asyncio
 from types import SimpleNamespace
-from unittest.mock import AsyncMock
+from unittest.mock import AsyncMock, Mock
 
 import discord
 import pytest
+from discord.ext import commands
 
 import config
 from cogs.batalhas.combat import (
@@ -151,3 +153,158 @@ async def test_dono_e_mensagem_da_luta(bot, member, invoke):
     async with bot.db.session(1) as db:
         assert await db.panel("luta", member.id) is None
         assert await db.player(member.id) == PLAYER
+
+
+async def test_clique_duplo_avanca_so_um_turno(bot, member, invoke):
+    member.guild_permissions.manage_nicknames = True
+    view = (await invoke("!pvp 5")).call_args.kwargs["view"]
+    button = next(b for b in view.children if "proximo" in b.custom_id)
+
+    def click():
+        return SimpleNamespace(
+            client=bot,
+            user=member,
+            guild_id=1,
+            channel_id=8,
+            message=SimpleNamespace(id=11),
+            data={"custom_id": button.custom_id},
+            response=AsyncMock(is_done=Mock(return_value=False)),
+        )
+
+    first, second = click(), click()
+    await asyncio.gather(button.callback(first), button.callback(second))
+    # O mesmo botão também deve ser recusado se o clique só chegar após a edição.
+    delayed = click()
+    await button.callback(delayed)
+    delayed.response.edit_message.assert_not_awaited()
+    assert "mudou" in delayed.response.send_message.call_args.args[0]
+    async with bot.db.session(1) as db:
+        state = await db.panel("pvp", 8, 11)
+        assert (state["turn"], state["revision"]) == (2, 1)
+    assert sum(i.response.edit_message.await_count for i in (first, second)) == 1
+    assert sum(i.response.send_message.await_count for i in (first, second)) == 1
+
+
+async def test_botao_persistente_recarregado_pelo_discord(bot, member, invoke):
+    member.guild_permissions.manage_nicknames = True
+    view = (await invoke("!pvp")).call_args.kwargs["view"]
+    components = [discord.components.ActionRow(data) for data in view.to_components()]
+    button = next(b for row in components for b in row.children if "proximo" in b.custom_id)
+    await bot.reload_extension("cogs.batalhas")
+    edited = asyncio.Event()
+    interaction = SimpleNamespace(
+        client=bot,
+        user=member,
+        guild_id=1,
+        channel_id=8,
+        message=SimpleNamespace(id=11, flags=discord.MessageFlags(), components=components),
+        data={"custom_id": button.custom_id, "component_type": button.type.value},
+        response=AsyncMock(edit_message=AsyncMock(side_effect=lambda **kwargs: edited.set())),
+    )
+    bot._connection._view_store.dispatch_view(button.type.value, button.custom_id, interaction)
+    await asyncio.wait_for(edited.wait(), 2)
+    async with bot.db.session(1) as db:
+        assert (await db.panel("pvp", 8, 11))["turn"] == 2
+
+
+async def test_falha_no_envio_preserva_apenas_painel_anterior(bot, member):
+    cog = bot.get_cog("Batalhas")
+    ctx = SimpleNamespace(
+        guild=member.guild,
+        author=member,
+        send=AsyncMock(side_effect=TimeoutError),
+        message=SimpleNamespace(id=10),
+    )
+    with pytest.raises(TimeoutError):
+        await cog.open_panel(ctx, "pvp", 8, "5")
+    async with bot.db.session(1) as db:
+        assert await db.panel("pvp", 8) is None
+        await db.save_panel("pvp", 8, 7, {"turn": 4, "fighters": {}, "limit": 5})
+    with pytest.raises(TimeoutError):
+        await cog.open_panel(ctx, "pvp", 8, "retomar")
+    async with bot.db.session(1) as db:
+        assert (await db.panel("pvp", 8, 7))["turn"] == 4
+    ctx.send = AsyncMock(return_value=SimpleNamespace(id=11))
+    await cog.open_panel(ctx, "pvp", 8, "retomar")
+    async with bot.db.session(1) as db:
+        assert (await db.panel("pvp", 8, 11))["turn"] == 4
+        with pytest.raises(GameError, match="substituído"):
+            await db.panel("pvp", 8, 7)
+
+
+async def test_missao_legada_incompleta_permite_reset(bot, member, invoke):
+    async with bot.db.session(1) as db:
+        await db.save_panel("luta", member.id, 7, {"turn": 1})
+    with pytest.raises(commands.CommandInvokeError, match="!luta reset"):
+        await invoke("!luta retomar")
+    await invoke("!luta reset")
+    async with bot.db.session(1) as db:
+        assert await db.panel("luta", member.id) is None
+
+
+async def test_painel_ocupado_nao_executa_clique_atrasado(bot, member, invoke, monkeypatch):
+    member.guild_permissions.manage_nicknames = True
+    await invoke("!pvp")
+    cog = bot.get_cog("Batalhas")
+    monkeypatch.setattr("cogs.batalhas.cog.PANEL_DB_WAIT", 0.02)
+    interaction = SimpleNamespace(
+        user=member, guild_id=1, channel_id=8, message=SimpleNamespace(id=11), response=AsyncMock()
+    )
+    async with asyncio.timeout(2), bot.db.session(2):
+        with pytest.raises(GameError, match="ocupado"):
+            await cog.handle(interaction, "pvp", "proximo")
+    async with bot.db.session(1) as db:
+        assert (await db.panel("pvp", 8))["turn"] == 1
+    await cog.handle(interaction, "pvp", "proximo")
+    async with bot.db.session(1) as db:
+        assert (await db.panel("pvp", 8))["turn"] == 2
+
+
+@pytest.mark.parametrize("resume", [False, True])
+async def test_reset_durante_envio_nao_reabre_missao(bot, member, resume):
+    cog = bot.get_cog("Batalhas")
+    async with bot.db.session(1) as db:
+        await db.save(member.id, PLAYER)
+        if resume:
+            await db.save_panel("luta", member.id, 9, start_fight(PLAYER, set(), "oni1"))
+
+    async def send(**kwargs):
+        async with bot.db.admin(1, 100, "resetartudo") as db:
+            await db.reset_all()
+        return SimpleNamespace(id=11, edit=AsyncMock())
+
+    ctx = SimpleNamespace(
+        guild=member.guild, author=member, send=send, message=SimpleNamespace(id=10)
+    )
+    with pytest.raises(GameError, match="encerrad"):
+        await cog.open_panel(ctx, "luta", member.id, "retomar" if resume else "oni1")
+    async with bot.db.session(1) as db:
+        assert await db.panel("luta", member.id) is None
+
+
+async def test_tecnica_usa_mesmo_contador_para_apelidos(bot, member, invoke):
+    member.roles.append(SimpleNamespace(id=1014647922102653008))
+    async with bot.db.session(1) as db:
+        await db.save(member.id, PLAYER | {"Vida": 1000})
+    await invoke("!luta oni8")
+    cog = bot.get_cog("Batalhas")
+    interaction = SimpleNamespace(
+        user=member, guild_id=1, channel_id=8, message=SimpleNamespace(id=11), response=AsyncMock()
+    )
+    for move in ("-chamas1", "Chama 1", "chama1"):
+        await cog.handle(interaction, "luta", "tecnica", {"move": move})
+    with pytest.raises(GameError, match="limite"):
+        await cog.handle(interaction, "luta", "tecnica", {"move": "chamas1"})
+    async with bot.db.session(1) as db:
+        state = await db.panel("luta", member.id)
+        assert state["used"] == {"chama1": 3}
+        assert state["pool"] == 60
+
+
+@pytest.mark.parametrize("name", ["<@123>", "<@99999999999999999999>", "00000000000000000"])
+async def test_pvp_recusa_id_invalido(bot, name):
+    async with bot.db.session(1) as db:
+        with pytest.raises(GameError, match="ID"):
+            await bot.get_cog("Batalhas").add_member(
+                db, {"fighters": {}}, {"name": name, "maximum": "100", "hp": ""}
+            )

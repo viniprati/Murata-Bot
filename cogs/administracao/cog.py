@@ -22,7 +22,7 @@ from utils import (
     registrar_only,
     report,
     role_ids,
-    update_role,
+    role_session,
 )
 
 from .historico import audit_page, transactions_page
@@ -62,12 +62,14 @@ class Administracao(commands.Cog):
         remove = normalize(acao) in ("remove", "remover", "-")
         if not remove and normalize(acao) not in ("add", "adicionar", "+"):
             raise GameError("Use `add` ou `remove`.")
-        async with ctx.bot.db.admin(ctx.guild.id, ctx.author.id, ctx.invoked_with.lower()) as db:
+        async with role_session(ctx, membro, VIP_ROLES[vip], remove=remove, admin=True) as (
+            db,
+            roles,
+        ):
             player = await db.player(membro.id)
             before = player.copy()
             apply_vip(player, vip, remove)
             await db.save(membro.id, player)
-            roles = role_ids(membro)
             if remove:
                 roles.discard(VIP_ROLES[vip])
             else:
@@ -76,7 +78,6 @@ class Administracao(commands.Cog):
             await db.audit(
                 await db.character(membro.id), f"VIP {vip}", int(remove), int(not remove)
             )
-            await update_role(ctx, membro, VIP_ROLES[vip], remove=remove)
         changes = "\n".join(f"{k} · {before[k]} → {v}" for k, v in player.items() if before[k] != v)
         action = "removido" if remove else "concedido"
         await report(ctx, f"VIP {vip.title()} {action}", f"{membro.mention}\n{changes}")

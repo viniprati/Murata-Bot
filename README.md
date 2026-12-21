@@ -59,7 +59,9 @@ Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz,
 | Executar ações | `-agua1`, `-agua 1`, `-soco`, `-desvio2`, `-marca-agua`, `-akaza10` |
 | Lutar em missão | `!luta oni1`, `!luta retomar`, `!luta reset` |
 
-`!marca` consome um roll. `-marca agua` e `-marca-agua` mostram a técnica da marca. Os sorteios da ficha descontam uma tentativa e exibem o resultado. Um registrador continua responsável por aplicar os cargos e os atributos.
+`!marca` consome um roll. `-marca agua` e `-marca-agua` mostram a técnica da marca. Antes de sortear, doar ou usar um item, o Murata verifica se pode enviar mensagens e incorporar links no canal. Se o Discord falhar depois de salvar um sorteio, consulte `!ultimo-roll` antes de tentar de novo. Um registrador continua responsável por aplicar os cargos e os atributos.
+
+Se o membro tiver vários cargos de classe, `!imagemstatus` altera a imagem da classe exibida em `!status`. Humano e Aluno compartilham a mesma imagem.
 
 ## Equipe do servidor
 

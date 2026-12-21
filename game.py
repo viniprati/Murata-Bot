@@ -22,17 +22,29 @@ def normalize(text: str) -> str:
     return "".join(c for c in text if not unicodedata.combining(c))
 
 
+def snowflake(value):
+    if not re.fullmatch(r"[1-9][0-9]{14,18}", str(value)) or int(value) >= 2**63:
+        raise GameError("ID inválido. Use o ID numérico do Discord.")
+    return int(value)
+
+
 def image_url(value: str) -> str:
-    value = value.strip().strip("<>")
+    value = value.strip()
+    if value.startswith("<") and value.endswith(">"):
+        value = value[1:-1]
     try:
         parts = urlsplit(value)
         if (
             parts.scheme in ("https", "http")
             and parts.hostname
-            and not parts.username
+            and parts.username is None
+            and parts.port != 0
+            and not parts.netloc.endswith(":")
             and len(value) <= 2048
-            and not re.search(r"\s", value)
+            and not re.search(r"[\s\x00-\x1f\x7f<>\\]", value)
         ):
+            # A conversão também rejeita rótulos vazios ou longos demais no domínio.
+            parts.hostname.encode("idna")
             return value
     except ValueError:
         pass

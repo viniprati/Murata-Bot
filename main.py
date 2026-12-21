@@ -1,4 +1,5 @@
 import logging
+from weakref import WeakValueDictionary
 
 import discord
 from discord.ext import commands
@@ -25,6 +26,7 @@ class Murata(commands.Bot):
             activity=discord.Game("Night Vision • !ajuda"),
         )
         self.db = Database(path)
+        self.role_locks = WeakValueDictionary()
         self.add_check(self.guild_allowed)
 
     async def guild_allowed(self, ctx):

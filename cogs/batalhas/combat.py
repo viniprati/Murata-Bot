@@ -3,7 +3,7 @@
 import random
 import re
 
-from cogs.tecnicas.catalog import TECHNIQUES, check_access
+from cogs.tecnicas.catalog import TECHNIQUES, check_access, technique_key
 from config import ONI
 from game import STATUS_ROLES, GameError, load_data, normalize
 
@@ -86,6 +86,7 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
     move = {}
     power = state["attack"]
     if action == "tecnica":
+        technique = technique_key(technique or "")
         move = verify_move(state, technique, uid, roles, moves, guild_id=guild_id)
         power = move["damage"] + state["strength"]
         state["used"][technique] = state["used"].get(technique, 0) + 1

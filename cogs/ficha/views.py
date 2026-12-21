@@ -1,3 +1,5 @@
+from contextlib import suppress
+
 import discord
 
 import config
@@ -6,9 +8,11 @@ from game import (
     ROLLS,
     SKILLS,
     STATUS_ROLES,
+    GameError,
     character_class,
+    image_url,
 )
-from utils import OwnerView, embed, role_ids
+from utils import PANEL_DB_WAIT, OwnerView, embed, role_ids
 
 SECTIONS = {"status": "📋 Status", "habilidades": "🔮 Habilidades", "itens": "🎒 Itens"}
 ROLE_LABELS = {
@@ -26,9 +30,14 @@ def render(member, player, skills, section, affiliations=None):
     result = embed(f"{SECTIONS[section]} • {member.display_name}", f"{member.mention} · {label}")
     result.set_thumbnail(url=member.display_avatar.url)
     if player.get(picture):
-        result.set_image(url=player[picture])
+        # Fichas antigas podem conter "0" ou "nil" no lugar de uma aparência.
+        with suppress(GameError):
+            result.set_image(url=image_url(player[picture]))
     if player.get("Cor"):
-        result.color = int(player["Cor"].lstrip("#"), 16)
+        with suppress(ValueError):
+            color = int(player["Cor"].removeprefix("#"), 16)
+            if 0 <= color <= 0xFFFFFF:
+                result.color = color
     if section == "itens":
         rolls = [f"{name.capitalize()} · **{player[key]}**" for name, key in ROLLS.items()]
         items = [f"{name} · **{player[name]}**" for name in ITEMS]
@@ -101,23 +110,24 @@ class ProfileView(OwnerView):
             button.callback = self.navigate
             self.add_item(button)
 
-    async def page(self, section):
+    async def page(self, section, *, wait_timeout=None):
+        member = self.member.guild.get_member(self.member.id) or self.member
+        links = None
+        async with self.db.session(self.member.guild.id, wait_timeout=wait_timeout) as db:
+            if section == "status":
+                await db.sync_roles(member.id, role_ids(member))
+                links = await db.affiliations(member.id)
+            player = await db.player(self.member.id)
+            skills = await db.skills(member.id) if section == "habilidades" else []
         for button in self.children:
             button.style = (
                 discord.ButtonStyle.primary
                 if button.custom_id == section
                 else discord.ButtonStyle.secondary
             )
-        member = self.member.guild.get_member(self.member.id) or self.member
-        links = None
-        async with self.db.session(self.member.guild.id) as db:
-            if section == "status":
-                await db.sync_roles(member.id, role_ids(member))
-                links = await db.affiliations(member.id)
-            player = await db.player(self.member.id)
-            skills = await db.skills(self.member.id)
         return render(member, player, skills, section, links)
 
     async def navigate(self, interaction):
         section = interaction.data["custom_id"]
-        await interaction.response.edit_message(embed=await self.page(section), view=self)
+        result = await self.page(section, wait_timeout=PANEL_DB_WAIT)
+        await interaction.response.edit_message(embed=result, view=self)

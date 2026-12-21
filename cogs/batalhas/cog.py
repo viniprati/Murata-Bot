@@ -1,4 +1,5 @@
 import asyncio
+import logging
 import re
 from weakref import WeakValueDictionary
 
@@ -6,6 +7,7 @@ import discord
 from discord.ext import commands
 
 from cogs.batalhas.combat import (
+    FIGHT,
     add_fighter,
     known_abilities,
     number,
@@ -14,10 +16,12 @@ from cogs.batalhas.combat import (
     update_pvp,
     verify_move,
 )
-from game import GameError, normalize
-from utils import allowed, embed, is_registrar, registrar_only, role_ids
+from game import GameError, normalize, snowflake
+from utils import PANEL_DB_WAIT, allowed, embed, is_registrar, registrar_only, role_ids
 
-from .views import BUTTONS, FORMS, BattleView, PanelForm, fight_embed, pvp_embed
+from .views import BUTTONS, FORMS, BattleButton, BattleView, PanelForm, fight_embed, pvp_embed
+
+logger = logging.getLogger(__name__)
 
 
 class Batalhas(commands.Cog):
@@ -27,15 +31,24 @@ class Batalhas(commands.Cog):
         self.views = [BattleView(self, kind) for kind in BUTTONS]
 
     async def cog_load(self):
+        self.bot.add_dynamic_items(BattleButton)
         for view in self.views:
             self.bot.add_view(view)
 
     async def cog_unload(self):
+        self.bot.remove_dynamic_items(BattleButton)
         for view in self.views:
             view.stop()
 
     def lock(self, kind, guild, owner):
         return self.locks.setdefault((kind, guild, owner), asyncio.Lock())
+
+    @staticmethod
+    async def load_panel(db, kind, owner, message):
+        state = await db.panel(kind, owner, message)
+        if kind == "luta" and state.get("enemy") not in FIGHT["enemies"]:
+            raise GameError("Missão incompatível. Encerre com `!luta reset`.")
+        return state
 
     @commands.command(ignore_extra=False)
     async def luta(self, ctx, inimigo: str = "oni1"):
@@ -50,51 +63,75 @@ class Batalhas(commands.Cog):
 
     async def open_panel(self, ctx, kind, owner, arg):
         async with self.lock(kind, ctx.guild.id, owner):
-            async with self.bot.db.session(ctx.guild.id) as db:
-                current = await db.panel(kind, owner)
-                if arg == "reset":
+            if arg == "reset":
+                async with self.bot.db.session(ctx.guild.id) as db:
                     await db.end_panel(kind, owner)
-                    state = None
-                elif arg == "retomar":
-                    if not current:
+                await ctx.send("Batalha encerrada.")
+                return
+            async with self.bot.db.session(ctx.guild.id) as db:
+                previous = await db.panel_message(kind, owner)
+                if arg == "retomar":
+                    if previous is None:
                         raise GameError("Não há batalha em andamento.")
-                    state = current
-                elif current:
+                    state = await self.load_panel(db, kind, owner, previous)
+                elif previous is not None:
                     raise GameError(
                         f"Já há uma batalha aberta. Use `!{kind} retomar` ou `!{kind} reset`."
                     )
-                elif kind == "luta":
-                    state = start_fight(await db.player(owner), role_ids(ctx.author), arg)
                 else:
-                    state = {"fighters": {}, "turn": 1, "limit": number(arg), "end": False}
-            if state is None:
-                await ctx.send("Batalha encerrada.")
-                return
-            state.setdefault("revision", 0)
-            result = fight_embed(state, ctx.author) if kind == "luta" else pvp_embed(state)
-            message = await ctx.send(embed=result, view=BattleView(self, kind, state))
+                    if kind == "luta":
+                        state = start_fight(await db.player(owner), role_ids(ctx.author), arg)
+                    else:
+                        state = {"fighters": {}, "turn": 1, "limit": number(arg), "end": False}
+                    # Reserva a batalha antes do envio sem bloquear o SQLite durante a chamada.
+                    state["revision"] = 0
+                    previous = ctx.message.id
+                    await db.save_panel(kind, owner, previous, state)
+            try:
+                result = fight_embed(state, ctx.author) if kind == "luta" else pvp_embed(state)
+                message = await ctx.send(embed=result, view=BattleView(self, kind, state))
+            except BaseException:
+                if arg != "retomar":
+                    async with self.bot.db.session(ctx.guild.id) as db:
+                        await db.end_panel(kind, owner, message=previous)
+                raise
             async with self.bot.db.session(ctx.guild.id) as db:
-                await db.save_panel(kind, owner, message.id, state)
+                linked = await db.replace_panel_message(
+                    kind, owner, previous, state["revision"], message.id
+                )
+            if not linked:
+                try:
+                    await message.edit(view=None)
+                except discord.HTTPException:
+                    logger.warning("Não consegui remover os botões do painel %s", message.id)
+                raise GameError("A batalha foi encerrada ou alterada durante o envio.")
 
     async def handle(self, interaction, kind, action, values=None, revision=None):
         guild = interaction.guild_id
         member = interaction.user
         if not allowed(guild) or (kind == "pvp" and not is_registrar(member)):
             raise GameError("Você não pode usar este painel.")
+        if not interaction.message or action not in {b[0] for b in BUTTONS[kind]}:
+            raise GameError("Este painel não está mais disponível.")
         owner = member.id if kind == "luta" else interaction.channel_id
         message = interaction.message.id
-        async with self.lock(kind, guild, owner):
-            async with self.bot.db.session(guild) as db:
-                state = await db.panel(kind, owner, message)
+        lock = self.lock(kind, guild, owner)
+        if lock.locked():
+            raise GameError("O painel está sendo atualizado. Aguarde a próxima ação.")
+        async with lock:
+            async with self.bot.db.session(guild, wait_timeout=PANEL_DB_WAIT) as db:
+                state = await self.load_panel(db, kind, owner, message)
                 if revision is not None and state["revision"] != revision:
-                    raise GameError("O painel mudou. Abra o formulário novamente.")
+                    raise GameError(
+                        f"O painel mudou. Use os botões atualizados ou `!{kind} retomar`."
+                    )
                 if values is None and action in FORMS:
                     form = PanelForm(self, kind, action, state["revision"])
                 elif action == "habilidades":
                     details = self.details(state, member, await db.skills(owner), await db.moves())
                 else:
                     if kind == "luta":
-                        move = normalize(values["move"]).lstrip("-!") if values else None
+                        move = values["move"] if values else None
                         take_turn(
                             state,
                             action,
@@ -126,11 +163,9 @@ class Batalhas(commands.Cog):
     async def add_member(db, state, values):
         name = values["name"]
         maximum = values["maximum"]
-        match = re.fullmatch(r"<@!?(\d{17,19})>|(\d{17,19})", name)
-        if match:
-            uid = int(match[1] or match[2])
-            if uid >= 2**63:
-                raise GameError("ID inválido.")
+        if name.startswith("<@") or (name.isdecimal() and len(name) >= 15):
+            match = re.fullmatch(r"<@!?(\d+)>", name)
+            uid = snowflake(match[1] if match else name)
             name = f"<@{uid}>"
             maximum = maximum or str((await db.player(uid))["Vida"])
         else:

@@ -8,16 +8,10 @@ from pathlib import Path
 
 import config
 from database import Database
-from game import DEFAULTS, SKILLS, GameError, image_url
+from game import DEFAULTS, SKILLS, GameError, image_url, snowflake
 
 IMAGES = {"Apa", "ApaHib", "ApaOni", "ApaMu"}
 LISTS = {"habslimite", "habsextra"}
-
-
-def snowflake(value):
-    if not re.fullmatch(r"[1-9][0-9]{14,18}", str(value)) or int(value) >= 2**63:
-        raise GameError("ID inválido. Use o ID numérico do Discord.")
-    return int(value)
 
 
 def parse_member(row):

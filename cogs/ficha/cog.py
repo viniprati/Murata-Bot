@@ -2,12 +2,8 @@ import discord
 from discord.ext import commands
 
 import config
-from game import (
-    GameError,
-    image_url,
-    normalize,
-)
-from utils import allowed, embed, profile_roles, role_ids
+from game import GameError, character_class, image_url, normalize
+from utils import allowed, embed, profile_roles, require_embed, role_ids
 
 from .views import ProfileView
 
@@ -50,19 +46,20 @@ class Ficha(commands.Cog):
     @commands.command(aliases=["imagem", "imagem-status", "setimagem", "aparencia", "aparência"])
     async def imagemstatus(self, ctx, url: str = ""):
         """Atualiza a imagem da classe atual com um link direto ou anexo."""
+        require_embed(ctx)
         if ctx.message.attachments:
             attachment = ctx.message.attachments[0]
             if not (attachment.content_type or "").startswith("image/"):
                 raise GameError("O anexo precisa ser uma imagem ou GIF.")
             url = attachment.url
         link = image_url(url)
-        roles = profile_roles(ctx.author)
-        pictures = {entry[1] for role, entry in config.CLASSES.items() if role in roles}
-        if not pictures:
+        kind = character_class(profile_roles(ctx.author))
+        if kind is None:
             raise GameError("É preciso ter um cargo de classe para atualizar a imagem.")
+        picture = config.CLASSES[kind][1]
         async with ctx.bot.db.session(ctx.guild.id) as db:
             player = await db.player(ctx.author.id)
-            player.update(dict.fromkeys(pictures, link))
+            player[picture] = link
             await db.save(ctx.author.id, player)
         await ctx.send(
             embed=embed("Imagem da ficha atualizada", ctx.author.mention).set_image(url=link)

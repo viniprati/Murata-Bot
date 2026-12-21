@@ -1,8 +1,7 @@
 import discord
 
-from cogs.batalhas.combat import (
-    FIGHT,
-)
+from cogs.batalhas.combat import FIGHT
+from game import GameError
 from utils import GameView, embed, interaction_error
 
 FORMS = {
@@ -114,10 +113,30 @@ class PanelForm(discord.ui.Modal):
         await interaction_error(interaction, error)
 
 
+class BattleButton(
+    discord.ui.DynamicItem[discord.ui.Button],
+    template=r"murata:(luta|pvp):([a-z]+):([0-9]+)",
+):
+    """O ID leva a revisão que o jogador viu, inclusive após reiniciar o bot."""
+
+    @classmethod
+    async def from_custom_id(cls, interaction, item, match):
+        return cls(item)
+
+    async def callback(self, interaction):
+        _, kind, action, revision = self.custom_id.split(":")
+        cog = interaction.client.get_cog("Batalhas")
+        try:
+            await cog.handle(interaction, kind, action, revision=int(revision))
+        except (GameError, discord.HTTPException) as error:
+            # O discord.py não encaminha erros de DynamicItem para View.on_error.
+            await interaction_error(interaction, error)
+
+
 class BattleView(GameView):
     def __init__(self, cog, kind, state=None):
-        # A versão sem estado trata os mesmos IDs depois de reiniciar o bot.
-        super().__init__(timeout=None if state is None else 300)
+        # As mensagens antigas usam os IDs fixos, sem o número da revisão.
+        super().__init__(timeout=None)
         self.kind = kind
         self.cog = cog
         for action, emoji, label, style in BUTTONS[kind]:
@@ -132,8 +151,12 @@ class BattleView(GameView):
                 style=discord.ButtonStyle[style],
                 custom_id=f"murata:{kind}:{action}",
             )
-            button.callback = self.click
-            self.add_item(button)
+            if state is None:
+                button.callback = self.click
+                self.add_item(button)
+            else:
+                button.custom_id += f":{state['revision']}"
+                self.add_item(BattleButton(button))
 
     async def click(self, interaction):
         action = interaction.data["custom_id"].split(":")[-1]

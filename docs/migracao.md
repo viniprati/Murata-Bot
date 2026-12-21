@@ -47,7 +47,7 @@ Se uma ficha já existir, houver ID repetido, campo desconhecido, limite excedid
 - Os resultados de Prodígio seguem as condições do arquivo antigo. A faixa de 90 a 100 corresponde a 11 resultados de 100 para Jovem Talentoso, embora o texto antigo indique 10%. Em `familia-incomum`, as quatro respostas existentes têm o mesmo peso. Em `cacar-boss-humano`, o último resultado recebeu a posição 56, antes coberta pela faixa anterior. Os dois comandos duplicados de Tomioka foram consolidados. O botão de Enmu foi ligado ao texto de ornamento já existente.
 - Em `!addroll all`, o conjunto básico exclui Marca e Marechi. Em `!setinv all`, são alterados os cinco consumíveis. Doações aceitam os seis rolls básicos, Timeskip, HalfSkip e os dois slots. Os saldos ficam separados por servidor e não podem ficar negativos.
 - Cada membro tem três slots comuns. As habilidades extras seguem a classificação em `data/habilidades.json`. O uso global é calculado pelos registros atuais. `!registrarhab` consulta o cadastro e `!habmigrate` ou `!migrarhab` mostram a mesma lista de `!habusuarios`. Os limites padrão vêm do comando de configuração original. `!habsetup force` restaura esses limites sem apagar os vínculos.
-- `!setvip` concede o cargo e os bônus uma vez por VIP. A remoção desconta os bônus até o mínimo de zero. Um erro da API ao conceder ou remover um cargo reverte a alteração local. O banco e o Discord são serviços separados. Se a conexão cair durante a alteração, confira o cargo e o inventário antes de repetir.
+- `!setvip` concede o cargo e os bônus uma vez por VIP. A remoção desconta os bônus até o mínimo de zero. O bot consulta os cargos atuais antes de alterar um VIP ou usar um slot. Se a troca de cargo falhar ou o Discord demorar mais de 10 segundos para confirmá-la, o banco desfaz as alterações locais. Em caso de falha de conexão, confira o cargo e o inventário antes de repetir. O Discord pode ter aplicado o cargo mesmo sem devolver a confirmação.
 - `!resetar @membro` preserva imagens e habilidades, encerra a luta individual, reinicia os atributos e o inventário e soma os bônus de todos os cargos VIP presentes. O reset global zera atributos e consumíveis, restaura os seis rolls básicos, preserva Marca e Marechi, imagens e habilidades e encerra os painéis. Ele não reaplica bônus VIP. O reset global e a restauração dos limites são reservados ao dono do servidor, com confirmação explícita.
 
 ## Batalhas
@@ -58,4 +58,8 @@ A opção **Técnica** recebe o nome do comando e resolve 134 golpes com dano e 
 
 `!pvp` abre um painel por canal para registradores. `!pvp 10` avisa ao passar de dez turnos. Adicione até seis membros ou NPCs, informando vida em K. Digite `-30` para dano e `+30` para cura. Cada combatente pode acompanhar dez habilidades com usos, recarga e duração. Avançar o turno reduz as recargas e durações.
 
-O banco guarda as batalhas e identifica a mensagem ativa. Para substituir um painel que se perdeu, use `!luta retomar` ou `!pvp retomar`. Para descartar o estado, use `!luta reset` ou `!pvp reset`.
+No formulário **Técnica**, `chama1`, `chama 1` e `-chamas1` usam o mesmo golpe, com a mesma recarga e o mesmo limite de usos.
+
+O banco guarda as batalhas e identifica a mensagem ativa. Cada ação atualiza a versão do painel. Se dois jogadores clicarem ao mesmo tempo no PVP, confira a atualização antes de repetir a ação recusada. Se o banco estiver ocupado por mais de 1,5 segundo, os botões da ficha e da batalha pedem uma nova tentativa.
+
+Para recuperar uma batalha após uma falha de edição ou substituir um painel perdido, use `!luta retomar` ou `!pvp retomar`. Para descartar o estado, use `!luta reset` ou `!pvp reset`.
