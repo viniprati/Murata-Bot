@@ -6,6 +6,7 @@ from .base import Repository
 SUPERIOR_ONE = 1115075795141005374
 BROKEN_CURSE = 1115071659863461949
 # Humano/oni para as neutras. Oni comum/quebra para as demoníacas.
+RACE_QUOTAS = {8, 25}
 QUOTAS = {8: (7, 7), 25: (3, 3), 9: (3, 3), 10: (3, 3), 12: (4, 3), 13: (6, 2)}
 
 
@@ -28,6 +29,8 @@ class Habilidades(Repository):
         if pid is None:
             return
         kind = character_class(roles)
+        if self.id == config.TEST_GUILD_ID and kind is None:
+            kind = config.HUMAN
         race = (
             "oni"
             if superior or BROKEN_CURSE in roles or kind in (config.ONI, config.MUZAN)
@@ -52,34 +55,46 @@ class Habilidades(Repository):
             else ()
         )
 
+    async def quota_usage(self):
+        """Conta os mesmos grupos para consulta de vagas e atribuição de habilidades."""
+        placeholders = ",".join("?" for _ in QUOTAS)
+        rows = await self.rows(
+            f"""SELECT h.habilidade_id, g.raca, g.quebra, count(*)
+               FROM personagem_habilidades h
+               JOIN personagens p ON p.id=h.personagem_id
+               JOIN grupos_habilidades g ON g.personagem_id=p.id
+               WHERE p.servidor_id=? AND h.habilidade_id IN ({placeholders})
+               GROUP BY h.habilidade_id,g.raca,g.quebra""",
+            self.id,
+            *QUOTAS,
+        )
+        totals = {skill: [0, 0] for skill in QUOTAS}
+        for skill, race, broken, count in rows:
+            if skill in RACE_QUOTAS and race is None:
+                continue
+            index = int(race == "oni") if skill in RACE_QUOTAS else broken
+            totals[skill][index] += count
+        return totals
+
     async def check_quota(self, pid, skill):
+        if skill not in QUOTAS:
+            return
         group = await self.one(
             "SELECT raca,quebra FROM grupos_habilidades WHERE personagem_id=?", pid
         )
-        if not group or skill not in QUOTAS:
+        if not group:
             return
         race, broken = group
-        if skill in (8, 25):
+        if skill in RACE_QUOTAS:
             if race is None:
                 raise GameError("Confira o cargo de raça antes de ocupar uma vaga por raça.")
-            group_name, limit = race, QUOTAS[skill][race == "oni"]
-            column, value = "raca", race
+            group_name, index = race, int(race == "oni")
         else:
             if race != "oni" and not broken:
                 raise GameError("Essa habilidade requer um cargo de oni ou de quebra da maldição.")
-            group_name, limit = (
-                ("quebra da maldição" if broken else "oni comum"),
-                QUOTAS[skill][broken],
-            )
-            column, value = "quebra", broken
-        (used,) = await self.one(
-            f"""SELECT count(*) FROM personagem_habilidades h
-                JOIN personagens p ON p.id=h.personagem_id JOIN grupos_habilidades g ON p.id=g.personagem_id
-                WHERE p.servidor_id=? AND h.habilidade_id=? AND g.{column}=?""",
-            self.id,
-            skill,
-            value,
-        )
+            group_name, index = ("quebra da maldição" if broken else "oni comum"), broken
+        used = (await self.quota_usage())[skill][index]
+        limit = QUOTAS[skill][index]
         if used >= limit:
             raise GameError(f"Sem vagas no grupo {group_name} ({used}/{limit}).")
 

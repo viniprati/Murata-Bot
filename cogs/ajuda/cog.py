@@ -14,12 +14,12 @@ class Ajuda(commands.Cog):
         result.add_field(
             name="Ficha e inventário",
             inline=False,
-            value="`!criarficha` • `!editarficha` • `-status [@membro]` • `!inv` • `!habilidades` • `!hablist` • `!top`\n`!imagemstatus link` • `!doar resp @membro 1` • `!usar ts`",
+            value="`!criarficha` • `!editarficha` • `-status [@membro]` • `!inv` • `!habilidades` • `!top`\n`!imagemstatus link` • `!doar resp @membro 1` • `!usar ts`",
         )
         result.add_field(
-            name="Equipamentos e maestrias",
+            name="Catálogos interativos",
             inline=False,
-            value="`!itens` • `!equipamentos` • `!equipar obanai` • `!desequipar`\n`!maestrias [@membro]` • `!maestria água`",
+            value="`!hablist` • `!hablist humano` • `!hablist oni` • `!hablist neutra`\n`!itens` • `!equipamentos` • `!equipar obanai` • `!desequipar`\n`!maestrias [@membro]` • `!maestria água`",
         )
         result.add_field(
             name="Rolls",
