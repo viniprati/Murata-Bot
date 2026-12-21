@@ -74,7 +74,11 @@ A imagem da classe tem prioridade sobre a imagem padrão do cadastro. Se o membr
 
 ## Equipe do servidor
 
-No **servidor de teste** `1442105700246491189` (`TEST_GUILD_ID`), qualquer membro pode usar todos os comandos, inclusive os administrativos. As confirmações de reset, os custos e os limites de uso continuam valendo. Sem cargo de classe, os ajustes da ficha usam os atributos de humano. O SQLite separa os dados dos jogadores pelo ID do servidor. Se usar `ALLOWED_GUILD_IDS`, inclua o servidor de teste nessa lista.
+No **servidor de teste** `1442105700246491189` (`TEST_GUILD_ID`), qualquer membro pode usar todos os comandos, inclusive os administrativos. As confirmações de reset, os custos e os limites de uso continuam valendo. Sem cargo de classe, os ajustes da ficha usam os atributos de humano. VIPs e uso de slots são simulados localmente, sem alterar cargos reais.
+
+Nesse servidor, use `!luta` mesmo sem ficha ou `!setar`. A batalha substitui apenas valores zerados por 1.000K de Vida, 30K de Velocidade e 1.000K de Fôlego ou Energia. O PVP também usa a Vida de teste se a ficha estiver zerada e o campo de vida máxima for deixado em branco. Esses valores ficam só no painel. Técnicas de qualquer classe consomem a barra exibida. A lista de habilidades inclui os atalhos de todas as classes.
+
+O SQLite separa os dados dos jogadores pelo ID do servidor. Se usar `ALLOWED_GUILD_IDS`, inclua o servidor de teste nessa lista.
 
 Nos demais servidores, valem as permissões abaixo. O Murata reconhece como registrador quem tem **Gerenciar apelidos** ou o cargo `1582944150746304602` (`TEST_REGISTRAR_ROLE_ID` em `config.py`).
 

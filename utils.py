@@ -123,6 +123,19 @@ async def report(ctx, title, message):
 @asynccontextmanager
 async def role_session(ctx, member, role_id, *, remove=False, admin=False):
     """Consulta o Discord antes da transação e confirma o saldo só após mudar o cargo."""
+    if ctx.guild.id == config.TEST_GUILD_ID:
+        async with ctx.bot.db.session(
+            ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower(), admin=admin
+        ) as db:
+            roles = await db.with_test_vips(member.id, role_ids(member))
+            if (role_id in roles) != remove:
+                raise GameError(
+                    "O membro não tem esse cargo de teste."
+                    if remove
+                    else "O membro já tem esse cargo de teste."
+                )
+            yield db, roles
+        return
     role = ctx.guild.get_role(role_id)
     if role is None or not role.is_assignable():
         raise GameError(

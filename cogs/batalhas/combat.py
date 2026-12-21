@@ -4,18 +4,27 @@ import random
 import re
 
 from cogs.tecnicas.catalog import TECHNIQUES, check_access, technique_key
-from config import MUZAN, ONI
+from config import MUZAN, ONI, TEST_GUILD_ID
 from game import STATUS_ROLES, GameError, character_class, load_data, normalize
 
 FIGHT = load_data("luta")
 MOVES = load_data("golpes_luta")
+TEST_STATS = {"Vida": 1000, "Velocidade": 30, "Fôlego": 1000, "Energia": 1000}
+
+
+def battle_stats(player, guild_id):
+    """Completa apenas os atributos zerados na cópia usada pela batalha de teste."""
+    if guild_id != TEST_GUILD_ID:
+        return player
+    return player | {k: value for k, value in TEST_STATS.items() if not player.get(k)}
 
 
 def level(roles, key):
     return max((i for i, role in enumerate(STATUS_ROLES[key], 1) if int(role) in roles), default=0)
 
 
-def start_fight(player, roles, enemy):
+def start_fight(player, roles, enemy, *, guild_id=None):
+    player = battle_stats(player, guild_id)
     if enemy not in FIGHT["enemies"]:
         raise GameError("Escolha oni1, oni2, oni3, oni4, oni5, oni6 ou oni8.")
     if min(player["Vida"], player["Velocidade"]) <= 0:
@@ -46,7 +55,9 @@ def start_fight(player, roles, enemy):
     }
 
 
-def known_abilities(roles, skills):
+def known_abilities(roles, skills, *, guild_id=None):
+    if guild_id == TEST_GUILD_ID:
+        return list(FIGHT["abilities"] | FIGHT["roles"])
     names = [k for k, i in FIGHT["abilities"].items() if i in skills]
     for key, role in FIGHT["roles"].items():
         if int(role) in roles and (not key.startswith("marca-") or 20 in skills):
@@ -65,7 +76,7 @@ def verify_move(state, name, uid, roles, moves=MOVES, *, guild_id=None):
         raise GameError("Golpe indisponível no modo automático. Consulte o botão Habilidades.")
     move = moves[name]
     check_access(TECHNIQUES[name], uid, roles, guild_id=guild_id)
-    if move["resource"] not in ("ambos", state["resource"]):
+    if guild_id != TEST_GUILD_ID and move["resource"] not in ("ambos", state["resource"]):
         raise GameError("Esse golpe usa outro recurso.")
     if state["pool"] < move["cost"]:
         raise GameError(f"Você precisa de {move['cost']}K de {state['resource']}.")

@@ -118,3 +118,66 @@ async def test_reset_de_teste_preserva_o_mesmo_usuario_no_oficial(bot, tester, i
         assert (await db.panel("luta", tester.id))["turn"] == 2
         assert not await db.history(actor=tester.id)
         assert not await db.transactions(tester.id)
+
+
+async def test_luta_sem_ficha_libera_todas_as_tecnicas_so_no_teste(bot, tester, invoke):
+    sent = await invoke("!luta")
+    assert "Teste" in sent.call_args.kwargs["embed"].footer.text
+    cog = bot.get_cog("Batalhas")
+    event = SimpleNamespace(
+        user=tester,
+        guild_id=tester.guild.id,
+        channel_id=8,
+        message=SimpleNamespace(id=11),
+        response=AsyncMock(),
+    )
+    await cog.handle(event, "luta", "habilidades")
+    details = event.response.send_message.call_args.kwargs["embed"]
+    async with bot.db.session(tester.guild.id) as db:
+        state = await db.panel("luta", tester.id)
+        assert state["hp"] > 0 and state["attack"] > 0 and state["pool"] > 0
+        assert all(f"`{key}`" in details.description for key in await db.moves())
+        assert "`-mundo-transparente`" in details.description and len(details.description) <= 4096
+    await cog.handle(event, "luta", "tecnica", {"move": "akaza3"})
+    async with bot.db.session(tester.guild.id) as db:
+        assert (await db.panel("luta", tester.id))["pool"] == state["pool"] - 30
+        assert await db.player(tester.id) == DEFAULTS
+    tester.guild.id = 1
+    with pytest.raises(commands.CommandInvokeError, match="Vida e Velocidade"):
+        await invoke("!luta")
+
+
+async def test_luta_com_ficha_parcial_e_pvp_sem_vida(bot, tester, invoke):
+    await invoke(f"!setar {tester.mention} velocidade 47")
+    await invoke("!luta oni8")
+    async with bot.db.session(tester.guild.id) as db:
+        state = await db.panel("luta", tester.id)
+        assert state["attack"] == 47 and state["hp"] > 0
+        pvp = {"fighters": {}}
+        await bot.get_cog("Batalhas").add_member(
+            db, pvp, {"name": tester.mention, "maximum": "", "hp": ""}
+        )
+        assert pvp["fighters"]["1"]["hp"] == state["hp"]
+        assert await db.player(tester.id) == DEFAULTS | {"Velocidade": 47}
+
+
+async def test_vip_e_slot_sem_cargos_do_servidor_oficial(bot, tester, invoke):
+    vip = f"!setvip {tester.mention} rui"
+    await invoke(vip)
+    await invoke("!status")
+    with pytest.raises(commands.CommandInvokeError, match="já tem"):
+        await invoke(vip)
+    await invoke(f"!resetar {tester.mention}")
+    async with bot.db.session(tester.guild.id) as db:
+        assert (await db.affiliations(tester.id))["vips"] == ["rui"]
+        assert (await db.player(tester.id))["StatusExtra"] > 0
+    await invoke(vip + " remove")
+    await invoke(f"!setinv {tester.mention} slotfam 1")
+    sent = await invoke("!usar slotfam")
+    assert "simulado" in sent.call_args.kwargs["embed"].description
+    async with bot.db.session(tester.guild.id) as db:
+        assert not (await db.affiliations(tester.id))["vips"]
+        assert (await db.player(tester.id))["SlotFam"] == 0
+        assert (await db.player(tester.id))["StatusExtra"] == 0
+    tester.add_roles.assert_not_called()
+    tester.remove_roles.assert_not_called()

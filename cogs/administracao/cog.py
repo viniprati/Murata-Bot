@@ -1,7 +1,7 @@
 import discord
 from discord.ext import commands
 
-from config import VIP_ROLES
+from config import TEST_GUILD_ID, VIP_ROLES
 from game import (
     BASIC_ROLLS,
     INITIAL,
@@ -74,12 +74,14 @@ class Administracao(commands.Cog):
                 roles.discard(VIP_ROLES[vip])
             else:
                 roles.add(VIP_ROLES[vip])
-            await db.sync_roles(membro.id, roles)
+            await db.sync_roles(membro.id, roles, update_vips=True)
             await db.audit(
                 await db.character(membro.id), f"VIP {vip}", int(remove), int(not remove)
             )
         changes = "\n".join(f"{k} · {before[k]} → {v}" for k, v in player.items() if before[k] != v)
         action = "removido" if remove else "concedido"
+        if ctx.guild.id == TEST_GUILD_ID:
+            action += " • simulação local"
         await report(ctx, f"VIP {vip.title()} {action}", f"{membro.mention}\n{changes}")
 
     @commands.command(aliases=["reset", "resetar-membro"], ignore_extra=False)
@@ -88,7 +90,7 @@ class Administracao(commands.Cog):
         """Zera a ficha e reaplica os rolls iniciais e benefícios VIP."""
         async with ctx.bot.db.admin(ctx.guild.id, ctx.author.id, ctx.invoked_with.lower()) as db:
             player = await db.player(membro.id)
-            reset_player(player, role_ids(membro))
+            reset_player(player, await db.with_test_vips(membro.id, role_ids(membro)))
             await db.save(membro.id, player)
             await db.sync_roles(membro.id, role_ids(membro))
             await db.end_panel("luta", membro.id)

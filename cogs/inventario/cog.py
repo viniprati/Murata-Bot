@@ -113,6 +113,8 @@ class Inventario(commands.Cog):
                     raise GameError(f"Use um slot por vez. Você tem {player[field]} de {field}.")
             async with role_session(ctx, ctx.author, config.SLOT_ROLES[field]) as (db, roles):
                 amount, effect, remaining = await consume(db, roles)
+                if ctx.guild.id == config.TEST_GUILD_ID:
+                    effect = "Uso de slot simulado no servidor de testes. Nenhum cargo do Discord foi alterado."
         else:
             async with ctx.bot.db.session(
                 ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower()

@@ -1,6 +1,7 @@
 import discord
 
 from cogs.batalhas.combat import FIGHT
+from config import TEST_GUILD_ID
 from game import GameError
 from utils import GameView, embed, interaction_error
 
@@ -69,7 +70,12 @@ def fight_embed(state, member):
         name=state["resource"], value=bar(state["pool"], state["capacity"], "🟦"), inline=False
     )
     result.add_field(name=enemy["name"], value=bar(state["enemy_hp"], enemy["hp"]), inline=False)
-    result.set_footer(text="Night Vision • A batalha usa uma cópia da ficha")
+    if member.guild.id == TEST_GUILD_ID:
+        result.set_footer(
+            text="Teste • Atributos zerados recebem valores temporários. Todas as técnicas usam a barra exibida."
+        )
+    else:
+        result.set_footer(text="Night Vision • A batalha usa uma cópia da ficha")
     return result
 
 

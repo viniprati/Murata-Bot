@@ -1,3 +1,4 @@
+import config
 from game import GameError, normalize
 
 from .base import Repository
@@ -11,12 +12,25 @@ LINKS = (
 
 
 class Vinculos(Repository):
-    async def sync_roles(self, user, roles, *, previous=()):
+    async def with_test_vips(self, user, roles):
+        """Os cargos VIP da Night Vision não existem no servidor de testes."""
+        if self.id != config.TEST_GUILD_ID:
+            return roles
+        rows = await self.rows(
+            """SELECT v.cargo_id FROM personagem_vips pv JOIN vips v ON v.id=pv.vip_id
+               WHERE pv.personagem_id=?""",
+            await self.character(user),
+        )
+        return roles | {role for (role,) in rows}
+
+    async def sync_roles(self, user, roles, *, previous=(), update_vips=False):
         """Atualiza vínculos e benefícios locais sem alterar cargos do Discord."""
         await self.sync_equipment(user, roles, previous)
         await self.sync_skill_group(user, roles)
         pid = await self.character(user)
         for table, key in LINKS:
+            if table == "vips" and self.id == config.TEST_GUILD_ID and not update_vips:
+                continue
             expected = {
                 name
                 for name, role in await self.rows(f"SELECT id,cargo_id FROM {table}")

@@ -9,6 +9,7 @@ from discord.ext import commands
 from cogs.batalhas.combat import (
     FIGHT,
     add_fighter,
+    battle_stats,
     known_abilities,
     number,
     start_fight,
@@ -81,7 +82,9 @@ class Batalhas(commands.Cog):
                     )
                 else:
                     if kind == "luta":
-                        state = start_fight(await db.player(owner), role_ids(ctx.author), arg)
+                        state = start_fight(
+                            await db.player(owner), role_ids(ctx.author), arg, guild_id=ctx.guild.id
+                        )
                     else:
                         state = {"fighters": {}, "turn": 1, "limit": number(arg), "end": False}
                     # Reserva a batalha antes do envio sem bloquear o SQLite durante a chamada.
@@ -179,7 +182,7 @@ class Batalhas(commands.Cog):
             match = re.fullmatch(r"<@!?(\d+)>", name)
             uid = snowflake(match[1] if match else name)
             name = f"<@{uid}>"
-            maximum = maximum or str((await db.player(uid))["Vida"])
+            maximum = maximum or str(battle_stats(await db.player(uid), db.id)["Vida"])
         else:
             name = discord.utils.escape_markdown(name, as_needed=True)
         add_fighter(state, name, maximum, values["hp"])
@@ -193,7 +196,7 @@ class Batalhas(commands.Cog):
             except GameError:
                 continue
             moves.append(f"`{name}`")
-        abilities = known_abilities(roles, skills)
+        abilities = known_abilities(roles, skills, guild_id=member.guild.id)
         text = "**Técnicas disponíveis agora**\n" + (" · ".join(moves) or "Nenhuma.")
         text += "\n\n**Habilidades da ficha e dos cargos**\n" + (
             " · ".join(f"`-{key}`" for key in abilities) or "Nenhuma."
