@@ -14,7 +14,12 @@ class Ajuda(commands.Cog):
         result.add_field(
             name="Ficha e inventário",
             inline=False,
-            value="`-status [@membro]` • `!inv` • `!habilidades` • `!hablist` • `!top`\n`!imagemstatus link` • `!doar resp @membro 1` • `!usar ts`",
+            value="`!criarficha` • `!editarficha` • `-status [@membro]` • `!inv` • `!habilidades` • `!hablist` • `!top`\n`!imagemstatus link` • `!doar resp @membro 1` • `!usar ts`",
+        )
+        result.add_field(
+            name="Equipamentos e maestrias",
+            inline=False,
+            value="`!itens` • `!equipamentos` • `!equipar obanai` • `!desequipar`\n`!maestrias [@membro]` • `!maestria água`",
         )
         result.add_field(
             name="Rolls",
@@ -31,6 +36,11 @@ class Ajuda(commands.Cog):
                 name="Registros",
                 inline=False,
                 value="`!historico @membro vida` • `!transacoes @membro` • `!logs @registrador`\n`!familias` • `!setfamilia @membro Tomioka`",
+            )
+            result.add_field(
+                name="Gestão de fichas",
+                inline=False,
+                value="`!setitem @membro obanai` • `!removeitem @membro obanai`\n`!resethab @membro comuns` • `!setmaestria @membro água 2`",
             )
             result.add_field(
                 name="Registradores",

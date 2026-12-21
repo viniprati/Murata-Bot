@@ -11,8 +11,10 @@ LINKS = (
 
 
 class Vinculos(Repository):
-    async def sync_roles(self, user, roles):
-        """Espelha os cargos observados. Não distribui benefícios nem concede cargos."""
+    async def sync_roles(self, user, roles, *, previous=()):
+        """Atualiza vínculos e benefícios locais sem alterar cargos do Discord."""
+        await self.sync_equipment(user, roles, previous)
+        await self.sync_skill_group(user, roles)
         pid = await self.character(user)
         for table, key in LINKS:
             expected = {

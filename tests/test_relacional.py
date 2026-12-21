@@ -329,7 +329,7 @@ async def test_previa_nao_migra_banco_em_disco(tmp_path):
     try:
         async with database.session(1) as db:
             assert await db.player(PLAYER) == player
-            assert await db.one("PRAGMA user_version") == (4,)
+            assert await db.one("PRAGMA user_version") == (5,)
     finally:
         await database.close()
     assert path.read_bytes() == original

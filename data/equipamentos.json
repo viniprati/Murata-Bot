@@ -1,0 +1,12 @@
+{
+  "obanai": {"name": "Espada de Obanai", "aliases": ["espada do obanai", "obamai", "espada do obamai"]},
+  "leque": {"name": "Leque de Douma", "role": "1162054441365667950", "permanent": true, "aliases": ["douma", "leque do douma", "leque de ferro", "leque de ferro de douma"]},
+  "foices": {"name": "Foices de Gyutaro", "role": "1169778650732822530", "permanent": true, "aliases": ["gyutaro", "gyotaro", "foice"]},
+  "espingarda": {"name": "Espingarda de Genya", "role": "882274456968527913", "aliases": ["genya", "arma"]},
+  "nichirin-carne": {"name": "Nichirin de Carne", "role": "1053340029822455909"},
+  "lamina": {"name": "Lâmina", "role": "998556719913382020"},
+  "bandagem": {"name": "Bandagem", "role": "1289966644311101471"},
+  "tengen": {"name": "Espadas de Tengen"},
+  "gyomei": {"name": "Machado de Gyomei"},
+  "mitsuri": {"name": "Espada de Mitsuri"}
+}

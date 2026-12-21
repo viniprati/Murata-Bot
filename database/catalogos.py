@@ -44,9 +44,12 @@ FAMILIES = (
 
 async def populate(conn):
     await conn.executemany(
-        """INSERT OR IGNORE INTO habilidades(id,nome,categoria,extra,limite_padrao)
-           VALUES (?,?,?,?,?)""",
-        [(i, s["name"], s["group"], s["extra"], s["limit"]) for i, s in SKILLS.items()],
+        """INSERT OR IGNORE INTO habilidades(id,nome,categoria,extra,limite_padrao,sem_limite)
+           VALUES (?,?,?,?,?,?)""",
+        [
+            (i, s["name"], s["group"], s["extra"], s["limit"] or 0, s["limit"] is None)
+            for i, s in SKILLS.items()
+        ],
     )
     await conn.executemany(
         "INSERT OR IGNORE INTO itens(codigo,nome,categoria,doavel,inicial) VALUES (?,?,?,?,?)",
@@ -84,6 +87,10 @@ async def populate(conn):
                     for name in group["commands"]
                 ],
             )
+    await conn.executemany(
+        "INSERT OR IGNORE INTO respiracoes(id,cargo_id) VALUES (?,?)",
+        [(key, int(data["role"])) for key, data in load_data("respiracoes_parciais").items()],
+    )
     moves = load_data("golpes_luta")
     await conn.executemany(
         """INSERT INTO golpes_luta(comando,dano,custo,recurso,usos,recarga,indefensavel,inevitavel)

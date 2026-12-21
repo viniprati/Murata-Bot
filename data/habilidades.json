@@ -97,7 +97,7 @@
     "group": "Oni",
     "emoji": "⚔️",
     "extra": false,
-    "limit": 7,
+    "limit": 6,
     "aliases": [
       "espirito de luta",
       "espirito",
@@ -123,7 +123,7 @@
     "group": "Oni",
     "emoji": "🪓",
     "extra": false,
-    "limit": 4,
+    "limit": 6,
     "aliases": [
       "imunidade a decapitacao",
       "decapitacao",
@@ -135,7 +135,7 @@
     "group": "Oni",
     "emoji": "🌫️",
     "extra": false,
-    "limit": 8,
+    "limit": 7,
     "aliases": [
       "ocultacao de presenca",
       "ocultacao",
@@ -147,7 +147,7 @@
     "group": "Oni",
     "emoji": "🌈",
     "extra": false,
-    "limit": 9,
+    "limit": 8,
     "aliases": [
       "olhos arco iris",
       "arco iris",
@@ -159,11 +159,13 @@
     "group": "Oni",
     "emoji": "☠️",
     "extra": true,
-    "limit": 7,
+    "limit": 8,
     "aliases": [
       "presenca ameacadora",
       "ameacadora",
-      "presenca"
+      "presenca",
+      "presenca aterrorizante",
+      "aterrorizante"
     ]
   },
   "15": {
@@ -301,7 +303,7 @@
     "group": "Oni",
     "emoji": "👹",
     "extra": true,
-    "limit": 5,
+    "limit": 3,
     "aliases": [
       "despertar oni",
       "despertar"
@@ -312,7 +314,7 @@
     "group": "Oni",
     "emoji": "🎭",
     "extra": true,
-    "limit": 15,
+    "limit": null,
     "aliases": [
       "ornamento demoniaco",
       "ornamento"
@@ -334,7 +336,7 @@
     "group": "Oni",
     "emoji": "🩸",
     "extra": true,
-    "limit": 15,
+    "limit": null,
     "aliases": [
       "sede de sangue",
       "sede sangue",
@@ -351,6 +353,17 @@
       "transformacao demoniaca",
       "transformacao demonica",
       "transformacao"
+    ]
+  },
+  "31": {
+    "name": "Resistência a Venenos",
+    "group": "Neutra",
+    "emoji": "🧪",
+    "extra": true,
+    "limit": null,
+    "aliases": [
+      "resistencia a venenos",
+      "resistencia a veneno"
     ]
   }
 }
