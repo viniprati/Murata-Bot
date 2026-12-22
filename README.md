@@ -66,6 +66,12 @@ Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz,
 
 `!marca` consome um roll. `-marca agua` e `-marca-agua` mostram a técnica da marca. Antes de sortear, doar ou usar um item, o Murata verifica se pode enviar mensagens e incorporar links no canal. Se o Discord falhar depois de salvar um sorteio, consulte `!ultimo-roll` antes de tentar de novo. Um registrador continua responsável por aplicar os cargos e os atributos.
 
+### Guia interativo
+
+Use `!ajuda`, `!help` ou `!murata` para abrir os primeiros passos. Escolha uma seção no menu ou use os atalhos **Ficha**, **Combate** e **Missões**. Os botões **Anterior**, **Início** e **Próximo** trocam o conteúdo na mesma mensagem. Depois de cinco minutos sem interação, os controles somem e o texto permanece disponível.
+
+O botão **Buscar** localiza um assunto ou comando sem executar o exemplo. Você também pode abrir um guia diretamente com `!ajuda doar`, `!ajuda missão semanal` ou `-ajuda akaza1`. Os exemplos acompanham o prefixo usado. Só quem abriu a ajuda pode navegar. O menu da equipe segue as permissões atuais dessa pessoa e a mensagem é visível no canal.
+
 ### Catálogos interativos
 
 Os catálogos atualizam a mesma mensagem. Só quem abriu o painel pode trocar as abas. Clique de novo na aba selecionada para atualizar os dados. Após cinco minutos sem interação, execute o comando novamente.
