@@ -138,7 +138,7 @@ async def test_migracao_4_para_5_sem_apagar_titulares_ou_ajustes(tmp_path):
                 assert (await db.player(2))["Vida"] == 420
                 assert await db.one("PRAGMA integrity_check") == ("ok",)
                 assert not await db.rows("PRAGMA foreign_key_check")
-                assert await db.one("PRAGMA user_version") == (5,)
+                assert await db.one("PRAGMA user_version") == (6,)
         finally:
             await database.close()
     (backup,) = tmp_path.glob("*.antes-*.sqlite3")

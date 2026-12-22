@@ -143,5 +143,6 @@ class Personagens(Inventario):
             f"DELETE FROM ultimos_rolls WHERE personagem_id IN ({people})", (self.id,)
         )
         await self.conn.execute("DELETE FROM batalhas WHERE servidor_id=?", (self.id,))
+        await self.clear_activities()
         await self.audit(None, "fichas reiniciadas", None, count)
         return count

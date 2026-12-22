@@ -94,11 +94,12 @@ class Administracao(commands.Cog):
             await db.save(membro.id, player)
             await db.sync_roles(membro.id, role_ids(membro))
             await db.end_panel("luta", membro.id)
+            await db.clear_activities(membro.id)
             await db.audit(await db.character(membro.id), "ficha", None, "reiniciada")
         await report(
             ctx,
             "Ficha reiniciada",
-            f"{membro.mention} recebeu os rolls iniciais e os bônus dos seus cargos VIP. As habilidades e imagens foram preservadas.",
+            f"{membro.mention} recebeu os rolls iniciais e os bônus dos seus cargos VIP. O progresso das missões foi zerado. As habilidades e imagens foram preservadas.",
         )
 
     @commands.command(aliases=["resetar-tudo"], ignore_extra=False)
@@ -107,7 +108,7 @@ class Administracao(commands.Cog):
         """Reinicia os atributos, inventários e rolls do servidor."""
         if confirmacao != str(ctx.guild.id):
             raise GameError(
-                f"Isso zera atributos e itens, restaura os seis rolls básicos e encerra as batalhas do servidor. Confirme com `!resetartudo {ctx.guild.id}`."
+                f"Isso zera atributos, itens, saldos de missões e níveis locais, encerra treinos e caças, restaura os seis rolls básicos e encerra as batalhas do servidor. Confirme com `!resetartudo {ctx.guild.id}`."
             )
         async with ctx.bot.db.admin(ctx.guild.id, ctx.author.id, ctx.invoked_with.lower()) as db:
             count = await db.reset_all()

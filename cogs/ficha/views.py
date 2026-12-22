@@ -3,6 +3,7 @@ from contextlib import suppress
 import discord
 
 import config
+from cogs.missoes.views import summary
 from equipamentos import EQUIPMENT, styles
 from game import (
     ITEMS,
@@ -38,6 +39,8 @@ def render(
     equipment=None,
     automatic=(),
     levels=None,
+    progress=None,
+    loot=(),
 ):
     roles = role_ids(member)
     kind = character_class(roles)
@@ -64,6 +67,12 @@ def render(
     if section == "itens":
         rolls = [f"{name.capitalize()} · **{player[key]}**" for name, key in ROLLS.items()]
         items = [f"{name} · **{player[name]}**" for name in ITEMS]
+        if loot:
+            result.add_field(
+                name="Espólios de boss",
+                value=" · ".join(f"{name} ×{qty}" for name, qty in loot)[:1024],
+                inline=False,
+            )
         result.add_field(name="🎲 Rolls", value="\n".join(rolls))
         result.add_field(name="Consumíveis", value="\n".join(items))
         result.add_field(name="Equipamentos", value="\n".join(gear) or "Nenhum", inline=False)
@@ -114,6 +123,8 @@ def render(
             return " ".join(f"<@&{r}>" for r in STATUS_ROLES[key] if int(r) in roles) or "Nenhum"
 
         result.add_field(name="Rank", value=mentions(ranking), inline=False)
+        if progress is not None:
+            result.add_field(name="📜 Missões • !missoes", value=summary(progress), inline=False)
         result.add_field(name="Equipamentos", value="\n".join(gear) or "Nenhum", inline=False)
         result.add_field(name="Estilo de luta", value=styles(roles))
         for key, name in ROLE_LABELS.items():
@@ -162,6 +173,8 @@ class ProfileView(OwnerView):
             if section == "status":
                 links = await db.affiliations(member.id)
             player = await db.player(self.member.id)
+            progress = await db.progress(member.id) if section == "status" else None
+            loot = await db.loot(member.id) if section == "itens" else ()
             skills = await db.skills(member.id) if section == "habilidades" else []
         for button in self.children:
             button.style = (
@@ -179,6 +192,8 @@ class ProfileView(OwnerView):
             equipment=equipment,
             automatic=automatic,
             levels=levels,
+            progress=progress,
+            loot=loot,
         )
 
     async def navigate(self, interaction):

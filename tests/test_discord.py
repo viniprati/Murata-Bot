@@ -16,7 +16,7 @@ from utils import card
 
 
 async def test_catalogo_completo(bot, member):
-    assert len(bot.cogs) == 7 and len(bot.persistent_views) == 2
+    assert len(bot.cogs) == 8 and len(bot.persistent_views) == 2
     assert len(TECHNIQUES) >= 535 and len(GUIDES) >= 30
     assert set(TABLES) == set(ROLLS) | {"rolls-iniciais"}
     for name, entry in TECHNIQUES.items():

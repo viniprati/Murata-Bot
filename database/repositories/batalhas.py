@@ -70,6 +70,8 @@ class Batalhas(Repository):
                 return state
             state.update(zip(MISSION_KEYS, mission, strict=True))
             state.update(used={}, ready={}, end="")
+            if quest := await self.load_quest(bid):
+                state["quest"] = quest
             state["hp"], state["maximum"] = await self.one(
                 "SELECT vida,vida_maxima FROM participantes_batalha WHERE batalha_id=? AND posicao=1",
                 bid,
@@ -139,6 +141,8 @@ class Batalhas(Repository):
                 (bid, *(state[k] for k in MISSION_KEYS)),
             )
             await self._participant(bid, 1, owner, None, state)
+            if "quest" in state:
+                await self.save_quest(bid, state["quest"])
             uses = [
                 (bid, 1, key, n, 0, 0, 0, state["ready"].get(key))
                 for key, n in state["used"].items()

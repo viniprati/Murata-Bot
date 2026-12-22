@@ -1,0 +1,277 @@
+{
+  "ranks": {
+    "mizunoto": {
+      "name": "Mizunoto",
+      "role": "1525598213288104077",
+      "channel": "1555697142486536332",
+      "oni": false,
+      "enemies": [
+        "oni1"
+      ]
+    },
+    "mizunoe": {
+      "name": "Mizunoe",
+      "role": "873626326328803358",
+      "channel": null,
+      "oni": false,
+      "enemies": [
+        "oni2"
+      ]
+    },
+    "kanoto": {
+      "name": "Kanoto",
+      "role": "1525598242182791248",
+      "channel": null,
+      "oni": false,
+      "enemies": [
+        "oni3"
+      ]
+    },
+    "kanoe": {
+      "name": "Kanoe",
+      "role": "1014637584049250376",
+      "channel": "1555697131120107585",
+      "oni": false,
+      "enemies": [
+        "oni4"
+      ]
+    },
+    "tsuchinoto": {
+      "name": "Tsuchinoto",
+      "role": "1525598227460784261",
+      "channel": null,
+      "oni": false,
+      "enemies": [
+        "oni2",
+        "oni3"
+      ]
+    },
+    "tsuchinoe": {
+      "name": "Tsuchinoe",
+      "role": "1014638190411399209",
+      "channel": "1555697131120107585",
+      "oni": false,
+      "enemies": [
+        "oni-e1"
+      ]
+    },
+    "hinoto": {
+      "name": "Hinoto",
+      "role": "1525598232724373524",
+      "channel": null,
+      "oni": false,
+      "enemies": [
+        "oni4",
+        "oni-e1"
+      ]
+    },
+    "hinoe": {
+      "name": "Hinoe",
+      "role": "1014637834445008986",
+      "channel": "1555697127710134354",
+      "oni": false,
+      "enemies": [
+        "oni5"
+      ]
+    },
+    "kinoto": {
+      "name": "Kinoto",
+      "role": "1525598237585707018",
+      "channel": null,
+      "oni": false,
+      "enemies": [
+        "oni6"
+      ]
+    },
+    "kinoe": {
+      "name": "Kinoe",
+      "role": "1014639087052923041",
+      "channel": "1555697041487691807",
+      "oni": false,
+      "enemies": [
+        "oni7"
+      ]
+    },
+    "hashira1": {
+      "name": "Hashira 1",
+      "role": "873628015777681448",
+      "channel": "1555696971342151762",
+      "oni": false,
+      "enemies": [
+        "oni6",
+        "oni8"
+      ]
+    },
+    "hashira2": {
+      "name": "Hashira 2",
+      "role": "873628015777681448",
+      "channel": "1555697051407355955",
+      "oni": false,
+      "enemies": [
+        "oni-e2"
+      ]
+    },
+    "oni1": {
+      "name": "Oni 1",
+      "role": "1014637213771902986",
+      "channel": "1555697233016524810",
+      "oni": true,
+      "enemies": [
+        "slayer1"
+      ]
+    },
+    "oni2": {
+      "name": "Oni 2",
+      "role": "1014637213771902986",
+      "channel": "1555697031425818708",
+      "oni": true,
+      "enemies": [
+        "slayer2"
+      ]
+    },
+    "inferior1": {
+      "name": "Inferior 1",
+      "role": "1014652407059320842",
+      "channel": "1555697036123308053",
+      "oni": true,
+      "enemies": [
+        "slayer3"
+      ]
+    },
+    "inferior2": {
+      "name": "Inferior 2",
+      "role": "1014652407059320842",
+      "channel": "1555696972869148735",
+      "oni": true,
+      "enemies": [
+        "slayer-e1",
+        "slayer2"
+      ]
+    },
+    "superior1": {
+      "name": "Superior 1",
+      "role": "1115077134231285861",
+      "channel": "1555697184626966568",
+      "oni": true,
+      "enemies": [
+        "slayer4",
+        "slayer-e2"
+      ]
+    },
+    "superior2": {
+      "name": "Superior 2",
+      "role": "1115077134231285861",
+      "channel": "1555697129584992309",
+      "oni": true,
+      "enemies": [
+        "slayer5"
+      ]
+    }
+  },
+  "events": "1555696597789315093",
+  "shop": "1555696808972521582",
+  "narrator": "1126163200728105070",
+  "boss_channels": [
+    "1555697349995659376",
+    "1555697361601298454"
+  ],
+  "boss_rules": "1558274534472294450",
+  "prodigy": "1014637833409024081",
+  "mythical_roles": [
+    "1014649135997132922",
+    "1014651149183357020",
+    "1014651158150783039"
+  ],
+  "weekly_first": [
+    [
+      100,
+      35
+    ],
+    [
+      140,
+      45
+    ],
+    [
+      180,
+      55
+    ],
+    [
+      225,
+      65
+    ]
+  ],
+  "weekly_final": [
+    [
+      150,
+      50
+    ],
+    [
+      200,
+      60
+    ],
+    [
+      250,
+      70
+    ],
+    [
+      300,
+      80
+    ],
+    [
+      350,
+      90
+    ]
+  ],
+  "npcs": {
+    "oni7": {
+      "name": "Ex-Lua Inferior • proteja o inocente",
+      "hp": 300,
+      "attack": 0
+    },
+    "oni-e1": {
+      "name": "Oni Especial",
+      "hp": 125,
+      "attack": 75
+    },
+    "oni-e2": {
+      "name": "Oni Destrutivo",
+      "hp": 440,
+      "attack": 120
+    },
+    "slayer1": {
+      "name": "Caçadora Mizunoto",
+      "hp": 80,
+      "attack": 65
+    },
+    "slayer2": {
+      "name": "Caçador Kanoto",
+      "hp": 100,
+      "attack": 75
+    },
+    "slayer3": {
+      "name": "Grupo de Mizunoes",
+      "hp": 85,
+      "attack": 150
+    },
+    "slayer4": {
+      "name": "Caçador Kinoe",
+      "hp": 350,
+      "attack": 120
+    },
+    "slayer5": {
+      "name": "Ex-Hashira",
+      "hp": 650,
+      "attack": 180
+    },
+    "slayer-e1": {
+      "name": "Kunoichi",
+      "hp": 190,
+      "attack": 85
+    },
+    "slayer-e2": {
+      "name": "Tsuguko",
+      "hp": 580,
+      "attack": 160
+    }
+  }
+}

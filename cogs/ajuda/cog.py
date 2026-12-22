@@ -31,7 +31,17 @@ class Ajuda(commands.Cog):
             inline=False,
             value="`!tecnicas` • `-guia agua` • `-agua1` • `-soco` • `-lenda agua`\n`!luta oni1` • `!luta reset` • `-marca-agua`",
         )
+        result.add_field(
+            name="📜 Missões e treinos",
+            value="`!missoes` • `!missao rank` • `!missao semanal` • `!missao retomar`\n`!treino` • `!treino grupo 1` • `!pergaminho` • `!boss` • `!missoes historico`",
+            inline=False,
+        )
         if is_registrar(ctx.author):
+            result.add_field(
+                name="Equipe de missões",
+                value="`!logmissoes @membro` • `!nivelmissao @membro 20` • `!canalmissao mizunoe` (gerenciar servidor) • `!boss invocar @líder` (narrador)",
+                inline=False,
+            )
             result.add_field(
                 name="Registros",
                 inline=False,
