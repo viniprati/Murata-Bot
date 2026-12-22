@@ -1,6 +1,6 @@
 import discord
 
-from cogs.batalhas.combat import FIGHT
+from cogs.batalhas.combat import finisher, opponent
 from config import TEST_GUILD_ID
 from game import GameError
 from utils import GameView, embed, interaction_error
@@ -59,7 +59,7 @@ def bar(current, maximum, color="🟩"):
 
 
 def fight_embed(state, member):
-    enemy = FIGHT["enemies"][state["enemy"]]
+    enemy = opponent(state)
     result = embed(
         state["end"] or f"⚔️ Batalha de missão • Rodada {state['turn']}", state["log"], 0x9D343E
     )
@@ -70,6 +70,13 @@ def fight_embed(state, member):
         name=state["resource"], value=bar(state["pool"], state["capacity"], "🟦"), inline=False
     )
     result.add_field(name=enemy["name"], value=bar(state["enemy_hp"], enemy["hp"]), inline=False)
+    if q := state.get("quest"):
+        note = f"Etapa **{q['stage'] + 1}/{len(q['stages'])}** • Dano base **{enemy['attack']}K**"
+        if q["category"] == "semanal":
+            note += f" • {enemy['tokens']} tokens • Escola **{q['school'] or 'livre até a primeira técnica'}**"
+        if enemy["effects"]:
+            note += "\n" + enemy["effects"]
+        result.add_field(name="📜 " + q["name"], value=note, inline=False)
     if member.guild.id == TEST_GUILD_ID:
         result.set_footer(
             text="Teste • Atributos zerados recebem valores temporários. Todas as técnicas usam a barra exibida."
@@ -149,6 +156,10 @@ class BattleView(GameView):
             if kind == "luta" and state is not None:
                 if (action == "finalizar") != (state["enemy_hp"] == 0):
                     continue
+                if action == "defender" and "quest" in state and state["enemy"] in ("oni5", "oni6"):
+                    continue
+                if action == "finalizar":
+                    label = finisher(state)
                 if action == "recuperar":
                     label = "Descansar" if state["resource"] == "Energia" else "Respirar"
             button = discord.ui.Button(

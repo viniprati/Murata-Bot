@@ -17,6 +17,7 @@ from cogs.batalhas.combat import (
     update_pvp,
     verify_move,
 )
+from cogs.missoes.fluxo import begin, finish, verify_active
 from game import GameError, normalize, snowflake
 from maestrias import upgraded_moves
 from utils import PANEL_DB_WAIT, allowed, embed, is_registrar, registrar_only, role_ids
@@ -48,7 +49,7 @@ class Batalhas(commands.Cog):
     @staticmethod
     async def load_panel(db, kind, owner, message):
         state = await db.panel(kind, owner, message)
-        if kind == "luta" and state.get("enemy") not in FIGHT["enemies"]:
+        if kind == "luta" and "quest" not in state and state.get("enemy") not in FIGHT["enemies"]:
             raise GameError("Missão incompatível. Encerre com `!luta reset`.")
         return state
 
@@ -63,12 +64,45 @@ class Batalhas(commands.Cog):
         """Abre o painel de combate dos registradores neste canal."""
         await self.open_panel(ctx, "pvp", ctx.channel.id, normalize(turnos))
 
+    async def start_mission(self, member, channel, key, *, ctx=None, interaction=None):
+        guild = member.guild.id
+        owner = member.id
+        async with self.lock("luta", guild, owner):
+            previous = interaction.message.id if interaction else ctx.message.id
+            async with self.bot.db.session(
+                guild, actor=owner, command="missao", wait_timeout=PANEL_DB_WAIT
+            ) as db:
+                state = await begin(db, member, channel, key)
+                state["revision"] = 0
+                await db.save_panel("luta", owner, previous, state)
+            try:
+                view = BattleView(self, "luta", state)
+                result = fight_embed(state, member)
+                if interaction:
+                    await interaction.response.edit_message(embed=result, view=view)
+                    return
+                message = await ctx.send(embed=result, view=view)
+            except BaseException:
+                async with self.bot.db.session(guild) as db:
+                    await db.end_panel("luta", owner, message=previous)
+                raise
+            async with self.bot.db.session(guild) as db:
+                if not await db.replace_panel_message("luta", owner, previous, 0, message.id):
+                    raise GameError("A missão foi encerrada durante o envio.")
+
     async def open_panel(self, ctx, kind, owner, arg):
         async with self.lock(kind, ctx.guild.id, owner):
             if arg == "reset":
-                async with self.bot.db.session(ctx.guild.id) as db:
+                response = "Batalha encerrada."
+                async with self.bot.db.session(
+                    ctx.guild.id, actor=ctx.author.id, command="abandonar"
+                ) as db:
+                    state = await db.panel(kind, owner)
+                    if state and "quest" in state:
+                        await finish(db, owner, state, abandon=True)
+                        response += " " + state["log"]
                     await db.end_panel(kind, owner)
-                await ctx.send("Batalha encerrada.")
+                await ctx.send(response)
                 return
             async with self.bot.db.session(ctx.guild.id) as db:
                 previous = await db.panel_message(kind, owner)
@@ -76,12 +110,16 @@ class Batalhas(commands.Cog):
                     if previous is None:
                         raise GameError("Não há batalha em andamento.")
                     state = await self.load_panel(db, kind, owner, previous)
+                    if "quest" in state:
+                        verify_active(db, state["quest"], ctx.author, ctx.channel.id)
                 elif previous is not None:
                     raise GameError(
                         f"Já há uma batalha aberta. Use `!{kind} retomar` ou `!{kind} reset`."
                     )
                 else:
                     if kind == "luta":
+                        if await db.training(owner) or await db.hunting(owner):
+                            raise GameError("Conclua o treino ou a caça antes de abrir outra luta.")
                         state = start_fight(
                             await db.player(owner), role_ids(ctx.author), arg, guild_id=ctx.guild.id
                         )
@@ -123,12 +161,16 @@ class Batalhas(commands.Cog):
         if lock.locked():
             raise GameError("O painel está sendo atualizado. Aguarde a próxima ação.")
         async with lock:
-            async with self.bot.db.session(guild, wait_timeout=PANEL_DB_WAIT) as db:
+            async with self.bot.db.session(
+                guild, actor=member.id, command=kind, wait_timeout=PANEL_DB_WAIT
+            ) as db:
                 state = await self.load_panel(db, kind, owner, message)
                 if revision is not None and state["revision"] != revision:
                     raise GameError(
                         f"O painel mudou. Use os botões atualizados ou `!{kind} retomar`."
                     )
+                if "quest" in state and action != "fugir":
+                    verify_active(db, state["quest"], member, interaction.channel_id)
                 roles = role_ids(member)
                 moves = {}
                 if kind == "luta" and (
@@ -160,6 +202,8 @@ class Batalhas(commands.Cog):
                         await self.add_member(db, state, values)
                     else:
                         update_pvp(state, action, values)
+                    if state["end"] and "quest" in state:
+                        await finish(db, owner, state)
                     state["revision"] += 1
                     if state["end"]:
                         await db.end_panel(kind, owner)

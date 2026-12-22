@@ -60,9 +60,17 @@ Os dois pacotes levam `main.py`, `requirements.txt` e `discloud.config` na raiz,
 | Consultar famílias disponíveis | `!familias` |
 | Explorar o RPG | `!tecnicas`, `!tecnicas agua`, `-guia agua`, `-guia akaza`, `-lenda vento` |
 | Executar ações | `-agua1`, `-agua 1`, `-soco`, `-desvio2`, `-marca-agua`, `-akaza10` |
-| Lutar em missão | `!luta oni1`, `!luta retomar`, `!luta reset` |
+| Abrir a [central de missões](docs/missoes.md) | `!missoes`, `!missao rank`, `!missao semanal`, `!missao retomar`, `!missoes historico` |
+| Treinar ou caçar | `!treino`, `!treino grupo 1`, `!pergaminho`, `!boss` |
+| Praticar em luta livre | `!luta oni1`, `!luta retomar`, `!luta reset` |
 
 `!marca` consome um roll. `-marca agua` e `-marca-agua` mostram a técnica da marca. Antes de sortear, doar ou usar um item, o Murata verifica se pode enviar mensagens e incorporar links no canal. Se o Discord falhar depois de salvar um sorteio, consulte `!ultimo-roll` antes de tentar de novo. Um registrador continua responsável por aplicar os cargos e os atributos.
+
+### Guia interativo
+
+Use `!ajuda`, `!help` ou `!murata` para abrir os primeiros passos. Escolha uma seção no menu ou use os atalhos **Ficha**, **Combate** e **Missões**. Os botões **Anterior**, **Início** e **Próximo** trocam o conteúdo na mesma mensagem. Depois de cinco minutos sem interação, os controles somem e o texto permanece disponível.
+
+O botão **Buscar** localiza um assunto ou comando sem executar o exemplo. Você também pode abrir um guia diretamente com `!ajuda doar`, `!ajuda missão semanal` ou `-ajuda akaza1`. Os exemplos acompanham o prefixo usado. Só quem abriu a ajuda pode navegar. O menu da equipe segue as permissões atuais dessa pessoa e a mensagem é visível no canal.
 
 ### Catálogos interativos
 
@@ -126,7 +134,7 @@ Para ajustes, `10` define o valor, `+10` soma e `- 10` subtrai. Vida, Velocidade
 | `cogs/ajuda/`, `cogs/ficha/` | Ajuda, ficha, imagem, ranking e navegação |
 | `cogs/administracao/`, `cogs/inventario/` | Ajustes, VIP, resets, sorteios, doações e consumíveis |
 | `cogs/habilidades/` | Cadastro, ocupação de slots e limites globais |
-| `cogs/tecnicas/`, `cogs/batalhas/` | Catálogo, guias, ornamentos, missões e PVP |
+| `cogs/tecnicas/`, `cogs/batalhas/`, `cogs/missoes/` | Catálogo, guias, ornamentos, missões e PVP |
 | `data/` | Textos, tabelas de sorteio, cargos e parâmetros do RPG em JSON |
 | `scripts/`, `docs/`, `tests/` | Importador, documentação e testes locais |
 

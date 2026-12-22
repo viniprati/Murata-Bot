@@ -3,6 +3,7 @@
 import random
 import re
 
+from cogs.missoes.regras import SCHOOLS
 from cogs.tecnicas.catalog import TECHNIQUES, check_access, technique_key
 from config import MUZAN, ONI, TEST_GUILD_ID
 from game import STATUS_ROLES, GameError, character_class, load_data, normalize
@@ -23,9 +24,20 @@ def level(roles, key):
     return max((i for i, role in enumerate(STATUS_ROLES[key], 1) if int(role) in roles), default=0)
 
 
-def start_fight(player, roles, enemy, *, guild_id=None):
+def opponent(state):
+    quest = state.get("quest")
+    if quest:
+        return quest["stages"][quest["stage"]]
+    return FIGHT["enemies"][state["enemy"]]
+
+
+def finisher(state):
+    return "Devorar" if state.get("quest", {}).get("oni") else "Decapitar"
+
+
+def start_fight(player, roles, enemy, *, guild_id=None, quest=None):
     player = battle_stats(player, guild_id)
-    if enemy not in FIGHT["enemies"]:
+    if not quest and enemy not in FIGHT["enemies"]:
         raise GameError("Escolha oni1, oni2, oni3, oni4, oni5, oni6 ou oni8.")
     if min(player["Vida"], player["Velocidade"]) <= 0:
         raise GameError("Peça a um registrador para preencher Vida e Velocidade antes de lutar.")
@@ -40,7 +52,8 @@ def start_fight(player, roles, enemy, *, guild_id=None):
         "enemy": enemy,
         "hp": player["Vida"],
         "maximum": player["Vida"],
-        "enemy_hp": FIGHT["enemies"][enemy]["hp"],
+        "enemy_hp": quest["stages"][0]["hp"] if quest else FIGHT["enemies"][enemy]["hp"],
+        **({"quest": quest} if quest else {}),
         "turn": 1,
         "attack": player["Velocidade"],
         "resource": resource,
@@ -50,7 +63,7 @@ def start_fight(player, roles, enemy, *, guild_id=None):
         "strength": max(0, level(roles, "forca") - 1) * 10,
         "used": {},
         "ready": {},
-        "log": "Um oni apareceu. Escolha sua ação.",
+        "log": "Escolha sua ação." if quest else "Um oni apareceu. Escolha sua ação.",
         "end": "",
     }
 
@@ -74,6 +87,14 @@ def verify_move(state, name, uid, roles, moves=MOVES, *, guild_id=None):
         raise GameError("Sem energia. Use Descansar para passar o turno de atordoamento.")
     if name not in moves or name not in TECHNIQUES:
         raise GameError("Golpe indisponível no modo automático. Consulte o botão Habilidades.")
+    quest = state.get("quest", {})
+    if (
+        quest.get("category") == "semanal"
+        and quest["school"]
+        and name in SCHOOLS
+        and SCHOOLS[name] != quest["school"]
+    ):
+        raise GameError(f"Na semanal você já escolheu a escola {quest['school']}.")
     move = moves[name]
     check_access(TECHNIQUES[name], uid, roles, guild_id=guild_id)
     if guild_id != TEST_GUILD_ID and move["resource"] not in ("ambos", state["resource"]):
@@ -92,12 +113,14 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
         raise GameError("A luta já terminou.")
     if state["enemy_hp"] == 0:
         if action != "finalizar":
-            raise GameError("O oni caiu. Finalize a luta.")
+            raise GameError("O adversário caiu. Finalize a luta.")
         state.update(end="🏆 Missão cumprida", log="Você venceu a batalha!")
         return
     if action == "fugir":
         state.update(end="🏃 Fuga", log="Você escapou da batalha.")
         return
+    if "quest" in state and state["enemy"] in ("oni5", "oni6") and action == "defender":
+        raise GameError("Defesa comum ineficaz neste encontro. Use Desviar.")
     if action not in ("atacar", "defender", "desviar", "recuperar", "tecnica"):
         raise GameError("Ação inválida para esta rodada.")
     if stunned(state) and action != "recuperar":
@@ -107,6 +130,8 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
     if action == "tecnica":
         technique = technique_key(technique or "")
         move = verify_move(state, technique, uid, roles, moves, guild_id=guild_id)
+        if state.get("quest", {}).get("category") == "semanal" and technique in SCHOOLS:
+            state["quest"]["school"] = SCHOOLS[technique]
         power = move["damage"] + state["strength"]
         if move.get("double_at_40") and state["hp"] * 100 <= state["maximum"] * 40:
             power *= 2
@@ -120,7 +145,8 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
 
     choice, defense, reaction = dice or (random.randint(1, 10) for _ in range(3))
     enemy_action = "atacar" if choice <= 6 else "defender" if choice <= 8 else "desviar"
-    damage = FIGHT["enemies"][state["enemy"]]["attack"] if choice <= 6 else 0
+    enemy = state["enemy"]
+    damage = opponent(state)["attack"] if choice <= 6 else 0
     hit = 0
     if action in ("atacar", "tecnica"):
         hit = power
@@ -140,14 +166,26 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
     elif action == "desviar" and damage and reaction >= 7:
         damage = 0
         hit = (power + 1) // 2
+    if enemy == "slayer5" and state["turn"] <= 2:
+        hit = 0
+    if "quest" in state and enemy == "oni5" and damage:
+        damage += 10
+    if "quest" in state and enemy == "oni6" and damage and hit < state["enemy_hp"]:
+        # A presa perde a próxima ação, o NPC age sozinho nessa rodada.
+        state["turn"] += 1
+        if random.randint(1, 10) <= 6:
+            damage += opponent(state)["attack"]
+        enemy_action += " e prendeu você por uma rodada"
     state["enemy_hp"] = max(0, state["enemy_hp"] - hit)
     state["hp"] = max(0, state["hp"] - damage)
     state["log"] = (
-        f"Você escolheu **{technique or action}** e o oni escolheu **{enemy_action}**. Dano causado **{hit}K** • recebido **{damage}K**."
+        f"Você escolheu **{technique or action}** e o adversário escolheu **{enemy_action}**. Dano causado **{hit}K** • recebido **{damage}K**."
     )
     if state["enemy_hp"] == 0:
         state["hp"] = max(1, state["hp"])
-        state["log"] += " O oni caiu! Use **Decapitar** para finalizar."
+        state["log"] += f" Use **{finisher(state)}** para finalizar."
+    elif enemy == "oni7" and state["turn"] >= 3:
+        state["end"] = "⏳ O inocente foi atingido"
     elif state["hp"] == 0:
         state["end"] = "☠️ Derrota"
     elif move.get("cost") and state["pool"] == 0 and state["resource"] == "Fôlego":
