@@ -86,6 +86,12 @@ Apenas os valores padrão conhecidos das habilidades mudam. Os ajustes por servi
 
 A visão `habilidades_efetivas` reúne as atribuições manuais e as automáticas sem duplicar titulares. O bot atualiza os grupos de vagas conforme observa os cargos. A consulta de vagas e novas atribuições com cota também verificam os titulares disponíveis no cache do servidor. Registros antigos sem classificação entram na contagem total. A equipe deve conferir os cargos desses membros antes de preencher as últimas vagas de um grupo.
 
+### Atualização da versão 5 para a 6
+
+A [central de missões](missoes.md) usa `progresso_missoes`, `historico_missoes` e `espolios` por personagem. Os horários de disponibilidade são segundos Unix. A tabela `canais_missoes` guarda os ajustes de cada servidor. As lutas já abertas continuam válidas e seguem sem prêmios automáticos.
+
+As tabelas `expedicoes` e `etapas_missao` preservam o vínculo da missão com a batalha. Ao finalizar, o bot grava o resultado e as recompensas e remove o painel na mesma transação. O cancelamento da semanal também registra a penalidade. O banco guarda os treinos em `treinos` e as caças em `cacas` e `equipe_caca`. Os convites de grupo que ainda não começaram expiram em cinco minutos.
+
 ## Catálogos e configuração
 
 Os arquivos em `data/` mantêm conteúdo e parâmetros do RPG, como mensagens, chances e requisitos de cargo. As fichas e os painéis ficam em tabelas SQLite. O [importador de dados do BDFD](migracao.md) aceita JSON como formato de entrada.

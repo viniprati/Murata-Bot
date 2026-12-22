@@ -1,0 +1,71 @@
+# Central de missões
+
+Abra `!missoes` ou `-missões`. O menu segue o autor da mensagem durante cinco minutos. Os botões de combate continuam funcionando depois de reiniciar o bot. Se precisar de um painel novo, use `!missao retomar` no canal de origem. A aba **Histórico** guarda os resultados e recibos.
+
+## Roteiro de teste
+
+No servidor de testes `1442105700246491189`, qualquer membro pode selecionar as 18 rotas sem cargo, canal, nível ou espera entre tentativas. A ficha e o inventário desse servidor são independentes dos demais. Atributos zerados recebem valores temporários na luta. Para acelerar os testes, use `!setar @membro all 1000` na ficha de teste.
+
+1. Abra **Rank** e escolha **Mizunoto**. Ataque e finalize com **Decapitar**. Confira a contagem em `!status`.
+2. Use `!missao oni1`. O personagem usa Energia e finaliza com **Devorar**. O comando antigo `-oni1` continua exibindo o texto do NPC.
+3. Abra **Semanal** e escolha um dos lados. Use uma técnica, derrote o primeiro NPC e tente trocar de escola. Retome a missão e derrote o segundo NPC. Confira os tokens e compre um pergaminho na loja.
+4. Abra `!treino pesado` e use `!treino simular` para testar a recompensa. A simulação só funciona no servidor de testes. Para testar a interrupção, comece outro treino pesado e mande uma mensagem comum.
+5. Use `!boss invocar @membro`, `!boss elevar 1`, `!boss escolher 1` e `!boss vencer`. Um resultado mítico já está no máximo. No teste, a invocação e a elevação também funcionam com saldo zero.
+6. Confira `!logmissoes @membro`, `!missoes historico` e a aba **Itens**. O reset individual e o global limpam o progresso atual, inclusive níveis locais, espólios, treinos e caças. O histórico é preservado.
+
+## Missões de rank
+
+A associação entre rank e inimigos é **provisória**. Os NPCs vieram dos comandos antigos. Os canais e cargos informados estão em [data/missoes.json](../data/missoes.json). A equipe pode alterar as sequências em `ranks` e reiniciar o bot. Cada missão em andamento mantém os NPCs sorteados e seus atributos.
+
+| Comando depois de `!missao` | Encontros na versão de teste | Canal padrão |
+| --- | --- | --- |
+| `mizunoto` | oni1 | 1555697142486536332 |
+| `mizunoe` | oni2 | Pendente |
+| `kanoto` | oni3 | Pendente |
+| `kanoe` | oni4 | 1555697131120107585 |
+| `tsuchinoto` | oni2 → oni3 | Pendente |
+| `tsuchinoe` | oni-e1 | 1555697131120107585 |
+| `hinoto` | oni4 → oni-e1 | Pendente |
+| `hinoe` | oni5 | 1555697127710134354 |
+| `kinoto` | oni6 | Pendente |
+| `kinoe` | oni7 | 1555697041487691807 |
+| `hashira1` | oni6 → oni8 | 1555696971342151762 |
+| `hashira2` | oni-e2 | 1555697051407355955 |
+| `oni1` | slayer1 | 1555697233016524810 |
+| `oni2` | slayer2 | 1555697031425818708 |
+| `inferior1` | slayer3 | 1555697036123308053 |
+| `inferior2` | slayer-e1 → slayer2 | 1555696972869148735 |
+| `superior1` | slayer4 → slayer-e2 | 1555697184626966568 |
+| `superior2` | slayer5 | 1555697129584992309 |
+
+O bot confere a raça e os cargos do Discord. Para um caçador com mais de um posto vale o maior cadastrado. Híbridos usam as rotas humanas quando possuem os cargos de caçador. O cargo geral de Hashira libera as duas rotas da classe. Para onis, o grupo atual libera suas duas alternativas, com prioridade para Superior, depois Inferior, depois Oni comum. O tempo de espera é compartilhado entre rotas de rank e começa na vitória. São 20 minutos para humanos e 40 para onis.
+
+Cada vitória faz um d100. A partir de 96, o jogador recebe um Pergaminho Místico. A cada 25 conclusões o bot soma 50K à Vida, Velocidade e Fôlego ou Energia. Também entrega dois de cada roll básico, exceto Prodígio, que recebe um. Marca e Marechi seguem fora do conjunto básico. Esses créditos são diretos. O jogador pode usar **Diária** para praticar contra um NPC aleatório a cada 24 horas, sem alterar o contador de rank. A luta livre `!luta` também não paga prêmios da central.
+
+## Configuração da equipe
+
+- Um administrador com **Gerenciar servidor** pode usar `!canalmissao mizunoe` dentro do destino. Troque a chave por qualquer rank, `semanal` ou `boss`. Para bosses o comando acrescenta canais aos dois extremos informados. Cadastre os canais intermediários individualmente. Para restaurar os padrões de uma chave, use `!canalmissao mizunoe padrao`. As cinco rotas sem canal ficam bloqueadas fora do teste até serem configuradas.
+- Registradores usam `!nivelmissao @membro 20` depois de conferir o Arcane e `!logmissoes @membro 2` para a segunda página de recibos. Níveis e money são locais. Não há sincronização com Arcane ou UnbelievaBoat.
+- **Eventos** aponta para o canal de avisos. O agendamento e a seleção dos participantes continuam com a organização.
+
+## Semanal
+
+A partir do nível 15, abra **Semanal** na categoria **Missão Semanal** ou no canal configurado. Os dois sorteios usam os pesos do catálogo antigo. O segundo oponente recebe os benefícios próprios da classe de elite, indicados no painel para a narração. Os efeitos especiais dessas habilidades continuam sob interpretação do narrador. Os valores de vida e dano básicos em `weekly_first` e `weekly_final` são provisórios, em milhares. Cada habilidade efetiva soma 25K a ambos os NPCs e possuir ao menos uma escola mítica soma 100K. A lista inicial de míticas usa Sol, Doma e Akaza e pode ser ajustada em `mythical_roles`.
+
+A primeira técnica de respiração ou Kekkijutsu fixa a escola até o fim da missão. A vida e o recurso continuam na etapa seguinte. A vitória rende de 1 a 4 tokens pelo primeiro NPC e de 2 a 10 pelo final, mais 2 pela conclusão. A nova tentativa fica disponível sete dias após a vitória. Derrota e fuga não rendem tokens. A fuga, inclusive por `!missao abandonar` ou `!luta reset`, bloqueia a semanal por três dias. A loja da central e `!pergaminho` trocam 5 tokens por um pergaminho.
+
+## Caça narrada
+
+O narrador usa o cargo `1126163200728105070`. Confirme com o grupo quem vai pagar antes da invocação e de uma elevação. A equipe confere a composição permitida no canal `1558274534472294450`. O bot verifica nível 20, mesma raça, posto a partir de Mizunoe ou Oni Especial e a restrição de um único acompanhante oni comum ou inferior para uma Lua Superior.
+
+1. `!boss invocar @líder [@aliados]` consome um pergaminho do primeiro participante e faz dois sorteios no catálogo da raça adversária. `!boss` consulta a caça do canal.
+2. `!boss elevar 2` usa mais um pergaminho do líder e sorteia a segunda opção na raridade seguinte. É permitida uma elevação por caça.
+3. `!boss escolher 1` fixa o adversário e exibe o texto original. A equipe conduz a luta e dobra os usos das formas do boss se o desafiante usar mais de uma escola. Habilidades e formas de família ficam fora dessa regra.
+4. O narrador usa `!boss vencer`, `!boss derrota` ou `!boss cancelar`. Os pergaminhos consumidos não são reembolsados. O bot entrega os prêmios da raridade e sorteia os drops com d10. Itens especiais ficam em **Espólios** na aba de itens. Upgrades de cargo e escolhas pendentes aparecem no recibo para validação manual. Os comandos antigos de narração continuam disponíveis sem movimentar o inventário.
+
+## Treinos
+
+- `!treino basico 3` dura três horas. Aceita de uma a cinco horas com ganho fixo de 10K ao concluir e espera de 12 horas.
+- `!treino-pesado` dura dez minutos. Rende 10K ou 20K com o cargo de prodígio. A espera é de 16 horas. O bot observa mensagens e interações que recebe enquanto estiver conectado. Não consegue comprovar presença silenciosa nem atividade durante uma queda.
+- `!treino grupo 2` abre um convite de duas horas. Os participantes entram pelo botão e o líder confirma o início. Para os testes, o convite aceita de duas a dez pessoas e de uma a cinco horas. Cada hora rende 20K e um roll aleatório de família, escola ou sentido por pessoa. O bot acompanha o tempo e a equipe acompanha o duelo.
+- `!treino concluir` resgata o treino no canal de origem. Uma pessoa conclui para o grupo inteiro. `!treino cancelar` encerra sem prêmio para todos.
