@@ -2,7 +2,7 @@
 
 Abra `!missoes` ou `-missões`. O menu segue o autor da mensagem durante cinco minutos. Os botões de combate continuam funcionando depois de reiniciar o bot. Se precisar de um painel novo, use `!missao retomar` no canal de origem. A aba **Histórico** guarda os resultados e recibos.
 
-Na Night Vision, o [canal exclusivo](../README.md#canal-exclusivo-da-night-vision) substitui temporariamente os canais e a categoria de início descritos abaixo, inclusive nas rotas com canal pendente.
+Na Night Vision, o [canal exclusivo](../README.md#canal-exclusivo-da-night-vision) permite testar todas as rotas e os comandos de narrador sem cargos, níveis ou intervalo entre missões. A loja fornece pergaminhos grátis. Todos os dados desse teste ficam separados das fichas oficiais.
 
 ## Roteiro de teste
 
@@ -11,7 +11,7 @@ No servidor de testes `1442105700246491189`, qualquer membro pode selecionar as 
 1. Abra **Rank** e escolha **Mizunoto**. Ataque e finalize com **Decapitar**. Confira a contagem em `!status`.
 2. Use `!missao oni1`. O personagem usa Energia e finaliza com **Devorar**. O comando antigo `-oni1` continua exibindo o texto do NPC.
 3. Abra **Semanal** e escolha um dos lados. Use uma técnica, derrote o primeiro NPC e tente trocar de escola. Retome a missão e derrote o segundo NPC. Confira os tokens e compre um pergaminho na loja.
-4. Abra `!treino pesado` e use `!treino simular` para testar a recompensa. A simulação só funciona no servidor de testes. Para testar a interrupção, comece outro treino pesado e mande uma mensagem comum.
+4. Abra `!treino pesado` e use `!treino simular` para testar a recompensa. A simulação só funciona no canal ou no servidor de testes. Para testar a interrupção, comece outro treino pesado e mande uma mensagem comum no mesmo canal.
 5. Use `!boss invocar @membro`, `!boss elevar 1`, `!boss escolher 1` e `!boss vencer`. Um resultado mítico já está no máximo. No teste, a invocação e a elevação também funcionam com saldo zero.
 6. Confira `!logmissoes @membro`, `!missoes historico` e a aba **Itens**. O reset individual e o global limpam o progresso atual, inclusive níveis locais, espólios, treinos e caças. O histórico é preservado.
 

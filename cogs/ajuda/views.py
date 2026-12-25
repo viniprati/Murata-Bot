@@ -6,6 +6,7 @@ from contextlib import suppress
 
 import discord
 
+import config
 from cogs.tecnicas.catalog import (
     BREATHS,
     CATEGORIES,
@@ -151,6 +152,12 @@ class HelpView(OwnerView):
         if key == "tecnicas" and query:
             intro = technique_tip(query, self.prefix) or intro
         result = embed(f"{current.icon} {current.title}", intro, current.color)
+        if config.has_test_channel(self.guild_id):
+            result.description = (
+                "🧪 **Modo de teste** • Todos os comandos estão liberados. As fichas são de teste e os cargos são simulados. "
+                "Aqui você pode repetir missões sem espera e usar rolls, itens e pergaminhos grátis. As regras abaixo descrevem o jogo oficial.\n"
+                + intro
+            )
         avatar = getattr(self.bot.user, "display_avatar", None)
         result.set_author(
             name="NIGHT VISION   •   GUIA DO BOT", icon_url=avatar.url if avatar else None

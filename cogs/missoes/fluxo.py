@@ -27,7 +27,7 @@ async def begin(db, member, channel, key, now=None):
     now = int(time.time()) if now is None else now
     uid = member.id
     roles = role_ids(member)
-    test = db.id == config.TEST_GUILD_ID
+    test = config.in_test_mode(db.id)
     data = await db.progress(uid)
     bindings = await db.mission_channels()
     if await db.panel_message("luta", uid):
@@ -91,7 +91,7 @@ async def begin(db, member, channel, key, now=None):
 
 
 def verify_active(db, quest, member, channel_id):
-    if db.id == config.TEST_GUILD_ID:
+    if config.in_test_mode(db.id):
         return
     if channel_id != quest["channel"]:
         raise GameError(f"Retome no canal original <#{quest['channel']}>.")
@@ -159,18 +159,19 @@ async def finish(db, uid, state, *, abandon=False, now=None):
     await db.save_progress(uid, data)
     await db.record_activity(uid, now, category, q["name"], result, detail)
     state["log"] = detail
-    if db.id == config.TEST_GUILD_ID:
+    if config.in_test_mode(db.id):
         state["log"] += "\n🧪 No teste você pode repetir imediatamente."
 
 
 async def buy_scroll(db, uid):
     data = await db.progress(uid)
-    if data["tokens"] < 5:
-        raise GameError("Você precisa de 5 tokens para comprar um pergaminho.")
-    data["tokens"] -= 5
+    note = "Simulação sem custo • +1 pergaminho"
+    if not config.has_test_channel(db.id):
+        if data["tokens"] < 5:
+            raise GameError("Você precisa de 5 tokens para comprar um pergaminho.")
+        data["tokens"] -= 5
+        note = "−5 tokens • +1 pergaminho"
     data["pergaminhos"] += 1
     await db.save_progress(uid, data)
-    await db.record_activity(
-        uid, int(time.time()), "loja", "Pergaminho Místico", "Compra", "−5 tokens • +1 pergaminho"
-    )
+    await db.record_activity(uid, int(time.time()), "loja", "Pergaminho Místico", "Compra", note)
     return data

@@ -46,6 +46,10 @@ def render(
     kind = character_class(roles)
     label, picture, ranking = config.CLASSES.get(kind, ("Sem classe", "Apa", "rankhum"))
     result = embed(f"{SECTIONS[section]} • {member.display_name}", f"{member.mention} · {label}")
+    if config.has_test_channel(member.guild.id):
+        result.set_footer(
+            text="🧪 Ficha de teste • qualquer participante pode alterar os dados deste teste"
+        )
     result.set_thumbnail(url=member.display_avatar.url)
     if profile:
         result.description += "\n" + identity(profile)

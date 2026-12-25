@@ -19,6 +19,8 @@ class Ficha(commands.Cog):
 
     @commands.Cog.listener()
     async def on_member_update(self, before, after):
+        if config.has_test_channel(after.guild.id):
+            return
         if after.bot or not allowed(after.guild.id) or before.roles == after.roles:
             return
         async with self.bot.db.session(after.guild.id) as db:

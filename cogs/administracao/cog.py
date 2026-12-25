@@ -1,7 +1,7 @@
 import discord
 from discord.ext import commands
 
-from config import TEST_GUILD_ID, VIP_ROLES
+from config import VIP_ROLES, has_test_channel, in_test_mode
 from game import (
     BASIC_ROLLS,
     INITIAL,
@@ -80,7 +80,7 @@ class Administracao(commands.Cog):
             )
         changes = "\n".join(f"{k} · {before[k]} → {v}" for k, v in player.items() if before[k] != v)
         action = "removido" if remove else "concedido"
-        if ctx.guild.id == TEST_GUILD_ID:
+        if in_test_mode(ctx.guild.id):
             action += " • simulação local"
         await report(ctx, f"VIP {vip.title()} {action}", f"{membro.mention}\n{changes}")
 
@@ -106,7 +106,12 @@ class Administracao(commands.Cog):
     @guild_owner()
     async def resetartudo(self, ctx, confirmacao: str = ""):
         """Reinicia os atributos, inventários e rolls do servidor."""
+        sandbox = has_test_channel(ctx.guild.id)
         if confirmacao != str(ctx.guild.id):
+            if sandbox:
+                raise GameError(
+                    f"Isso reinicia as fichas e encerra as atividades de todos neste teste. As fichas oficiais ficam intactas. Confirme com `!resetartudo {ctx.guild.id}`."
+                )
             raise GameError(
                 f"Isso zera atributos, itens, saldos de missões e níveis locais, encerra treinos e caças, restaura os seis rolls básicos e encerra as batalhas do servidor. Confirme com `!resetartudo {ctx.guild.id}`."
             )
@@ -114,7 +119,7 @@ class Administracao(commands.Cog):
             count = await db.reset_all()
         await report(
             ctx,
-            "Servidor reiniciado",
+            "Teste reiniciado" if sandbox else "Servidor reiniciado",
             f"{count} fichas reiniciadas. Habilidades, imagens e rolls de Marca e Marechi preservados.",
         )
 

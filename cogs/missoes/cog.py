@@ -30,13 +30,7 @@ class Missoes(commands.Cog):
 
     async def cog_load(self):
         # Um servidor movimentado não deve abrir uma transação a cada mensagem.
-        rows = await self.bot.db.conn.execute_fetchall(
-            """SELECT p.servidor_id,p.usuario_id,t.inicio+600 FROM treinos t
-               JOIN personagens p ON p.id=t.personagem_id
-               WHERE modalidade='pesado' AND t.inicio+600>?""",
-            (int(time.time()),),
-        )
-        self.heavy = {(guild, user): deadline for guild, user, deadline in rows}
+        self.heavy = await self.bot.db.heavy_trainings(int(time.time()))
 
     async def training_action(self, member, channel, action, hours=1):
         key = (member.guild.id, member.id)
@@ -156,7 +150,7 @@ class Missoes(commands.Cog):
     @guild_permission("manage_guild")
     async def canalmissao(self, ctx, missao: str, acao: str = "definir"):
         """Define este canal como destino da missão ou o adiciona à lista de bosses."""
-        if ctx.guild.id in config.EXCLUSIVE_CHANNELS:
+        if ctx.guild.id in config.EXCLUSIVE_CHANNELS and not config.has_test_channel(ctx.guild.id):
             raise GameError("Enquanto o canal for exclusivo, todas as missões acontecem aqui.")
         key = normalize(missao)
         if key not in RANKS and key not in ("semanal", "boss"):
@@ -172,6 +166,8 @@ class Missoes(commands.Cog):
             else:
                 raise GameError("Escolha definir ou padrão.")
             await db.audit(None, key, str(sorted(old)), place)
+        if config.has_test_channel(ctx.guild.id):
+            place += " • Simulação. O bot continua restrito a este canal."
         await report(ctx, "Canal de missão", f"**{key}** • {place}")
 
     @commands.Cog.listener()

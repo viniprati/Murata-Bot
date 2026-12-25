@@ -182,13 +182,13 @@ def spend(player, field, amount):
     player[field] -= amount
 
 
-def use_item(player, roles, item, amount):
-    if amount < 1 or amount > player[item]:
+def use_item(player, roles, item, amount, *, free=False):
+    if amount < 1 or (not free and amount > player[item]):
         raise GameError(f"Quantidade inválida. Você tem {player[item]} de {item}.")
     if item in SLOT_ROLES:
-        if amount != 1 or SLOT_ROLES[item] in roles:
+        if amount != 1 or (not free and SLOT_ROLES[item] in roles):
             raise GameError("Use um slot por vez e somente se ainda não tiver o cargo.")
-        effect = f"Cargo <@&{SLOT_ROLES[item]}> recebido."
+        effect = "Uso de slot simulado." if free else f"Cargo <@&{SLOT_ROLES[item]}> recebido."
     elif item == "StatusExtra":
         valid = [r for r in RANKS if all(int(role) in roles for role in r["roles"])]
         if not valid:
@@ -202,5 +202,6 @@ def use_item(player, roles, item, amount):
         effect = f"+{amount}K em {', '.join(fields)}. Limite de {rank['name']} — {rank['limit']}K."
     else:
         effect = "Treino pulado." if item == "Timeskip" else "Metade do treino pulada."
-    spend(player, item, amount)
+    if not free:
+        spend(player, item, amount)
     return amount, effect

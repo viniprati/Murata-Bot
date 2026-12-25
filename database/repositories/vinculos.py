@@ -13,15 +13,15 @@ LINKS = (
 
 class Vinculos(Repository):
     async def with_test_vips(self, user, roles):
-        """Os cargos VIP da Night Vision não existem no servidor de testes."""
-        if self.id != config.TEST_GUILD_ID:
+        """Em teste os VIPs são locais, mesmo quando o membro tem o cargo real."""
+        if not config.in_test_mode(self.id):
             return roles
         rows = await self.rows(
             """SELECT v.cargo_id FROM personagem_vips pv JOIN vips v ON v.id=pv.vip_id
                WHERE pv.personagem_id=?""",
             await self.character(user),
         )
-        return roles | {role for (role,) in rows}
+        return roles.difference(config.VIP_ROLES.values()) | {role for (role,) in rows}
 
     async def sync_roles(self, user, roles, *, previous=(), update_vips=False):
         """Atualiza vínculos e benefícios locais sem alterar cargos do Discord."""
@@ -29,7 +29,7 @@ class Vinculos(Repository):
         await self.sync_skill_group(user, roles)
         pid = await self.character(user)
         for table, key in LINKS:
-            if table == "vips" and self.id == config.TEST_GUILD_ID and not update_vips:
+            if table == "vips" and config.in_test_mode(self.id) and not update_vips:
                 continue
             expected = {
                 name

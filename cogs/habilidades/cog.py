@@ -65,7 +65,7 @@ class Habilidades(commands.Cog):
             if not remove and (skill in QUOTAS or skill in (11, 14)):
                 await refresh_groups(db, ctx.guild)
             roles = role_ids(member)
-            if ctx.guild.id == config.TEST_GUILD_ID and roles.isdisjoint(config.CLASSES):
+            if config.in_test_mode(ctx.guild.id) and roles.isdisjoint(config.CLASSES):
                 roles.add(config.ONI if SKILLS[skill]["group"] == "Oni" else config.HUMAN)
             used, maximum = await db.change_skill(member.id, skill, remove, roles=roles)
         action = "removida" if remove else "adicionada"

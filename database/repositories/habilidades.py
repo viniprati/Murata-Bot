@@ -29,7 +29,7 @@ class Habilidades(Repository):
         if pid is None:
             return
         kind = character_class(roles)
-        if self.id == config.TEST_GUILD_ID and kind is None:
+        if config.in_test_mode(self.id) and kind is None:
             kind = config.HUMAN
         race = (
             "oni"

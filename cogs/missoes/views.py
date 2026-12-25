@@ -33,11 +33,6 @@ def summary(data):
     )
 
 
-def remaining(data, field):
-    stamp = data[field + "_ate"]
-    return f"<t:{stamp}:R>" if stamp > time.time() else "Disponível"
-
-
 class Central(OwnerView):
     def __init__(self, bot, member, page="inicio", index=1):
         super().__init__(member.id)
@@ -45,7 +40,11 @@ class Central(OwnerView):
         self.page = page
         self.index = index
         self.busy = False
-        self.test = member.guild.id == config.TEST_GUILD_ID
+        self.test = config.in_test_mode(member.guild.id)
+
+    def remaining(self, data, field):
+        stamp = data[field + "_ate"]
+        return f"<t:{stamp}:R>" if not self.test and stamp > time.time() else "Disponível"
 
     def button(self, title, target, row, *, style=discord.ButtonStyle.secondary):
         emoji, label = title.split(" ", 1)
@@ -80,8 +79,12 @@ class Central(OwnerView):
         if notice:
             result.add_field(name="Atualização", value=notice, inline=False)
         if self.test:
+            place = f" em <#{config.TEST_CHANNEL_ID}>" if config.has_test_channel(guild_id) else ""
+            result.description += (
+                f"\n🧪 Teste{place} • todas as rotas liberadas, sem espera entre missões."
+            )
             result.set_footer(
-                text="🧪 Teste • todas as rotas, sem espera entre missões • dados isolados"
+                text="🧪 Dados de teste isolados • os requisitos e intervalos abaixo valem no jogo oficial"
             )
         if active:
             quest = active.get("quest")
@@ -109,7 +112,7 @@ class Central(OwnerView):
                 ("semanal", "Semanal"),
                 ("diaria", "Prática diária"),
             ):
-                result.add_field(name=title, value=remaining(data, field))
+                result.add_field(name=title, value=self.remaining(data, field))
             result.add_field(name="Treino", value=training_info(row), inline=False)
             for i, (section, label) in enumerate(list(PAGES.items())[1:]):
                 self.button(
@@ -121,7 +124,7 @@ class Central(OwnerView):
             return result
         if page == "rank":
             result.add_field(
-                name="Próxima missão • " + remaining(data, "rank"),
+                name="Próxima missão • " + self.remaining(data, "rank"),
                 value="20 min para humanos e 40 min para onis. A cada 25 vitórias, +50K nos atributos e 2 rolls all (1 de prodígio). Pergaminho em 96+ no d100.",
                 inline=False,
             )
@@ -174,7 +177,7 @@ class Central(OwnerView):
                 else "Na categoria **Missão Semanal**"
             )
             result.add_field(
-                name="Nível 15 • " + remaining(data, "semanal"),
+                name="Nível 15 • " + self.remaining(data, "semanal"),
                 value=f"{place}, derrote os dois NPCs com uma só escola. A vitória rende os tokens dos dois mais 2. Fugir ou resetar bloqueia por 3 dias.\nCada habilidade soma 25K à vida de cada NPC. Escola mítica soma 100K. Atributos de base em teste.",
                 inline=False,
             )
@@ -186,7 +189,7 @@ class Central(OwnerView):
                     self.button("⚔️ Iniciar semanal", "start:semanal", 0)
         elif page == "diaria":
             result.add_field(
-                name=remaining(data, "diaria"),
+                name=self.remaining(data, "diaria"),
                 value="Inimigo aleatório para praticar. Sem prêmios de rank. Renovação 24 h após vencer.",
                 inline=False,
             )
@@ -205,12 +208,19 @@ class Central(OwnerView):
                 inline=False,
             )
         elif page == "loja":
+            free = config.has_test_channel(guild_id)
+            price = "sem custo no teste" if free else "5 tokens"
             result.add_field(
-                name="Pergaminho Místico • 5 tokens",
+                name=f"Pergaminho Místico • {price}",
                 value=f"Gaste um pergaminho por invocação ou aumento de raridade. Loja do servidor em <#{RULES['shop']}>.",
                 inline=False,
             )
-            self.button("📜 Comprar por 5 tokens", "comprar", 0, style=discord.ButtonStyle.success)
+            self.button(
+                "📜 Obter grátis" if free else "📜 Comprar por 5 tokens",
+                "comprar",
+                0,
+                style=discord.ButtonStyle.success,
+            )
         elif page == "eventos":
             result.add_field(
                 name="Batalhas programadas",
@@ -226,12 +236,12 @@ class Central(OwnerView):
                     self.button("🧪 Simular fim", "train:simular", 0)
             else:
                 result.add_field(
-                    name="Básico • " + remaining(data, "basico"),
+                    name="Básico • " + self.remaining(data, "basico"),
                     value="+10K ao final. Escolha de 1 a 5 horas com `!treino basico 3`. Espera de 12 h.",
                     inline=False,
                 )
                 result.add_field(
-                    name="Pesado • " + remaining(data, "pesado"),
+                    name="Pesado • " + self.remaining(data, "pesado"),
                     value="10 minutos sem outras ações • +10K ou +20K para prodígios. Espera de 16 h.",
                     inline=False,
                 )
@@ -278,7 +288,11 @@ class Central(OwnerView):
                         member.guild.id, actor=member.id, command=target, wait_timeout=PANEL_DB_WAIT
                     ) as db:
                         await buy_scroll(db, member.id)
-                    notice = "Você comprou um Pergaminho Místico por 5 tokens."
+                    notice = (
+                        "Você recebeu um Pergaminho Místico."
+                        if config.has_test_channel(member.guild.id)
+                        else "Você comprou um Pergaminho Místico por 5 tokens."
+                    )
                 elif target.startswith("train:"):
                     notice = await self.bot.get_cog("Missoes").training_action(
                         member, channel.id, target[6:]

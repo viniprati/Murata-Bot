@@ -106,7 +106,7 @@ TABLES = {name: catalog(name) for name in ("cacar-boss-oni", "cacar-boss-humano"
 
 
 def narrates(member):
-    return member.guild.id == config.TEST_GUILD_ID or NARRATOR in role_ids(member)
+    return config.in_test_mode(member.guild.id) or NARRATOR in role_ids(member)
 
 
 def draw(table, tier=None):
@@ -120,7 +120,7 @@ async def spend(db, user, now, reason):
         data["pergaminhos"] -= 1
         await db.save_progress(user, data)
         note = "−1 Pergaminho Místico"
-    elif db.id == config.TEST_GUILD_ID:
+    elif config.in_test_mode(db.id):
         note = "Simulação sem custo"
     else:
         raise GameError("O líder precisa de um Pergaminho Místico. Use `!pergaminho`.")
@@ -128,7 +128,7 @@ async def spend(db, user, now, reason):
 
 
 async def summon(db, channel, members, now):
-    test = db.id == config.TEST_GUILD_ID
+    test = config.in_test_mode(db.id)
     if (
         not members
         or len({m.id for m in members}) != len(members)

@@ -38,15 +38,19 @@ def role_ids(member):
 
 
 def profile_roles(member):
-    """Usa os atributos de humano no teste sem exigir um cargo de classe da Night Vision."""
+    """Usa os atributos de humano no teste sem exigir um cargo de classe."""
     roles = role_ids(member)
-    if member.guild.id == config.TEST_GUILD_ID and roles.isdisjoint(config.CLASSES):
+    if config.has_test_channel(member.guild.id) and roles.isdisjoint(
+        (config.HUMAN, config.HYBRID, config.ONI)
+    ):
+        roles.add(config.ONI if config.MUZAN in roles else config.HUMAN)
+    elif config.in_test_mode(member.guild.id) and roles.isdisjoint(config.CLASSES):
         roles.add(config.HUMAN)
     return roles
 
 
 def has_guild_permission(member, permission):
-    return member.guild.id == config.TEST_GUILD_ID or getattr(member.guild_permissions, permission)
+    return config.in_test_mode(member.guild.id) or getattr(member.guild_permissions, permission)
 
 
 def guild_permission(permission):
@@ -111,7 +115,7 @@ def card(data, member):
 def guild_owner():
     async def predicate(ctx):
         return ctx.guild is not None and (
-            ctx.guild.id == config.TEST_GUILD_ID or ctx.author.id == ctx.guild.owner_id
+            config.in_test_mode(ctx.guild.id) or ctx.author.id == ctx.guild.owner_id
         )
 
     return commands.check(predicate)
@@ -119,6 +123,8 @@ def guild_owner():
 
 async def report(ctx, title, message):
     result = embed(title, message)
+    if config.has_test_channel(ctx.guild.id):
+        result.set_footer(text="🧪 Canal de teste • alterações só nas fichas de teste")
     result.add_field(name="Responsável", value=ctx.author.mention)
     result.add_field(name="Canal", value=ctx.channel.mention)
     channel = ctx.guild.get_channel(config.LOG_CHANNEL_ID)
@@ -136,7 +142,7 @@ async def report(ctx, title, message):
 @asynccontextmanager
 async def role_session(ctx, member, role_id, *, remove=False, admin=False):
     """Consulta o Discord antes da transação e confirma o saldo só após mudar o cargo."""
-    if ctx.guild.id == config.TEST_GUILD_ID:
+    if config.in_test_mode(ctx.guild.id):
         async with ctx.bot.db.session(
             ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower(), admin=admin
         ) as db:

@@ -369,7 +369,14 @@ def guides(member):
             ),
         )
     management = []
-    if member.guild.id not in config.EXCLUSIVE_CHANNELS and has_guild_permission(
+    if config.has_test_channel(member.guild.id):
+        management.append(
+            (
+                "Canais",
+                "`!canalmissao mizunoe` simula a configuração só no banco de teste. O bot continua neste canal.",
+            )
+        )
+    elif member.guild.id not in config.EXCLUSIVE_CHANNELS and has_guild_permission(
         member, "manage_guild"
     ):
         management.append(
@@ -389,11 +396,13 @@ def guides(member):
                 "⚠️ `!resetar @membro` reinicia a ficha e o progresso das missões. Confira a menção antes de enviar.",
             )
         )
-    if member.guild.id == config.TEST_GUILD_ID or member.guild.owner_id == member.id:
+    if config.in_test_mode(member.guild.id) or member.guild.owner_id == member.id:
         management.append(
             (
                 "Dono do servidor",
-                "Use `!habsetup` para consultar a restauração dos limites. `!resetartudo` exige confirmação e afeta todo o servidor.",
+                "Use `!habsetup` para restaurar limites. `!resetartudo` exige confirmação e afeta todas as fichas de teste deste canal."
+                if config.has_test_channel(member.guild.id)
+                else "Use `!habsetup` para consultar a restauração dos limites. `!resetartudo` exige confirmação e afeta todo o servidor.",
             )
         )
     if management:

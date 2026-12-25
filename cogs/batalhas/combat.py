@@ -5,7 +5,7 @@ import re
 
 from cogs.missoes.regras import SCHOOLS
 from cogs.tecnicas.catalog import TECHNIQUES, check_access, technique_key
-from config import MUZAN, ONI, TEST_GUILD_ID
+from config import MUZAN, ONI, in_test_mode
 from game import STATUS_ROLES, GameError, character_class, load_data, normalize
 
 FIGHT = load_data("luta")
@@ -15,7 +15,7 @@ TEST_STATS = {"Vida": 1000, "Velocidade": 30, "Fôlego": 1000, "Energia": 1000}
 
 def battle_stats(player, guild_id):
     """Completa apenas os atributos zerados na cópia usada pela batalha de teste."""
-    if guild_id != TEST_GUILD_ID:
+    if not in_test_mode(guild_id):
         return player
     return player | {k: value for k, value in TEST_STATS.items() if not player.get(k)}
 
@@ -69,7 +69,7 @@ def start_fight(player, roles, enemy, *, guild_id=None, quest=None):
 
 
 def known_abilities(roles, skills, *, guild_id=None):
-    if guild_id == TEST_GUILD_ID:
+    if in_test_mode(guild_id):
         return list(FIGHT["abilities"] | FIGHT["roles"])
     names = [k for k, i in FIGHT["abilities"].items() if i in skills]
     for key, role in FIGHT["roles"].items():
@@ -97,7 +97,7 @@ def verify_move(state, name, uid, roles, moves=MOVES, *, guild_id=None):
         raise GameError(f"Na semanal você já escolheu a escola {quest['school']}.")
     move = moves[name]
     check_access(TECHNIQUES[name], uid, roles, guild_id=guild_id)
-    if guild_id != TEST_GUILD_ID and move["resource"] not in ("ambos", state["resource"]):
+    if not in_test_mode(guild_id) and move["resource"] not in ("ambos", state["resource"]):
         raise GameError("Esse golpe usa outro recurso.")
     if state["pool"] < move["cost"]:
         raise GameError(f"Você precisa de {move['cost']}K de {state['resource']}.")

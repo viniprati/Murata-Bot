@@ -5,7 +5,7 @@ import discord
 from discord.ext import commands
 
 import config
-from database import Database
+from database.bot import BotDatabase
 from game import GameError, normalize
 from utils import message_allowed
 
@@ -25,7 +25,7 @@ class Murata(commands.Bot):
             help_command=None,
             activity=discord.Game("Night Vision • !ajuda"),
         )
-        self.db = Database(path)
+        self.db = BotDatabase(path)
         self.role_locks = WeakValueDictionary()
         self.add_check(message_allowed)
 

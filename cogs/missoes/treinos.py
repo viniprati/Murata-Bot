@@ -26,7 +26,7 @@ def training_info(row):
 async def train(db, member, channel, action, hours=1, *, now=None):
     now = int(time.time()) if now is None else now
     uid = member.id
-    test = db.id == config.TEST_GUILD_ID
+    test = config.in_test_mode(db.id)
     roles = profile_roles(member)
     active = await db.training(uid)
     action = normalize(action)
@@ -37,7 +37,7 @@ async def train(db, member, channel, action, hours=1, *, now=None):
         if place != channel:
             raise GameError(f"Volte ao canal <#{place}>.")
         if action == "simular" and not test:
-            raise GameError("Simulação disponível apenas no servidor de testes.")
+            raise GameError("A simulação só está disponível no canal ou no servidor de testes.")
         team = await db.training_team(group) if group else [uid]
         if action == "cancelar":
             for peer in team:

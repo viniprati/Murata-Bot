@@ -1,7 +1,7 @@
 import discord
 
 from cogs.batalhas.combat import finisher, opponent
-from config import TEST_GUILD_ID
+from config import in_test_mode
 from game import GameError
 from utils import GameModal, GameView, embed, interaction_error
 
@@ -77,7 +77,7 @@ def fight_embed(state, member):
         if enemy["effects"]:
             note += "\n" + enemy["effects"]
         result.add_field(name="📜 " + q["name"], value=note, inline=False)
-    if member.guild.id == TEST_GUILD_ID:
+    if in_test_mode(member.guild.id):
         result.set_footer(
             text="Teste • Atributos zerados recebem valores temporários. Todas as técnicas usam a barra exibida."
         )

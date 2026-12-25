@@ -52,14 +52,18 @@ class Inventario(commands.Cog):
         field = ROLLS[name]
         outcome = weighted_choice(TABLES[name])
         result = card(outcome, ctx.author)
+        free = config.has_test_channel(ctx.guild.id)
         async with ctx.bot.db.session(
             ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower()
         ) as db:
             player = await db.player(ctx.author.id)
-            spend(player, field, 1)
+            if not free:
+                spend(player, field, 1)
             player["UltimoRoll"] = outcome
             await db.save(ctx.author.id, player)
-        if name != "marca":
+        if free:
+            result.set_footer(text="🧪 Teste • sorteios ilimitados")
+        elif name != "marca":
             result.add_field(name="Rolls restantes", value=f"{name} · {player[field]}")
         try:
             await ctx.send(embed=result)
@@ -98,14 +102,15 @@ class Inventario(commands.Cog):
         """Usa timeskip, halfskip, statusextra, slotfam ou slotrk."""
         require_embed(ctx)
         field = field_name(item, ITEMS)
+        free = config.has_test_channel(ctx.guild.id)
 
         async def consume(db, roles):
             player = await db.player(ctx.author.id)
-            amount, effect = use_item(player, roles, field, quantidade)
+            amount, effect = use_item(player, roles, field, quantidade, free=free)
             await db.save(ctx.author.id, player)
             return amount, effect, player[field]
 
-        if field in config.SLOT_ROLES:
+        if field in config.SLOT_ROLES and not free:
             # Evita consultar o Discord sem saldo. A transação confere o saldo novamente.
             async with ctx.bot.db.session(ctx.guild.id) as db:
                 player = await db.player(ctx.author.id)
@@ -113,17 +118,18 @@ class Inventario(commands.Cog):
                     raise GameError(f"Use um slot por vez. Você tem {player[field]} de {field}.")
             async with role_session(ctx, ctx.author, config.SLOT_ROLES[field]) as (db, roles):
                 amount, effect, remaining = await consume(db, roles)
-                if ctx.guild.id == config.TEST_GUILD_ID:
-                    effect = "Uso de slot simulado no servidor de testes. Nenhum cargo do Discord foi alterado."
+                if config.in_test_mode(ctx.guild.id):
+                    effect = "Uso de slot simulado. Nenhum cargo do Discord foi alterado."
         else:
             async with ctx.bot.db.session(
                 ctx.guild.id, actor=ctx.author.id, command=ctx.invoked_with.lower()
             ) as db:
                 amount, effect, remaining = await consume(db, profile_roles(ctx.author))
+        balance = "🧪 Teste • uso ilimitado." if free else f"Restam **{remaining}**."
         await ctx.send(
             embed=embed(
                 f"🎒 {amount} × {field}",
-                f"{ctx.author.mention} • {effect}\nRestam **{remaining}**.",
+                f"{ctx.author.mention} • {effect}\n{balance}",
             )
         )
 

@@ -4,7 +4,7 @@ import json
 import random
 import re
 
-from config import ROOT, TEST_GUILD_ID
+from config import ROOT, in_test_mode
 from game import GameError, load_data, normalize, weighted_choice
 
 
@@ -61,7 +61,7 @@ FAMILIES -= TECHNIQUES.keys() | ALIASES.keys() | {"sentido", "marca", "demon"}
 
 
 def check_access(entry, uid, roles, *, guild_id=None):
-    if guild_id == TEST_GUILD_ID:
+    if in_test_mode(guild_id):
         return
     for rule in entry.get("requires", ()):
         if "users" in rule and str(uid) not in rule["users"]:

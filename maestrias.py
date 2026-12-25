@@ -32,7 +32,7 @@ def active_level(key, level, roles, guild_id):
     school = MASTERIES[key]
     if (
         "exclusive" in school
-        and guild_id != config.TEST_GUILD_ID
+        and not config.in_test_mode(guild_id)
         and int(school["exclusive"]) not in roles
     ):
         return min(level, len(school["upgrades"]) - 1)

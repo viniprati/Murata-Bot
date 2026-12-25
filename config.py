@@ -15,8 +15,9 @@ ALLOWED_GUILD_IDS = frozenset(
 )
 LOG_CHANNEL_ID = int(os.getenv("LOG_CHANNEL_ID", "1555696552822177862") or 0)
 PREFIXES = ("!", "-")
-# Restrição temporária por servidor. Remova a entrada para voltar aos canais normais.
-EXCLUSIVE_CHANNELS = {873215664553361478: 1586032043698163883}
+NIGHT_VISION_ID = 873215664553361478
+TEST_CHANNEL_ID = 1586032043698163883
+EXCLUSIVE_CHANNELS = {NIGHT_VISION_ID: TEST_CHANNEL_ID}
 COLOR = 0x204C81
 TEST_GUILD_ID = 1442105700246491189
 TEST_REGISTRAR_ROLE_ID = 1582944150746304602
@@ -41,3 +42,12 @@ VIP_ROLES = {
     "rui": 1160631948302090330,
     "murata": 1160631560278646814,
 }
+
+
+def has_test_channel(guild_id):
+    """A liberação só existe enquanto o bot estiver restrito ao canal de teste exato."""
+    return guild_id == NIGHT_VISION_ID and EXCLUSIVE_CHANNELS.get(guild_id) == TEST_CHANNEL_ID
+
+
+def in_test_mode(guild_id):
+    return guild_id == TEST_GUILD_ID or has_test_channel(guild_id)

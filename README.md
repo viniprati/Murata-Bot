@@ -37,7 +37,11 @@ Para iniciar com o ambiente virtual ativo, execute `python main.py`. O banco é 
 
 No servidor `873215664553361478`, o Murata só responde no canal `1586032043698163883`. Ele ignora comandos e interações nos demais canais, inclusive em tópicos. Atividade fora desse canal não interrompe o treino pesado. Os registros administrativos ficam no banco e a resposta sai apenas no canal exclusivo.
 
-Enquanto essa restrição estiver ativa, as missões de rank, a semanal e as caças usam o mesmo canal. Os cargos, níveis e tempos de espera continuam valendo. O comando `!canalmissao` fica suspenso e os destinos anteriores são preservados. Para voltar a usá-los, remova a entrada do servidor em `EXCLUSIVE_CHANNELS` no [config.py](config.py) e atualize o bot. O servidor de testes continua com as regras próprias.
+**Modo de teste compartilhado.** Qualquer membro que puder enviar mensagens nesse canal pode usar todos os comandos, inclusive os da equipe, de narrador e de dono. Os jogadores podem editar ou reiniciar fichas uns dos outros no teste. `!resetartudo` exige confirmação e afeta todo o grupo de teste. VIPs e slots são simulados. Nenhum comando de teste adiciona ou remove cargos do Discord.
+
+Use `!ajuda` para consultar os comandos. Técnicas e missões estão abertas sem cargo ou nível. Use `!luta` mesmo sem ficha e `!treino simular` para concluir um treino imediatamente. As missões podem ser repetidas sem espera. Sorteios, uso de consumíveis e compra de pergaminhos não exigem saldo. As doações usam o inventário de teste. As regras de combate e os limites da ficha continuam valendo.
+
+O canal usa um SQLite separado ao lado de `DATABASE_PATH`, com o sufixo `.teste-1586032043698163883.sqlite3`. As fichas de teste começam do zero e persistem entre reinícios. `!canalmissao` altera apenas os dados de teste e mantém o bot neste canal. Para encerrar o teste e voltar às fichas e permissões oficiais, remova a entrada da Night Vision em `EXCLUSIVE_CHANNELS` no [config.py](config.py) e atualize o bot. O servidor de testes separado continua com as regras próprias.
 
 ## Hospedagem na Discloud
 
@@ -102,7 +106,7 @@ Nesse servidor, use `!luta` mesmo sem ficha ou `!setar`. A batalha substitui ape
 
 O SQLite separa os dados dos jogadores pelo ID do servidor. Se usar `ALLOWED_GUILD_IDS`, inclua o servidor de teste nessa lista.
 
-Nos demais servidores, valem as permissões abaixo. O Murata reconhece como registrador quem tem **Gerenciar apelidos** ou o cargo `1582944150746304602` (`TEST_REGISTRAR_ROLE_ID` em `config.py`).
+Fora do modo de teste, valem as permissões abaixo. O Murata reconhece como registrador quem tem **Gerenciar apelidos** ou o cargo `1582944150746304602` (`TEST_REGISTRAR_ROLE_ID` em `config.py`).
 
 | Permissão do usuário | Comandos |
 | --- | --- |
