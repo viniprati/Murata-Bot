@@ -2,6 +2,8 @@
 
 Abra `!missoes` ou `-missões`. O menu segue o autor da mensagem durante cinco minutos. Os botões de combate continuam funcionando depois de reiniciar o bot. Se precisar de um painel novo, use `!missao retomar` no canal de origem. A aba **Histórico** guarda os resultados e recibos.
 
+Na Night Vision, o [canal exclusivo](../README.md#canal-exclusivo-da-night-vision) substitui temporariamente os canais e a categoria de início descritos abaixo, inclusive nas rotas com canal pendente.
+
 ## Roteiro de teste
 
 No servidor de testes `1442105700246491189`, qualquer membro pode selecionar as 18 rotas sem cargo, canal, nível ou espera entre tentativas. A ficha e o inventário desse servidor são independentes dos demais. Atributos zerados recebem valores temporários na luta. Para acelerar os testes, use `!setar @membro all 1000` na ficha de teste.

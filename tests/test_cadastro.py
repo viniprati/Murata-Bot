@@ -16,6 +16,7 @@ def click(member, key=None):
     return SimpleNamespace(
         user=member,
         guild_id=member.guild.id,
+        channel_id=8,
         response=AsyncMock(),
         followup=AsyncMock(),
         data={"custom_id": key},

@@ -53,15 +53,15 @@ def member():
 
 @pytest.fixture
 def invoke(bot, member):
-    async def run(content, author=None):
+    async def run(content, author=None, *, channel_id=8):
         message = SimpleNamespace(
             id=10,
             author=author or member,
             content=content,
             guild=member.guild,
             channel=SimpleNamespace(
-                id=8,
-                mention="<#8>",
+                id=channel_id,
+                mention=f"<#{channel_id}>",
                 type=discord.ChannelType.text,
                 permissions_for=lambda who: who.guild_permissions,
             ),

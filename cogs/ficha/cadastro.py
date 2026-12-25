@@ -1,7 +1,7 @@
 import discord
 
 from game import GameError, image_url
-from utils import PANEL_DB_WAIT, OwnerView, embed, interaction_error
+from utils import PANEL_DB_WAIT, GameModal, OwnerView, embed
 
 FIELDS = (
     ("nome", "Nome do personagem", 80),
@@ -28,7 +28,7 @@ class Registration(OwnerView):
         await interaction.response.send_modal(ProfileForm(self))
 
 
-class ProfileForm(discord.ui.Modal, title="Ficha do personagem"):
+class ProfileForm(GameModal, title="Ficha do personagem"):
     def __init__(self, panel):
         super().__init__(timeout=300)
         self.panel = panel
@@ -59,9 +59,6 @@ class ProfileForm(discord.ui.Modal, title="Ficha do personagem"):
         await interaction.response.send_message(
             embed=preview, view=ConfirmProfile(self.panel, data), ephemeral=True
         )
-
-    async def on_error(self, interaction, error):
-        await interaction_error(interaction, error)
 
 
 class ConfirmProfile(OwnerView):

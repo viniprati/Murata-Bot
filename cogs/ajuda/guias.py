@@ -369,7 +369,9 @@ def guides(member):
             ),
         )
     management = []
-    if has_guild_permission(member, "manage_guild"):
+    if member.guild.id not in config.EXCLUSIVE_CHANNELS and has_guild_permission(
+        member, "manage_guild"
+    ):
         management.append(
             (
                 "Canais",

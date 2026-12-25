@@ -3,12 +3,14 @@ import time
 import discord
 from discord.ext import commands
 
+import config
 from game import GameError, normalize
 from utils import (
     PANEL_DB_WAIT,
-    allowed,
     embed,
     guild_permission,
+    interaction_allowed,
+    message_allowed,
     registrar_only,
     report,
     require_embed,
@@ -154,6 +156,8 @@ class Missoes(commands.Cog):
     @guild_permission("manage_guild")
     async def canalmissao(self, ctx, missao: str, acao: str = "definir"):
         """Define este canal como destino da missão ou o adiciona à lista de bosses."""
+        if ctx.guild.id in config.EXCLUSIVE_CHANNELS:
+            raise GameError("Enquanto o canal for exclusivo, todas as missões acontecem aqui.")
         key = normalize(missao)
         if key not in RANKS and key not in ("semanal", "boss"):
             raise GameError("Use um identificador de rank, `semanal` ou `boss`.")
@@ -172,7 +176,7 @@ class Missoes(commands.Cog):
 
     @commands.Cog.listener()
     async def on_message(self, message):
-        if not message.guild or message.author.bot or not allowed(message.guild.id):
+        if message.author.bot or not message_allowed(message):
             return
         if (message.guild.id, message.author.id) not in self.heavy:
             return
@@ -188,7 +192,7 @@ class Missoes(commands.Cog):
 
     @commands.Cog.listener()
     async def on_interaction(self, interaction):
-        if not allowed(interaction.guild_id) or interaction.user.bot:
+        if not interaction_allowed(interaction) or interaction.user.bot:
             return
         # Os controles do próprio treino não contam como outra atividade.
         if (

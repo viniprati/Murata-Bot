@@ -435,7 +435,7 @@ async def test_banco_v5_com_uma_luta_aberta(tmp_path):
 async def test_listener_pesado_ignora_comando_e_filtra_quem_treina(bot, tester, invoke):
     await invoke("!treino pesado")
     cog = bot.get_cog("Missoes")
-    msg = Obj(author=tester, guild=tester.guild, content="!treino pesado")
+    msg = Obj(author=tester, guild=tester.guild, channel=Obj(id=8), content="!treino pesado")
     await cog.on_message(msg)
     assert (tester.guild.id, tester.id) in cog.heavy
     msg.content = "uma mensagem durante o treino"
@@ -452,7 +452,7 @@ async def test_listener_pesado_ignora_comando_e_filtra_quem_treina(bot, tester, 
 async def test_cancelamento_caça_e_canal_personalizado(bot, tester, invoke):
     await invoke("!canalmissao boss")
     async with bot.db.session(tester.guild.id) as db:
-        assert len(regras.destinations("boss", await db.mission_channels())) == 3
+        assert len(regras.destinations("boss", await db.mission_channels(), db.id)) == 3
     await invoke("!canalmissao boss padrão")
     await invoke(f"!boss invocar {tester.mention}")
     with pytest.raises(commands.CommandInvokeError, match="caça"):

@@ -16,6 +16,7 @@ def interaction(member, *values):
     return SimpleNamespace(
         user=member,
         guild_id=member.guild.id,
+        channel_id=8,
         data={"values": list(values)},
         response=AsyncMock(),
         followup=AsyncMock(),

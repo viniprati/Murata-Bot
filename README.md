@@ -33,6 +33,12 @@ Para iniciar com o ambiente virtual ativo, execute `python main.py`. O banco é 
 
 **Primeiro teste no Discord** — envie `!ajuda`, abra `-status` e clique em **Itens**. Depois consulte `!guia agua`. Os prefixos `!` e `-` funcionam nos mesmos comandos e não requerem sincronização de comandos de barra.
 
+### Canal exclusivo da Night Vision
+
+No servidor `873215664553361478`, o Murata só responde no canal `1586032043698163883`. Ele ignora comandos e interações nos demais canais, inclusive em tópicos. Atividade fora desse canal não interrompe o treino pesado. Os registros administrativos ficam no banco e a resposta sai apenas no canal exclusivo.
+
+Enquanto essa restrição estiver ativa, as missões de rank, a semanal e as caças usam o mesmo canal. Os cargos, níveis e tempos de espera continuam valendo. O comando `!canalmissao` fica suspenso e os destinos anteriores são preservados. Para voltar a usá-los, remova a entrada do servidor em `EXCLUSIVE_CHANNELS` no [config.py](config.py) e atualize o bot. O servidor de testes continua com as regras próprias.
+
 ## Hospedagem na Discloud
 
 O [discloud.config](discloud.config) usa `main.py`, tipo `bot`, [Python 3.13](https://docs.discloud.com/configurations/discloud.config/versions) e 2 GB de RAM (`RAM=2000`).

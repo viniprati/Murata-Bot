@@ -138,7 +138,7 @@ async def summon(db, channel, members, now):
     oni = config.ONI in role_ids(members[0])
     upper = sum(UPPER in role_ids(m) for m in members)
     if not test:
-        require_place("boss", channel, await db.mission_channels())
+        require_place("boss", channel, await db.mission_channels(), db.id)
         if upper and (upper > 1 or len(members) > 2):
             raise GameError(
                 "Uma Lua Superior só pode levar um outro oni que não seja Lua Superior."

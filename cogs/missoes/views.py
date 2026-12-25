@@ -61,7 +61,8 @@ class Central(OwnerView):
 
     async def show(self, member, notice=""):
         uid = member.id
-        async with self.bot.db.session(member.guild.id, wait_timeout=PANEL_DB_WAIT) as db:
+        guild_id = member.guild.id
+        async with self.bot.db.session(guild_id, wait_timeout=PANEL_DB_WAIT) as db:
             data = await db.progress(uid)
             bindings = await db.mission_channels()
             message = await db.panel_message("luta", uid)
@@ -128,7 +129,8 @@ class Central(OwnerView):
             for key in keys:
                 mission = RANKS[key]
                 place = (
-                    ", ".join(f"<#{c}>" for c in destinations(key, bindings)) or "Canal pendente"
+                    ", ".join(f"<#{c}>" for c in destinations(key, bindings, guild_id))
+                    or "Canal pendente"
                 )
                 if not self.test:
                     lines.append(
@@ -165,9 +167,15 @@ class Central(OwnerView):
                 select.callback = pick
                 self.add_item(select)
         elif page == "semanal":
+            channels = destinations("semanal", bindings, guild_id)
+            place = (
+                "Em " + " ou ".join(f"<#{c}>" for c in sorted(channels))
+                if channels
+                else "Na categoria **Missão Semanal**"
+            )
             result.add_field(
                 name="Nível 15 • " + remaining(data, "semanal"),
-                value="Na categoria **Missão Semanal**, derrote os dois NPCs com uma só escola. A vitória rende os tokens dos dois mais 2. Fugir ou resetar bloqueia por 3 dias.\nCada habilidade soma 25K à vida de cada NPC. Escola mítica soma 100K. Atributos de base em teste.",
+                value=f"{place}, derrote os dois NPCs com uma só escola. A vitória rende os tokens dos dois mais 2. Fugir ou resetar bloqueia por 3 dias.\nCada habilidade soma 25K à vida de cada NPC. Escola mítica soma 100K. Atributos de base em teste.",
                 inline=False,
             )
             if not active:
@@ -185,7 +193,7 @@ class Central(OwnerView):
             if not active:
                 self.button("⚔️ Praticar", "start:diaria", 0)
         elif page == "boss":
-            places = " • ".join(f"<#{x}>" for x in sorted(destinations("boss", bindings)))
+            places = " • ".join(f"<#{x}>" for x in sorted(destinations("boss", bindings, guild_id)))
             result.add_field(
                 name="Nível 20 • Mizunoe ou Oni Especial em diante",
                 value=f"Leve um Pergaminho Místico. Peça ao narrador <@&{RULES['narrator']}> dois sorteios. Com outro pergaminho é possível elevar uma opção.\nCanais • {places[:700]}\nRegras de equipe • <#{RULES['boss_rules']}>",

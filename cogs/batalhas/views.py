@@ -3,7 +3,7 @@ import discord
 from cogs.batalhas.combat import finisher, opponent
 from config import TEST_GUILD_ID
 from game import GameError
-from utils import GameView, embed, interaction_error
+from utils import GameModal, GameView, embed, interaction_error
 
 FORMS = {
     "tecnica": ("Usar uma técnica", [("move", "Comando (ex. agua1 ou soco)", True)]),
@@ -105,7 +105,7 @@ def pvp_embed(state):
     return result
 
 
-class PanelForm(discord.ui.Modal):
+class PanelForm(GameModal):
     def __init__(self, cog, kind, action, revision):
         title, fields = FORMS[action]
         super().__init__(title=title, timeout=180)
@@ -121,9 +121,6 @@ class PanelForm(discord.ui.Modal):
     async def on_submit(self, interaction):
         values = {field.custom_id: field.value.strip() for field in self.children}
         await self.cog.handle(interaction, self.kind, self.action, values, self.revision)
-
-    async def on_error(self, interaction, error):
-        await interaction_error(interaction, error)
 
 
 class BattleButton(

@@ -52,7 +52,13 @@ async def test_ajuda_ficha_e_botoes(invoke, member):
     msg = await invoke("-STATUS")
     view = msg.call_args.kwargs["view"]
     assert len(view.children) == 3
-    i = SimpleNamespace(user=member, response=AsyncMock(), data={"custom_id": "itens"})
+    i = SimpleNamespace(
+        user=member,
+        guild_id=member.guild.id,
+        channel_id=8,
+        response=AsyncMock(),
+        data={"custom_id": "itens"},
+    )
     assert await view.interaction_check(i)
     await view.children[2].callback(i)
     assert "Itens" in i.response.edit_message.call_args.kwargs["embed"].title

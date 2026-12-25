@@ -20,7 +20,7 @@ from cogs.batalhas.combat import (
 from cogs.missoes.fluxo import begin, finish, verify_active
 from game import GameError, normalize, snowflake
 from maestrias import upgraded_moves
-from utils import PANEL_DB_WAIT, allowed, embed, is_registrar, registrar_only, role_ids
+from utils import PANEL_DB_WAIT, embed, interaction_allowed, is_registrar, registrar_only, role_ids
 
 from .views import BUTTONS, FORMS, BattleButton, BattleView, PanelForm, fight_embed, pvp_embed
 
@@ -149,9 +149,12 @@ class Batalhas(commands.Cog):
                 raise GameError("A batalha foi encerrada ou alterada durante o envio.")
 
     async def handle(self, interaction, kind, action, values=None, revision=None):
+        # Os botões dinâmicos também chegam aqui sem passar pela BattleView.
+        if not interaction_allowed(interaction):
+            return
         guild = interaction.guild_id
         member = interaction.user
-        if not allowed(guild) or (kind == "pvp" and not is_registrar(member)):
+        if kind == "pvp" and not is_registrar(member):
             raise GameError("Você não pode usar este painel.")
         if not interaction.message or action not in {b[0] for b in BUTTONS[kind]}:
             raise GameError("Este painel não está mais disponível.")

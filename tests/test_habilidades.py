@@ -14,7 +14,9 @@ from game import GameError, skill_id
 
 
 def interaction(member):
-    return SimpleNamespace(user=member, guild_id=member.guild.id, response=AsyncMock())
+    return SimpleNamespace(
+        user=member, guild_id=member.guild.id, channel_id=8, response=AsyncMock()
+    )
 
 
 async def test_reset_permissoes_confirmacao_e_auditoria(bot, invoke, member):

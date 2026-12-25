@@ -39,7 +39,9 @@ def available(roles, test=False):
     return [k for k, r in RANKS.items() if not r["oni"] and int(r["role"]) in roles][-1:]
 
 
-def destinations(key, bindings):
+def destinations(key, bindings, guild_id):
+    if guild_id in config.EXCLUSIVE_CHANNELS:
+        return {config.EXCLUSIVE_CHANNELS[guild_id]}
     if key == "boss":
         return set(map(int, RULES["boss_channels"])) | bindings.get(key, set())
     if key in bindings:
@@ -48,14 +50,14 @@ def destinations(key, bindings):
     return {int(value)} if value else set()
 
 
-def require_place(key, channel, bindings):
-    if key == "semanal" and key not in bindings:
+def require_place(key, channel, bindings, guild_id):
+    places = destinations(key, bindings, guild_id)
+    if key == "semanal" and not places:
         category = getattr(channel, "category", None)
         words = re.sub(r"[^a-z]+", " ", normalize(getattr(category, "name", ""))).strip()
         if words != "missao semanal":
             raise GameError("Inicie na categoria **Missão Semanal**.")
         return
-    places = destinations(key, bindings)
     if not places:
         raise GameError(
             f"Falta o canal desta missão. A equipe pode usar `!canalmissao {key}` no local."

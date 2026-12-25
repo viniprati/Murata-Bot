@@ -14,7 +14,7 @@ from cogs.tecnicas.catalog import (
     technique_key,
 )
 from game import GameError, normalize
-from utils import OwnerView, allowed, embed, interaction_error
+from utils import GameModal, OwnerView, allowed, embed
 
 from .guias import guides
 
@@ -96,7 +96,7 @@ def technique_tip(query, prefix):
     return None
 
 
-class GuideSearch(discord.ui.Modal, title="Buscar no guia"):
+class GuideSearch(GameModal, title="Buscar no guia"):
     topic = discord.ui.TextInput(
         label="Comando ou assunto", placeholder="Ex. doar, !agua1, missão semanal", max_length=80
     )
@@ -118,9 +118,6 @@ class GuideSearch(discord.ui.Modal, title="Buscar no guia"):
             )
             return
         await self.panel.open_page(interaction, key, self.topic.value)
-
-    async def on_error(self, interaction, error):
-        await interaction_error(interaction, error)
 
 
 class HelpView(OwnerView):

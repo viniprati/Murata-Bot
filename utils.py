@@ -20,6 +20,19 @@ def allowed(guild_id):
     )
 
 
+def channel_allowed(guild_id, channel_id):
+    exclusive = config.EXCLUSIVE_CHANNELS.get(guild_id)
+    return allowed(guild_id) and (exclusive is None or channel_id == exclusive)
+
+
+def message_allowed(message):
+    return message.guild is not None and channel_allowed(message.guild.id, message.channel.id)
+
+
+def interaction_allowed(interaction):
+    return channel_allowed(interaction.guild_id, interaction.channel_id)
+
+
 def role_ids(member):
     return {r.id for r in member.roles}
 
@@ -109,7 +122,7 @@ async def report(ctx, title, message):
     result.add_field(name="Responsável", value=ctx.author.mention)
     result.add_field(name="Canal", value=ctx.channel.mention)
     channel = ctx.guild.get_channel(config.LOG_CHANNEL_ID)
-    if channel and channel != ctx.channel:
+    if channel and channel != ctx.channel and channel_allowed(ctx.guild.id, channel.id):
         try:
             await channel.send(embed=result)
         except discord.HTTPException:
@@ -179,7 +192,18 @@ async def interaction_error(interaction, error):
         logger.warning("Não consegui responder à interação %s", interaction.id)
 
 
+class GameModal(discord.ui.Modal):
+    async def interaction_check(self, interaction):
+        return interaction_allowed(interaction)
+
+    async def on_error(self, interaction, error):
+        await interaction_error(interaction, error)
+
+
 class GameView(discord.ui.View):
+    async def interaction_check(self, interaction):
+        return interaction_allowed(interaction)
+
     async def on_error(self, interaction, error, item):
         await interaction_error(interaction, error)
 
@@ -190,6 +214,8 @@ class OwnerView(GameView):
         self.owner = owner
 
     async def interaction_check(self, interaction):
+        if not await super().interaction_check(interaction):
+            return False
         if interaction.user.id != self.owner:
             await interaction.response.send_message(
                 "Abra seu próprio painel para usar os botões.", ephemeral=True

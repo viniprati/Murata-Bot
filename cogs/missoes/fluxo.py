@@ -49,7 +49,7 @@ async def begin(db, member, channel, key, now=None):
                 raise GameError(
                     "A semanal exige nível 15. A equipe pode registrar seu nível com `!nivelmissao`."
                 )
-            require_place(key, channel, bindings)
+            require_place(key, channel, bindings, db.id)
         check_time(data, "semanal_ate", now, test)
         await db.sync_skill_group(uid, roles)
         stages = weekly_stages(oni, roles, len(await db.skills(uid)))
@@ -70,7 +70,7 @@ async def begin(db, member, channel, key, now=None):
         if key not in available(roles, test):
             raise GameError("Seu cargo atual não permite essa missão de rank.")
         if not test:
-            require_place(key, channel, bindings)
+            require_place(key, channel, bindings, db.id)
         check_time(data, "rank_ate", now, test)
         name = RANKS[key]["name"]
         oni = RANKS[key]["oni"]

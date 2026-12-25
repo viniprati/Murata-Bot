@@ -7,7 +7,7 @@ from discord.ext import commands
 import config
 from database import Database
 from game import GameError, normalize
-from utils import allowed
+from utils import message_allowed
 
 logger = logging.getLogger("murata")
 
@@ -27,10 +27,7 @@ class Murata(commands.Bot):
         )
         self.db = Database(path)
         self.role_locks = WeakValueDictionary()
-        self.add_check(self.guild_allowed)
-
-    async def guild_allowed(self, ctx):
-        return ctx.guild is not None and allowed(ctx.guild.id)
+        self.add_check(message_allowed)
 
     async def get_context(self, origin, /, *, cls=commands.Context):
         ctx = await super().get_context(origin, cls=cls)
@@ -59,11 +56,7 @@ class Murata(commands.Bot):
 
     async def on_command_error(self, ctx, error):
         cause = getattr(error, "original", error)
-        if (
-            isinstance(cause, commands.CommandNotFound)
-            or not ctx.guild
-            or not allowed(ctx.guild.id)
-        ):
+        if isinstance(cause, commands.CommandNotFound) or not message_allowed(ctx):
             return
         if isinstance(cause, GameError):
             text = str(cause)

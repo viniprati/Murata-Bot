@@ -21,7 +21,9 @@ def tester(bot, member, monkeypatch):
 async def test_acesso_sem_cargos_apenas_no_servidor_teste(bot, tester, invoke):
     assert config.TEST_GUILD_ID == 1442105700246491189
     assert not allowed(None) and not allowed(2)
-    ctx = SimpleNamespace(author=tester, guild=tester.guild, bot=bot, command=None)
+    ctx = SimpleNamespace(
+        author=tester, guild=tester.guild, channel=SimpleNamespace(id=8), bot=bot, command=None
+    )
     for command in bot.walk_commands():
         assert await command.can_run(ctx), command.name
     for entry in TECHNIQUES.values():
