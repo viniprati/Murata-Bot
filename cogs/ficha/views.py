@@ -45,6 +45,8 @@ def render(
     roles = role_ids(member)
     kind = character_class(roles)
     label, picture, ranking = config.CLASSES.get(kind, ("Sem classe", "Apa", "rankhum"))
+    if kind is None and config.has_test_channel(member.guild.id):
+        label = "Teste livre · Caçador ou Oni"
     result = embed(f"{SECTIONS[section]} • {member.display_name}", f"{member.mention} · {label}")
     if config.has_test_channel(member.guild.id):
         result.set_footer(

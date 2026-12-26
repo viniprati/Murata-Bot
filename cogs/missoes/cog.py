@@ -4,6 +4,7 @@ import discord
 from discord.ext import commands
 
 import config
+from cogs.ficha.views import ProfileView
 from game import GameError, normalize
 from utils import (
     PANEL_DB_WAIT,
@@ -17,6 +18,7 @@ from utils import (
 )
 
 from .bosses import hunt_action
+from .ficha_teste import prepare_first_tester, prepare_sheet
 from .fluxo import buy_scroll
 from .regras import RANKS
 from .treinos import train
@@ -29,6 +31,7 @@ class Missoes(commands.Cog):
         self.heavy = {}
 
     async def cog_load(self):
+        await prepare_first_tester(self.bot)
         # Um servidor movimentado não deve abrir uma transação a cada mensagem.
         self.heavy = await self.bot.db.heavy_trainings(int(time.time()))
 
@@ -59,6 +62,18 @@ class Missoes(commands.Cog):
             "abandonar": "reset",
             "iniciar-semanal": "semanal-auto",
         }.get(key, key)
+        if key == "ficha":
+            if (
+                not config.has_test_channel(ctx.guild.id)
+                or ctx.channel.id != config.TEST_CHANNEL_ID
+            ):
+                raise GameError(
+                    "A ficha de treino só está disponível no canal de testes da Night Vision."
+                )
+            await prepare_sheet(self.bot, ctx.author.id)
+            view = ProfileView(ctx, ctx.author)
+            await ctx.send(embed=await view.page("status"), view=view)
+            return
         battles = self.bot.get_cog("Batalhas")
         if key in ("retomar", "reset"):
             await battles.open_panel(ctx, "luta", ctx.author.id, key)

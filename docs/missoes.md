@@ -4,6 +4,8 @@ Abra `.missao`, `!missoes` ou `-missões`. Só quem abriu o painel controla seus
 
 Na Night Vision, o [canal exclusivo](../README.md#canal-exclusivo-da-night-vision) permite testar todas as rotas e os comandos de narrador sem cargos, níveis ou intervalo entre missões. A loja fornece pergaminhos grátis. Todos os dados desse teste ficam separados das fichas oficiais.
 
+Use `.missao ficha` nesse canal para preparar sua própria ficha de treino. O comando cria o perfil Ren da Geada se ainda não houver cadastro e preenche apenas os valores zerados com 450K de Vida, 35K de Velocidade, 250K de Fôlego, 250K de Energia e nível local 20. Não concede cargos nem altera uma luta já iniciada. A aplicação da Night Vision prepara a ficha do responsável pela equipe uma vez no primeiro início com esse recurso. Após um reset, use o comando para refazer a ficha.
+
 ## Como usar a central
 
 - **Procurar missões** abre o catálogo com três opções por página. O primeiro menu filtra por afiliação ou tipo. O segundo abre a descrição, a dificuldade, os inimigos conhecidos e as recompensas. Só **Aceitar missão** inicia a atividade. **Voltar** conserva o filtro e a página.
