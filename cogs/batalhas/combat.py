@@ -3,6 +3,7 @@
 import random
 import re
 
+from cogs.batalhas import tatica
 from cogs.missoes.regras import SCHOOLS
 from cogs.tecnicas.catalog import TECHNIQUES, check_access, technique_key
 from config import MUZAN, ONI, in_test_mode
@@ -108,6 +109,41 @@ def verify_move(state, name, uid, roles, moves=MOVES, *, guild_id=None):
     return move
 
 
+def _roll_exchange(state, action, power, move, attack, dodged, dice):
+    """Regras da luta livre, semanal e servidores sem o teste tático."""
+    enemy = state["enemy"]
+    choice, defense, reaction = dice or (random.randint(1, 10) for _ in range(3))
+    enemy_action = "atacar" if choice <= 6 else "defender" if choice <= 8 else "desviar"
+    damage = attack if choice <= 6 else 0
+    hit = 0
+    if action in ("atacar", "tecnica"):
+        hit = power
+        if enemy_action == "defender" and not move.get("unblockable"):
+            hit = (
+                (power * move.get("blocked_percent", 0) + 99) // 100
+                if defense >= 6
+                else (power + 1) // 2
+            )
+        if enemy_action == "desviar" and defense >= 7 and not move.get("unavoidable"):
+            hit = (power * dodged + 99) // 100
+    elif action == "defender":
+        damage = 0 if reaction >= 6 else (damage + 1) // 2
+    elif action == "desviar" and damage and reaction >= 7:
+        damage = 0
+        hit = (power + 1) // 2
+    if enemy == "slayer5" and state["turn"] <= 2:
+        hit = 0
+    if "quest" in state and enemy == "oni5" and damage:
+        damage += 10
+    if "quest" in state and enemy == "oni6" and damage and hit < state["enemy_hp"]:
+        # A presa perde a próxima ação, o NPC age sozinho nessa rodada.
+        state["turn"] += 1
+        if random.randint(1, 10) <= 6:
+            damage += opponent(state)["attack"]
+        enemy_action += " e prendeu você por uma rodada"
+    return hit, damage, enemy_action
+
+
 def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOVES, guild_id=None):
     if state["end"]:
         raise GameError("A luta já terminou.")
@@ -125,6 +161,8 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
         raise GameError("Ação inválida para esta rodada.")
     if stunned(state) and action != "recuperar":
         raise GameError("Sem energia. Use Descansar para passar o turno de atordoamento.")
+    # Decida com o estado mostrado na embed, antes de gastar o recurso do jogador.
+    stance = tatica.plan(state, guild_id)
     move = {}
     power = state["attack"] + state["strength"]
     if action == "tecnica":
@@ -143,44 +181,34 @@ def take_turn(state, action, uid, roles, technique=None, *, dice=None, moves=MOV
             raise GameError("Seu recurso já está no máximo.")
         state["pool"] = min(state["capacity"], state["pool"] + state["recovery"])
 
-    choice, defense, reaction = dice or (random.randint(1, 10) for _ in range(3))
-    enemy_action = "atacar" if choice <= 6 else "defender" if choice <= 8 else "desviar"
     enemy = state["enemy"]
-    damage = opponent(state)["attack"] if choice <= 6 else 0
-    hit = 0
-    if action in ("atacar", "tecnica"):
-        hit = power
-        if enemy_action == "defender" and not move.get("unblockable"):
-            hit = (
-                (power * move.get("blocked_percent", 0) + 99) // 100
-                if defense >= 6
-                else (power + 1) // 2
-            )
-        if enemy_action == "desviar" and defense >= 7 and not move.get("unavoidable"):
-            percent = move.get("dodged_percent", 0)
-            if move.get("first_dodge_percent") and state["used"][technique] == 1:
-                percent = move["first_dodge_percent"]
-            hit = (power * percent + 99) // 100
-    elif action == "defender":
-        damage = 0 if reaction >= 6 else (damage + 1) // 2
-    elif action == "desviar" and damage and reaction >= 7:
-        damage = 0
-        hit = (power + 1) // 2
-    if enemy == "slayer5" and state["turn"] <= 2:
-        hit = 0
-    if "quest" in state and enemy == "oni5" and damage:
-        damage += 10
-    if "quest" in state and enemy == "oni6" and damage and hit < state["enemy_hp"]:
-        # A presa perde a próxima ação, o NPC age sozinho nessa rodada.
-        state["turn"] += 1
-        if random.randint(1, 10) <= 6:
-            damage += opponent(state)["attack"]
-        enemy_action += " e prendeu você por uma rodada"
+    attack = opponent(state)["attack"]
+    dodged = move.get("dodged_percent", 0)
+    if move.get("first_dodge_percent") and state["used"][technique] == 1:
+        dodged = move["first_dodge_percent"]
+    if stance:
+        kind = tatica.action_type(action, move)
+        hit, damage = tatica.exchange(
+            stance, kind, power, attack, blocked=move.get("blocked_percent", 0), dodged=dodged
+        )
+        tatica.remember(state, kind, stance)
+        enemy_action = stance.name
+        hit, damage, pinned = tatica.effects(
+            enemy, state["turn"], hit, damage, attack, state["enemy_hp"]
+        )
+        if pinned:
+            state["turn"] += 1
+        log = f"Você usou **{technique or action}** contra **{enemy_action}**."
+        if detail := tatica.describe(stance, action, hit, damage):
+            log += " " + detail
+        if pinned:
+            log += " As teias prenderam você por um turno e o oni atacou de novo."
+    else:
+        hit, damage, enemy_action = _roll_exchange(state, action, power, move, attack, dodged, dice)
+        log = f"Você escolheu **{technique or action}** e o adversário escolheu **{enemy_action}**."
     state["enemy_hp"] = max(0, state["enemy_hp"] - hit)
     state["hp"] = max(0, state["hp"] - damage)
-    state["log"] = (
-        f"Você escolheu **{technique or action}** e o adversário escolheu **{enemy_action}**. Dano causado **{hit}K** • recebido **{damage}K**."
-    )
+    state["log"] = f"{log} Dano causado **{hit}K** • recebido **{damage}K**."
     if state["enemy_hp"] == 0:
         state["hp"] = max(1, state["hp"])
         state["log"] += f" Use **{finisher(state)}** para finalizar."

@@ -161,7 +161,10 @@ async def finish(db, uid, state, *, abandon=False, now=None):
                 await db.save(uid, player)
     await db.save_progress(uid, data)
     await db.record_activity(uid, now, category, q["name"], result, detail)
-    state["log"] = detail
+    if result == "Derrota" and config.has_test_channel(db.id) and category in ("rank", "diaria"):
+        state["log"] += "\n" + detail
+    else:
+        state["log"] = detail
     if config.in_test_mode(db.id):
         state["log"] += "\n🧪 No teste você pode repetir imediatamente."
 

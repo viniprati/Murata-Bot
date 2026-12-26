@@ -11,9 +11,9 @@ from game import GameError
 from utils import embed, role_ids
 
 from .bosses import TABLES, TIERS, hunt_card
-from .catalogo import DIFFICULTIES, FILTERS, MINIS, catalog, faction, recommended
+from .catalogo import DIFFICULTIES, FILTERS, MINIS, catalog, faction, recommended, suggested_ranks
 from .contratos import CONTRACTS, SEALS, WORLD, check_contract, world_progress
-from .regras import RANKS, RULES, available, destinations, rank_stages
+from .regras import RANKS, RULES, destinations, rank_stages
 from .treinos import training_info
 
 AMBER = 0xE89A45
@@ -30,7 +30,7 @@ def field(card, label, text):
 
 def home(menu, member, data, activity, picks):
     roles = role_ids(member)
-    rank = " / ".join(RANKS[k]["name"] for k in available(roles))
+    rank = " / ".join(RANKS[k]["name"] for k in suggested_ranks(member))
     side = faction(roles)
     if rank:
         side += f" • {rank}"
@@ -166,6 +166,12 @@ def detail(menu, entries):
     else:
         note = "O adversário é sorteado ao aceitar. Intervalo de 24 h após a vitória."
     field(card, "🎁 " + m.reward, note)
+    if config.has_test_channel(menu.guild_id) and (m.key in RANKS or m.key == "diaria"):
+        field(
+            card,
+            "👁️ Duelo automático",
+            "O adversário reage aos turnos anteriores. Leia a postura dele antes de agir. O bot resolve a luta e registra o resultado.",
+        )
     if m.blocked:
         field(card, "🔒 Indisponível", m.blocked)
     target = "jogar" if m.key in CONTRACTS else "start:" + m.key
@@ -257,6 +263,15 @@ def wiki(menu):
         "Zere a vida do inimigo e finalize com **Decapitar** ou **Devorar**. "
         "Use `!missao retomar` no canal da luta para recuperar o painel.",
     )
+    if config.has_test_channel(menu.guild_id):
+        field(
+            card,
+            "👁️ Rank e diária  •  Combate automático",
+            "O adversário decide antes do seu clique. Desvie de golpes retos ou verticais. "
+            "Defenda quando ele girar e ataque quando ele fingir um avanço. "
+            "Se ele esperar seu golpe, recupere recurso ou use uma técnica que atravesse a reação. "
+            "Repetir a mesma ação ajuda o inimigo a prever você.",
+        )
     field(
         card,
         "🌘 Semanal  •  Nv. 15",
@@ -474,7 +489,7 @@ async def render(menu, db, member, channel):
         return bosses(menu, entries, wins, table, hunt, contributions)
     if page == "detalhe":
         return detail(menu, entries)
-    picks = recommended(entries, roles, data, wins)
+    picks = recommended(entries, member, data, wins)
     if page == "inicio":
         return home(menu, member, data, activity, picks)
     seals = {(category, name) for user, category, name in contributions if user == uid}

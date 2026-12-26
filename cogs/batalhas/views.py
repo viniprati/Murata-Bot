@@ -1,6 +1,7 @@
 import discord
 
 from cogs.batalhas.combat import finisher, opponent
+from cogs.batalhas.tatica import enabled, hint, plan
 from cogs.missoes.regras import RANKS
 from config import in_test_mode
 from game import GameError
@@ -79,8 +80,17 @@ def fight_embed(state, member):
             note += "\n" + enemy["effects"]
         label = q["name"]
         if q["key"] in RANKS:
-            label = f"{RANKS[q['key']]['title']}  •  {label}"
+            route = RANKS[q["key"]]
+            label = f"{route['title']}  •  {label}"
+            if enabled(member.guild.id, q) and state["turn"] == 1 and not state["end"]:
+                note = route["goal"] + "\n" + note
         result.add_field(name="📜 " + label, value=note, inline=False)
+    if stance := plan(state, member.guild.id):
+        result.add_field(
+            name="👁️ Próxima ação  •  " + enemy["name"],
+            value=hint(state, stance),
+            inline=False,
+        )
     if in_test_mode(member.guild.id):
         result.set_footer(
             text="Teste • Atributos zerados recebem valores temporários. Todas as técnicas usam a barra exibida."

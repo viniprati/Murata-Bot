@@ -1,9 +1,10 @@
 """Monta o catálogo sem sortear inimigos, gastar itens ou abrir batalhas."""
 
+import re
 from dataclasses import dataclass
 
 import config
-from game import GameError
+from game import GameError, normalize
 from utils import role_ids
 
 from .contratos import CONTRACTS
@@ -61,6 +62,24 @@ def faction(roles):
     if config.HUMAN in roles:
         return "Caçadores"
     return "Sem afiliação"
+
+
+def suggested_ranks(member):
+    """Só para exibição e recomendação. A autorização continua usando os IDs oficiais."""
+    roles = role_ids(member)
+    if config.has_test_channel(member.guild.id):
+        # No servidor, dois pares de cargos têm nomes trocados em relação ao catálogo.
+        keys = ("mizunoto", "mizunoe", "tsuchinoto", "tsuchinoe")
+        ids = {key: int(RANKS[key]["role"]) for key in keys}
+        replacements = {}
+        for role in member.roles:
+            if role.id in ids.values():
+                words = re.findall("[a-z]+", normalize(getattr(role, "name", "")))
+                matches = ids.keys() & set(words)
+                if len(matches) == 1:
+                    replacements[role.id] = ids[matches.pop()]
+        roles = {replacements.get(r, r) for r in roles}
+    return available(roles)
 
 
 def catalog(member, channel, data, bindings, now, busy, stats_ready):
@@ -153,9 +172,9 @@ def catalog(member, channel, data, bindings, now, busy, stats_ready):
     return entries
 
 
-def recommended(entries, roles, data, wins):
-    ranks = available(roles)
-    side = "onis" if config.ONI in roles else "humanos"
+def recommended(entries, member, data, wins):
+    ranks = suggested_ranks(member)
+    side = "onis" if config.ONI in role_ids(member) else "humanos"
 
     def priority(item):
         if item.key in ranks:

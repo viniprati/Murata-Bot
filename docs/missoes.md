@@ -14,6 +14,27 @@ Na Night Vision, o [canal exclusivo](../README.md#canal-exclusivo-da-night-visio
 
 ## Atividades exclusivas de teste
 
+### Combate automático na Night Vision
+
+No canal exclusivo, o bot conduz as missões de rank e a prática diária do início ao recibo. Digite `.missao kanoe`, escolha **Desviar** no ataque inicial e observe a próxima postura. Uma varredura alcança quem tenta desviar de novo. **Defender** intercepta o arco do golpe e permite revidar.
+
+| Sinal no painel | Resposta possível |
+| --- | --- |
+| Avança em linha reta | Desvie para revidar ou defenda para evitar dano |
+| Gira o corpo | Defenda para bloquear a varredura e revidar |
+| Ergue os braços | Desvie da quebra de guarda |
+| Finge avançar | Ataque a abertura da finta |
+| Fecha a guarda | Use uma técnica indefensável ou recupere recurso |
+| Fica na ponta dos pés | Use uma técnica inevitável ou recupere recurso |
+
+Os inimigos escolhem a ação com base no estado exibido antes do clique. A IA local compara o dano provável para os dois lados, considera a vida e o recurso restantes e dá mais peso às ações recentes. Os oponentes de quatro ou cinco estrelas avaliam também uma segunda troca. A estimativa de ataque do jogador usa seu dano básico. O golpe que você selecionar só entra no cálculo do resultado. Em até duas estrelas, o painel dá uma dica de resposta. Os efeitos especiais do adversário continuam descritos na missão.
+
+O painel salva os contadores de ações e as recargas junto da luta. Use `!missao retomar` para continuar. Cada novo inimigo começa com os próprios contadores. Finalizar a última etapa usa as mesmas regras de crédito, marco e d100. A escolha da diária continua por sorteio. A mudança tática fica restrita ao canal de testes da Night Vision e não altera a semanal, a caça narrada, a luta livre ou o PVP.
+
+Na recomendação de teste, os cargos cadastrados para os pares Mizunoto/Mizunoe e Tsuchinoto/Tsuchinoe usam o nome reconhecido no Discord para resolver a divergência de cadastro. As permissões, os limites da ficha e a configuração oficial por ID permanecem iguais.
+
+### Contratos e chefe coletivo
+
 No mural, escolha **Investigação**, **Escolta** ou **Infiltração**. Leia as pistas antes de cada decisão. Acertar pelo menos duas das três decisões rende uma vitória no histórico e um selo no mural. As escolhas ficam no painel até o fim da história. Se o menu expirar ou o bot reiniciar, recomece o contrato. Os resultados concluídos ficam no histórico.
 
 Em **Bosses → Mundial**, todos ajudam a quebrar os 12 selos da Sentinela do Degelo. A primeira vitória da semana de cada jogador em cada rota de rank ou contrato quebra um selo. Duas pessoas podem vencer a mesma rota e contribuir uma vez cada. O botão **Romper selos** filtra o que ainda pode contar para você. O contador considera os recibos do servidor a partir de segunda-feira à meia-noite, no horário de Brasília. O histórico permanece após um reset da ficha.

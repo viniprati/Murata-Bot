@@ -51,6 +51,7 @@ class Central(OwnerView):
     ):
         super().__init__(member.id)
         self.bot = bot
+        self.guild_id = member.guild.id
         self.page = page
         self.index = index
         self.filter = category
