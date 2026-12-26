@@ -29,6 +29,13 @@ class Murata(commands.Bot):
         self.role_locks = WeakValueDictionary()
         self.add_check(message_allowed)
 
+    async def get_prefix(self, message, /):
+        if message.content.startswith("."):
+            word = message.content.split(maxsplit=1)[0][1:]
+            if normalize(word) in ("missao", "missoes"):
+                return "."
+        return await super().get_prefix(message)
+
     async def get_context(self, origin, /, *, cls=commands.Context):
         ctx = await super().get_context(origin, cls=cls)
         if ctx.command is None and ctx.invoked_with:

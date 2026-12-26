@@ -20,6 +20,36 @@ from .regras import (
 )
 
 
+def check_route(key, roles, guild, channel, bindings, data, now):
+    """Valida os mesmos requisitos na consulta do catálogo e ao aceitar."""
+    test = config.in_test_mode(guild)
+    if not test and not roles & RACES:
+        raise GameError("É preciso ter um cargo de raça para iniciar missões.")
+    oni = config.ONI in roles
+    if key in ("semanal", "semanal-oni", "semanal-humano"):
+        category = "semanal"
+        if test and key != "semanal":
+            oni = key == "semanal-oni"
+        key = "semanal"
+        if not test and data["nivel"] < 15:
+            raise GameError(
+                "A semanal exige nível 15. A equipe pode registrar seu nível com `!nivelmissao`."
+            )
+    elif key == "diaria":
+        category = key
+    else:
+        category = "rank"
+        if key not in RANKS:
+            raise GameError("Missão desconhecida. Consulte `!missoes`.")
+        if key not in available(roles, test):
+            raise GameError("Seu cargo atual não permite essa missão de rank.")
+        oni = RANKS[key]["oni"]
+    if not test and category != "diaria":
+        require_place(key, channel, bindings, guild)
+    check_time(data, category + "_ate", now, test)
+    return category, key, oni
+
+
 async def begin(db, member, channel, key, now=None):
     # O módulo de batalhas registra o painel que também chama este fluxo.
     from cogs.batalhas.combat import FIGHT, start_fight
@@ -36,44 +66,17 @@ async def begin(db, member, channel, key, now=None):
         raise GameError("Conclua a caça ao boss antes de iniciar uma missão.")
     if await db.training(uid):
         raise GameError("Conclua ou cancele o treino antes de começar uma missão.")
-    if not test and not roles & RACES:
-        raise GameError("É preciso ter um cargo de raça para iniciar missões.")
-    oni = config.ONI in roles
-    if key in ("semanal", "semanal-oni", "semanal-humano"):
-        category = "semanal"
-        if test and key != "semanal":
-            oni = key == "semanal-oni"
-        key = "semanal"
-        if not test:
-            if data["nivel"] < 15:
-                raise GameError(
-                    "A semanal exige nível 15. A equipe pode registrar seu nível com `!nivelmissao`."
-                )
-            require_place(key, channel, bindings, db.id)
-        check_time(data, "semanal_ate", now, test)
+    category, key, oni = check_route(key, roles, db.id, channel, bindings, data, now)
+    if category == "semanal":
         await db.sync_skill_group(uid, roles)
         stages = weekly_stages(oni, roles, len(await db.skills(uid)))
         name = "Semanal • " + ("Oni" if oni else "Caçador")
-    elif key == "diaria":
-        # Desafio de prática. Não interfere nas recompensas oficiais.
-        category = key
+    elif category == "diaria":
         name = "Desafio diário • prática"
-        check_time(data, "diaria_ate", now, test)
-        pool = ["mizunoto", "mizunoe", "kanoto", "kanoe"]
-        if oni:
-            pool = ["oni1", "oni2"]
+        pool = ["oni1", "oni2"] if oni else ["mizunoto", "mizunoe", "kanoto", "kanoe"]
         stages = rank_stages(random.choice(pool), FIGHT["enemies"] | RULES["npcs"])
     else:
-        category = "rank"
-        if key not in RANKS:
-            raise GameError("Missão desconhecida. Consulte `!missoes`.")
-        if key not in available(roles, test):
-            raise GameError("Seu cargo atual não permite essa missão de rank.")
-        if not test:
-            require_place(key, channel, bindings, db.id)
-        check_time(data, "rank_ate", now, test)
         name = RANKS[key]["name"]
-        oni = RANKS[key]["oni"]
         stages = rank_stages(key, FIGHT["enemies"] | RULES["npcs"])
     quest = {
         "category": category,

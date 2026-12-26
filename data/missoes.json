@@ -2,6 +2,9 @@
   "ranks": {
     "mizunoto": {
       "name": "Mizunoto",
+      "title": "Pegadas na neve",
+      "goal": "Siga o rastro que sai da aldeia e liberte a estrada antes do amanhecer.",
+      "difficulty": 1,
       "role": "1525598213288104077",
       "channel": "1555697142486536332",
       "oni": false,
@@ -11,6 +14,9 @@
     },
     "mizunoe": {
       "name": "Mizunoe",
+      "title": "O sino quebrado",
+      "goal": "Investigue o silêncio do templo e recupere o sino da vigília.",
+      "difficulty": 1,
       "role": "873626326328803358",
       "channel": null,
       "oni": false,
@@ -20,6 +26,9 @@
     },
     "kanoto": {
       "name": "Kanoto",
+      "title": "A ponte de papel",
+      "goal": "Derrube o mutante que espreita os viajantes na ponte.",
+      "difficulty": 2,
       "role": "1525598242182791248",
       "channel": null,
       "oni": false,
@@ -29,6 +38,9 @@
     },
     "kanoe": {
       "name": "Kanoe",
+      "title": "Vigília nos pinheiros",
+      "goal": "Abra caminho para a última carroça atravessar a trilha.",
+      "difficulty": 2,
       "role": "1014637584049250376",
       "channel": "1555697131120107585",
       "oni": false,
@@ -38,6 +50,9 @@
     },
     "tsuchinoto": {
       "name": "Tsuchinoto",
+      "title": "Duas sombras",
+      "goal": "Siga os rastros que se separam na mata e elimine as duas ameaças.",
+      "difficulty": 2,
       "role": "1525598227460784261",
       "channel": null,
       "oni": false,
@@ -48,6 +63,9 @@
     },
     "tsuchinoe": {
       "name": "Tsuchinoe",
+      "title": "A clareira sem lua",
+      "goal": "Desafie o guardião da clareira e retire os feridos da trilha.",
+      "difficulty": 3,
       "role": "1014638190411399209",
       "channel": "1555697131120107585",
       "oni": false,
@@ -57,6 +75,9 @@
     },
     "hinoto": {
       "name": "Hinoto",
+      "title": "O último mensageiro",
+      "goal": "Rompa a emboscada e atravesse a segunda linha de defesa.",
+      "difficulty": 3,
       "role": "1525598232724373524",
       "channel": null,
       "oni": false,
@@ -67,6 +88,9 @@
     },
     "hinoe": {
       "name": "Hinoe",
+      "title": "Garras na geada",
+      "goal": "Impeça o avanço da criatura que deixou marcas nos troncos gelados.",
+      "difficulty": 3,
       "role": "1014637834445008986",
       "channel": "1555697127710134354",
       "oni": false,
@@ -76,6 +100,9 @@
     },
     "kinoto": {
       "name": "Kinoto",
+      "title": "Fios de prata",
+      "goal": "Liberte os prisioneiros da teia antes que ela se feche.",
+      "difficulty": 4,
       "role": "1525598237585707018",
       "channel": null,
       "oni": false,
@@ -85,6 +112,9 @@
     },
     "kinoe": {
       "name": "Kinoe",
+      "title": "Três batidas",
+      "goal": "Salve um viajante na passagem sombria. Você tem três turnos.",
+      "difficulty": 4,
       "role": "1014639087052923041",
       "channel": "1555697041487691807",
       "oni": false,
@@ -94,6 +124,9 @@
     },
     "hashira1": {
       "name": "Hashira 1",
+      "title": "Além das planícies",
+      "goal": "Atravesse a barreira de teias e encontre o mandante da caçada.",
+      "difficulty": 5,
       "role": "873628015777681448",
       "channel": "1555696971342151762",
       "oni": false,
@@ -104,6 +137,9 @@
     },
     "hashira2": {
       "name": "Hashira 2",
+      "title": "O cemitério das lanternas",
+      "goal": "Enfrente o destruidor que apaga as lanternas do cemitério.",
+      "difficulty": 5,
       "role": "873628015777681448",
       "channel": "1555697051407355955",
       "oni": false,
@@ -113,6 +149,9 @@
     },
     "oni1": {
       "name": "Oni 1",
+      "title": "O beco sem saída",
+      "goal": "Despiste a caçadora que encontrou seu esconderijo.",
+      "difficulty": 1,
       "role": "1014637213771902986",
       "channel": "1555697233016524810",
       "oni": true,
@@ -122,6 +161,9 @@
     },
     "oni2": {
       "name": "Oni 2",
+      "title": "Patrulha na encosta",
+      "goal": "Intercepte a patrulha antes que ela chegue ao monte.",
+      "difficulty": 2,
       "role": "1014637213771902986",
       "channel": "1555697031425818708",
       "oni": true,
@@ -131,6 +173,9 @@
     },
     "inferior1": {
       "name": "Inferior 1",
+      "title": "Casas em ruínas",
+      "goal": "Quebre o cerco dos caçadores entre os escombros.",
+      "difficulty": 3,
       "role": "1014652407059320842",
       "channel": "1555697036123308053",
       "oni": true,
@@ -140,6 +185,9 @@
     },
     "inferior2": {
       "name": "Inferior 2",
+      "title": "Eco da caverna",
+      "goal": "Escape da armadilha da sentinela e vença o reforço na saída.",
+      "difficulty": 4,
       "role": "1014652407059320842",
       "channel": "1555696972869148735",
       "oni": true,
@@ -150,6 +198,9 @@
     },
     "superior1": {
       "name": "Superior 1",
+      "title": "O cerco da névoa",
+      "goal": "Vença o batedor e seu sucessor antes que a névoa se dissipe.",
+      "difficulty": 5,
       "role": "1115077134231285861",
       "channel": "1555697184626966568",
       "oni": true,
@@ -160,6 +211,9 @@
     },
     "superior2": {
       "name": "Superior 2",
+      "title": "Duelo no rio congelado",
+      "goal": "Sobreviva à abertura de um veterano e tome a margem oposta.",
+      "difficulty": 5,
       "role": "1115077134231285861",
       "channel": "1555697129584992309",
       "oni": true,

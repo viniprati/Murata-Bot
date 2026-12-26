@@ -1,16 +1,32 @@
 # Central de missões
 
-Abra `!missoes` ou `-missões`. O menu segue o autor da mensagem durante cinco minutos. Os botões de combate continuam funcionando depois de reiniciar o bot. Se precisar de um painel novo, use `!missao retomar` no canal de origem. A aba **Histórico** guarda os resultados e recibos.
+Abra `.missao`, `!missoes` ou `-missões`. Só quem abriu o painel controla seus botões. A navegação atualiza a mesma mensagem e expira após cinco minutos de inatividade. O prefixo `.` vale apenas para missão e missões, com ou sem acentos.
 
 Na Night Vision, o [canal exclusivo](../README.md#canal-exclusivo-da-night-vision) permite testar todas as rotas e os comandos de narrador sem cargos, níveis ou intervalo entre missões. A loja fornece pergaminhos grátis. Todos os dados desse teste ficam separados das fichas oficiais.
+
+## Como usar a central
+
+- **Procurar missões** abre o catálogo com três opções por página. O primeiro menu filtra por afiliação ou tipo. O segundo abre a descrição, a dificuldade, os inimigos conhecidos e as recompensas. Só **Aceitar missão** inicia a atividade. **Voltar** conserva o filtro e a página.
+- **Recomendadas** mostra opções disponíveis no canal, com prioridade para o posto e a afiliação do jogador. O bot confere novamente o acesso ao aceitar. A dificuldade em estrelas é uma estimativa. Os requisitos de cargo e de nível continuam valendo fora dos testes.
+- **Missão ativa** mostra a etapa e o link da luta, o treino ou a caça em andamento. Os botões de combate continuam funcionando depois de reiniciar o bot. Use `!missao retomar` no canal de origem se precisar de outro painel. **Histórico** guarda os resultados e recibos.
+- **Bosses** reúne as rotas de rank com inimigos especiais (`-e1` ou `-e2`), as caças narradas e o registro de vitórias. Em teste, **Invocar solo** abre uma caça no canal e mostra o custo no botão. Os comandos de narrador continuam conduzindo a caça.
+- **Mural** acompanha o marco de 25 missões, a semanal e a loja. **Wiki de missões** reúne as regras e atalhos. Também é possível abrir uma tela diretamente com `.missao catalogo`, `.missao recomendadas`, `.missao ativa`, `.missao mural` ou `.missao bosses`.
+
+## Atividades exclusivas de teste
+
+No mural, escolha **Investigação**, **Escolta** ou **Infiltração**. Leia as pistas antes de cada decisão. Acertar pelo menos duas das três decisões rende uma vitória no histórico e um selo no mural. As escolhas ficam no painel até o fim da história. Se o menu expirar ou o bot reiniciar, recomece o contrato. Os resultados concluídos ficam no histórico.
+
+Em **Bosses → Mundial**, todos ajudam a quebrar os 12 selos da Sentinela do Degelo. A primeira vitória da semana de cada jogador em cada rota de rank ou contrato quebra um selo. Duas pessoas podem vencer a mesma rota e contribuir uma vez cada. O botão **Romper selos** filtra o que ainda pode contar para você. O contador considera os recibos do servidor a partir de segunda-feira à meia-noite, no horário de Brasília. O histórico permanece após um reset da ficha.
+
+Os contratos e o objetivo coletivo não pagam itens, XP ou créditos adicionais. Fora do teste, a equipe continua responsável pelos eventos.
 
 ## Roteiro de teste
 
 No servidor de testes `1442105700246491189`, qualquer membro pode selecionar as 18 rotas sem cargo, canal, nível ou espera entre tentativas. A ficha e o inventário desse servidor são independentes dos demais. Atributos zerados recebem valores temporários na luta. Para acelerar os testes, use `!setar @membro all 1000` na ficha de teste.
 
-1. Abra **Rank** e escolha **Mizunoto**. Ataque e finalize com **Decapitar**. Confira a contagem em `!status`.
+1. Abra **Recomendadas** com uma ficha de teste sem cargos e escolha **Pegadas na neve** (Mizunoto). Aceite, ataque e finalize com **Decapitar**. Confira a contagem em `!status`. O atalho `!missao rank` mantém a seleção rápida por posto.
 2. Use `!missao oni1`. O personagem usa Energia e finaliza com **Devorar**. O comando antigo `-oni1` continua exibindo o texto do NPC.
-3. Abra **Semanal** e escolha um dos lados. Use uma técnica, derrote o primeiro NPC e tente trocar de escola. Retome a missão e derrote o segundo NPC. Confira os tokens e compre um pergaminho na loja.
+3. Abra `!missao semanal` e escolha um dos lados. Use uma técnica, derrote o primeiro NPC e tente trocar de escola. Retome a missão e derrote o segundo NPC. Confira os tokens e compre um pergaminho na loja.
 4. Abra `!treino pesado` e use `!treino simular` para testar a recompensa. A simulação só funciona no canal ou no servidor de testes. Para testar a interrupção, comece outro treino pesado e mande uma mensagem comum no mesmo canal.
 5. Use `!boss invocar @membro`, `!boss elevar 1`, `!boss escolher 1` e `!boss vencer`. Um resultado mítico já está no máximo. No teste, a invocação e a elevação também funcionam com saldo zero.
 6. Confira `!logmissoes @membro`, `!missoes historico` e a aba **Itens**. O reset individual e o global limpam o progresso atual, inclusive níveis locais, espólios, treinos e caças. O histórico é preservado.

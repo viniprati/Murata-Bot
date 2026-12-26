@@ -8,12 +8,21 @@ import config
 from game import GameError
 from utils import PANEL_DB_WAIT, GameView, OwnerView, allowed, embed, role_ids
 
+from .bosses import hunt_action
+from .catalogo import FILTERS
 from .fluxo import buy_scroll
+from .paineis import render
 from .regras import RANKS, RULES, available, destinations
 from .treinos import group_start, training_info
 
 PAGES = {
     "inicio": "🏠 Central",
+    "ativa": "⚔️ Missão ativa",
+    "catalogo": "📋 Procurar missões",
+    "mural": "📌 Mural",
+    "wiki": "📖 Wiki de missões",
+    "caca": "👹 Caça narrada",
+    "registro": "📖 Registro",
     "rank": "🎖️ Rank",
     "semanal": "🌙 Semanal",
     "boss": "👹 Bosses",
@@ -33,12 +42,20 @@ def summary(data):
     )
 
 
+SECTIONS = {"rank", "semanal", "diaria", "loja", "treinos", "eventos", "historico"}
+
+
 class Central(OwnerView):
-    def __init__(self, bot, member, page="inicio", index=1):
+    def __init__(
+        self, bot, member, page="inicio", index=1, *, category="todas", key="", answers=()
+    ):
         super().__init__(member.id)
         self.bot = bot
         self.page = page
         self.index = index
+        self.filter = category
+        self.key = key
+        self.answers = answers
         self.busy = False
         self.test = config.in_test_mode(member.guild.id)
 
@@ -46,9 +63,11 @@ class Central(OwnerView):
         stamp = data[field + "_ate"]
         return f"<t:{stamp}:R>" if not self.test and stamp > time.time() else "Disponível"
 
-    def button(self, title, target, row, *, style=discord.ButtonStyle.secondary):
+    def button(self, title, target, row, *, style=discord.ButtonStyle.secondary, disabled=False):
         emoji, label = title.split(" ", 1)
-        button = discord.ui.Button(label=label, emoji=emoji, style=style, row=row)
+        button = discord.ui.Button(
+            label=label, emoji=emoji, style=style, row=row, disabled=disabled
+        )
         if target.startswith("train:") or target in ("treinos", "inicio"):
             button.custom_id = "treino:" + uuid4().hex
 
@@ -58,7 +77,40 @@ class Central(OwnerView):
         button.callback = click
         self.add_item(button)
 
-    async def show(self, member, notice=""):
+    def select(self, placeholder, options, prefix, row):
+        control = discord.ui.Select(placeholder=placeholder, options=options, row=row)
+
+        async def pick(interaction):
+            value = interaction.data["values"][0]
+            if value not in {opt.value for opt in options}:
+                raise GameError("Essa opção não está nesta página.")
+            await self.navigate(interaction, prefix + value)
+
+        control.callback = pick
+        self.add_item(control)
+
+    async def show(self, member, notice="", *, channel=None):
+        if self.page in SECTIONS:
+            return await self.section(member, notice)
+        guild = member.guild.id
+        if channel is None:
+            channel = discord.Object(id=config.EXCLUSIVE_CHANNELS.get(guild, 0))
+        async with self.bot.db.session(
+            guild,
+            actor=member.id if self.page == "historia" else None,
+            command="missao",
+            wait_timeout=PANEL_DB_WAIT,
+        ) as db:
+            result = await render(self, db, member, channel)
+        if self.test:
+            place = f"  •  <#{config.TEST_CHANNEL_ID}>" if config.has_test_channel(guild) else ""
+            result.description = (result.description or "") + f"\n🧪 Teste sem espera{place}"
+            result.set_footer(
+                text="🌙 Night Vision  •  Dados isolados  ·  Sem exigência de cargo ou nível"
+            )
+        return result
+
+    async def section(self, member, notice):
         uid = member.id
         guild_id = member.guild.id
         async with self.bot.db.session(guild_id, wait_timeout=PANEL_DB_WAIT) as db:
@@ -72,7 +124,7 @@ class Central(OwnerView):
         keys = available(role_ids(member), self.test)
         page = self.page
         result = embed(
-            "🌙 Night Vision • " + ("Central de missões" if page == "inicio" else PAGES[page]),
+            "🌙 Night Vision • " + PAGES[page],
             f"{member.mention}\n" + summary(data),
             0x4561B9,
         )
@@ -100,28 +152,6 @@ class Central(OwnerView):
                 value=label + "\n`!missao retomar` • `!missao abandonar`",
                 inline=False,
             )
-        if page == "inicio":
-            caption = (
-                "Todas as rotas"
-                if self.test
-                else " • ".join(RANKS[k]["name"] for k in keys) or "Confira os cargos com a equipe."
-            )
-            result.add_field(name="Seu rank", value=caption, inline=False)
-            for field, title in (
-                ("rank", "Rank"),
-                ("semanal", "Semanal"),
-                ("diaria", "Prática diária"),
-            ):
-                result.add_field(name=title, value=self.remaining(data, field))
-            result.add_field(name="Treino", value=training_info(row), inline=False)
-            for i, (section, label) in enumerate(list(PAGES.items())[1:]):
-                self.button(
-                    label,
-                    section,
-                    i // 4,
-                    style=discord.ButtonStyle.primary if i < 3 else discord.ButtonStyle.secondary,
-                )
-            return result
         if page == "rank":
             result.add_field(
                 name="Próxima missão • " + self.remaining(data, "rank"),
@@ -151,24 +181,17 @@ class Central(OwnerView):
                 inline=False,
             )
             if keys and not active:
-                select = discord.ui.Select(
-                    placeholder="Iniciar missão de rank",
-                    options=[
+                self.select(
+                    "Iniciar missão de rank",
+                    [
                         discord.SelectOption(
-                            label=RANKS[k]["name"],
-                            value=k,
-                            description=" → ".join(RANKS[k]["enemies"]),
+                            label=RANKS[k]["name"], value=k, description=RANKS[k]["title"]
                         )
                         for k in keys
                     ],
-                    row=0,
+                    "start:",
+                    0,
                 )
-
-                async def pick(interaction):
-                    await self.navigate(interaction, "start:" + interaction.data["values"][0])
-
-                select.callback = pick
-                self.add_item(select)
         elif page == "semanal":
             channels = destinations("semanal", bindings, guild_id)
             place = (
@@ -195,18 +218,6 @@ class Central(OwnerView):
             )
             if not active:
                 self.button("⚔️ Praticar", "start:diaria", 0)
-        elif page == "boss":
-            places = " • ".join(f"<#{x}>" for x in sorted(destinations("boss", bindings, guild_id)))
-            result.add_field(
-                name="Nível 20 • Mizunoe ou Oni Especial em diante",
-                value=f"Leve um Pergaminho Místico. Peça ao narrador <@&{RULES['narrator']}> dois sorteios. Com outro pergaminho é possível elevar uma opção.\nCanais • {places[:700]}\nRegras de equipe • <#{RULES['boss_rules']}>",
-                inline=False,
-            )
-            result.add_field(
-                name="Narrador",
-                value="`!boss invocar @líder [@aliados]` • `!boss` consulta a caça. O líder paga o pergaminho. Combine o gasto antes.",
-                inline=False,
-            )
         elif page == "loja":
             free = config.has_test_channel(guild_id)
             price = "sem custo no teste" if free else "5 tokens"
@@ -268,6 +279,31 @@ class Central(OwnerView):
         self.button("🏠 Central", "inicio", 1)
         return result
 
+    def next_view(self, member, target):
+        if target in ("prev", "next", "voltar"):
+            page = self.page
+            if target == "voltar":
+                page = "mural" if self.filter == "mural" else "catalogo"
+            step = {"prev": -1, "next": 1}.get(target, 0)
+            return Central(self.bot, member, page, max(1, self.index + step), category=self.filter)
+        if target.startswith("filtro:"):
+            category = target.split(":", 1)[1]
+            if category == "boss":
+                return Central(self.bot, member, "caca")
+            if category not in FILTERS:
+                raise GameError("Filtro inválido.")
+            return Central(self.bot, member, "catalogo", category=category)
+        if target.startswith("detalhe:"):
+            key = target.split(":", 1)[1]
+            category = "mural" if self.page == "mural" else self.filter
+            return Central(self.bot, member, "detalhe", self.index, category=category, key=key)
+        if target in ("jogar", "acerto", "erro"):
+            answers = () if target == "jogar" else (*self.answers, target == "acerto")
+            return Central(self.bot, member, "historia", key=self.key, answers=answers)
+        if target == "mundial" and not self.test:
+            target = "eventos"
+        return Central(self.bot, member, target)
+
     async def navigate(self, interaction, target):
         if self.busy or self.is_finished():
             raise GameError("Esse menu já foi atualizado.")
@@ -275,14 +311,17 @@ class Central(OwnerView):
         try:
             member = interaction.user
             channel = interaction.channel
-            if target.startswith("start:"):
+            if target == "fechar":
+                await interaction.response.edit_message(
+                    embed=embed("🌙 Central fechada", "Use `!missao` para abrir novamente."),
+                    view=None,
+                )
+            elif target.startswith("start:"):
                 await self.bot.get_cog("Batalhas").start_mission(
                     member, channel, target[6:], interaction=interaction
                 )
             else:
                 notice = ""
-                page = target if target in PAGES else self.page
-                index = self.index + {"next": 1, "prev": -1}.get(target, 0)
                 if target == "comprar":
                     async with self.bot.db.session(
                         member.guild.id, actor=member.id, command=target, wait_timeout=PANEL_DB_WAIT
@@ -293,14 +332,31 @@ class Central(OwnerView):
                         if config.has_test_channel(member.guild.id)
                         else "Você comprou um Pergaminho Místico por 5 tokens."
                     )
+                    target = "loja"
                 elif target.startswith("train:"):
                     notice = await self.bot.get_cog("Missoes").training_action(
                         member, channel.id, target[6:]
                     )
-                view = Central(self.bot, member, page, index)
-                await interaction.response.edit_message(
-                    embed=await view.show(member, notice), view=view
-                )
+                    target = "treinos"
+                elif target in ("invocar", "invocar-gratis"):
+                    if not config.in_test_mode(member.guild.id):
+                        raise GameError("A invocação solo pelo painel é exclusiva dos testes.")
+                    async with self.bot.db.session(
+                        member.guild.id, actor=member.id, command="boss", wait_timeout=PANEL_DB_WAIT
+                    ) as db:
+                        if (
+                            target == "invocar-gratis"
+                            and (await db.progress(member.id))["pergaminhos"]
+                        ):
+                            raise GameError("Seu saldo mudou. Reabra a caça para conferir o custo.")
+                        await hunt_action(db, member, channel, "invocar", members=[member])
+                    target = "caca"
+                view = self.next_view(member, target)
+                card = await view.show(member, notice, channel=channel)
+                # O resultado já pode estar salvo se a edição da mensagem falhar.
+                self.stop()
+                await interaction.response.edit_message(embed=card, view=view)
+                return
             self.stop()
         finally:
             self.busy = False

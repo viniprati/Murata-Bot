@@ -60,6 +60,29 @@ class Missoes(Repository):
             self.offset(page) // 2,
         )
 
+    async def victories(self, user):
+        rows = await self.rows(
+            """SELECT categoria,nome,COUNT(*) FROM historico_missoes
+               WHERE personagem_id=? AND resultado='Vitória'
+               GROUP BY categoria,nome ORDER BY MAX(id) DESC""",
+            await self.character(user),
+        )
+        return {(category, name): count for category, name, count in rows}
+
+    async def weekly_contributions(self, since, until, limit):
+        # Uma contribuição por rota e por personagem, mesmo em testes sem espera.
+        return await self.rows(
+            """SELECT p.usuario_id,h.categoria,h.nome FROM personagens p
+               JOIN historico_missoes h ON h.personagem_id=p.id
+               WHERE p.servidor_id=? AND h.momento>=? AND h.momento<?
+                 AND h.resultado='Vitória' AND h.categoria IN ('rank','contrato')
+               GROUP BY p.id,h.categoria,h.nome ORDER BY MIN(h.id) LIMIT ?""",
+            self.id,
+            since,
+            until,
+            limit,
+        )
+
     async def mission_channels(self):
         channels = {}
         for key, channel in await self.rows(
@@ -195,7 +218,10 @@ class Missoes(Repository):
 
     async def hunting(self, user):
         return await self.one(
-            "SELECT caca_id FROM equipe_caca WHERE personagem_id=?", await self.character(user)
+            """SELECT c.id,c.canal FROM equipe_caca e JOIN cacas c ON c.id=e.caca_id
+               WHERE e.personagem_id=? AND c.servidor_id=?""",
+            await self.character(user),
+            self.id,
         )
 
     async def loot(self, user):

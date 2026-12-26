@@ -1,6 +1,7 @@
 import discord
 
 from cogs.batalhas.combat import finisher, opponent
+from cogs.missoes.regras import RANKS
 from config import in_test_mode
 from game import GameError
 from utils import GameModal, GameView, embed, interaction_error
@@ -76,7 +77,10 @@ def fight_embed(state, member):
             note += f" • {enemy['tokens']} tokens • Escola **{q['school'] or 'livre até a primeira técnica'}**"
         if enemy["effects"]:
             note += "\n" + enemy["effects"]
-        result.add_field(name="📜 " + q["name"], value=note, inline=False)
+        label = q["name"]
+        if q["key"] in RANKS:
+            label = f"{RANKS[q['key']]['title']}  •  {label}"
+        result.add_field(name="📜 " + label, value=note, inline=False)
     if in_test_mode(member.guild.id):
         result.set_footer(
             text="Teste • Atributos zerados recebem valores temporários. Todas as técnicas usam a barra exibida."

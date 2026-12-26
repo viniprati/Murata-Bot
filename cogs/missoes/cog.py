@@ -52,6 +52,9 @@ class Missoes(commands.Cog):
         key = normalize(opcao)
         key = {
             "comuns": "rank",
+            "procurar": "catalogo",
+            "diarias": "diaria",
+            "contratos": "mural",
             "bosses": "boss",
             "abandonar": "reset",
             "iniciar-semanal": "semanal-auto",
@@ -60,9 +63,14 @@ class Missoes(commands.Cog):
         if key in ("retomar", "reset"):
             await battles.open_panel(ctx, "luta", ctx.author.id, key)
             return
-        if key in PAGES:
-            view = Central(self.bot, ctx.author, key)
-            await ctx.send(embed=await view.show(ctx.author), view=view)
+        if key in PAGES or key in ("recomendadas", "mundial"):
+            if key == "recomendadas":
+                view = Central(self.bot, ctx.author, "catalogo", category=key)
+            else:
+                if key == "mundial" and not config.in_test_mode(ctx.guild.id):
+                    key = "eventos"
+                view = Central(self.bot, ctx.author, key)
+            await ctx.send(embed=await view.show(ctx.author, channel=ctx.channel), view=view)
             return
         if key == "semanal-auto":
             key = "semanal"

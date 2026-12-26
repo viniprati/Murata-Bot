@@ -232,7 +232,11 @@ PUBLIC = {
         (
             (
                 "Missões de rank",
-                "Abra `!missoes` e escolha **Rank** ou use `!missao rank`. Confira o canal e selecione a rota. Após vencer, humanos aguardam 20 min e onis, 40 min.",
+                "Abra `!missoes` ou `.missao`. Em **Procurar missões**, filtre e escolha uma rota para ver detalhes antes de aceitar. **Recomendadas** mostra as disponíveis aqui. Após vencer, humanos aguardam 20 min e onis, 40 min.",
+            ),
+            (
+                "Mural e chefes",
+                "`!missao mural` mostra suas metas. Em teste, complete contratos com escolhas e quebre selos do chefe mundial. Veja as caças e o registro em `!missao bosses`.",
             ),
             (
                 "Marcos e pergaminhos",
