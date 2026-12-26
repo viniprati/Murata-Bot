@@ -53,9 +53,9 @@ def member():
 
 @pytest.fixture
 def invoke(bot, member):
-    async def run(content, author=None, *, channel_id=8):
+    async def run(content, author=None, *, channel_id=8, message_id=10):
         message = SimpleNamespace(
-            id=10,
+            id=message_id,
             author=author or member,
             content=content,
             guild=member.guild,
@@ -71,7 +71,7 @@ def invoke(bot, member):
         )
         ctx = await bot.get_context(message)
         assert ctx.command is not None, content
-        ctx.send = AsyncMock(return_value=SimpleNamespace(id=11))
+        ctx.send = AsyncMock(return_value=SimpleNamespace(id=message_id + 1))
         await ctx.command.invoke(ctx)
         return ctx.send
 

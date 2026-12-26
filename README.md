@@ -41,6 +41,8 @@ No servidor `873215664553361478`, o Murata só responde no canal `15860320436981
 
 Use `!ajuda` para consultar os comandos. Técnicas e missões estão abertas sem cargo ou nível. Use `!luta` mesmo sem ficha e `!treino simular` para concluir um treino imediatamente. As missões podem ser repetidas sem espera. Sorteios, uso de consumíveis e compra de pergaminhos não exigem saldo. As doações usam o inventário de teste. As regras de combate e os limites da ficha continuam valendo.
 
+Para testar o [combate solo pelo chat](docs/missoes.md#combate-pelo-chat-na-night-vision), envie `.missao ficha` e depois `.missao kanoe`. Aguarde a resposta a cada ação. Use `!desviar`, `!defender` ou uma técnica como `!agua6`. Consulte `!golpes` sem gastar turno e use `!missao retomar` para rever a luta.
+
 O canal usa um SQLite separado ao lado de `DATABASE_PATH`, com o sufixo `.teste-1586032043698163883.sqlite3`. As fichas de teste começam do zero e persistem entre reinícios. `!canalmissao` altera apenas os dados de teste e mantém o bot neste canal. Para encerrar o teste e voltar às fichas e permissões oficiais, remova a entrada da Night Vision em `EXCLUSIVE_CHANNELS` no [config.py](config.py) e atualize o bot. O servidor de testes separado continua com as regras próprias.
 
 ### Demonstração de Apoiador
@@ -135,7 +137,7 @@ A equipe valida os treinos, o posto, o nível, os atributos e a vitória sobre a
 
 Para ajustes, `10` define o valor, `+10` soma e `- 10` subtrai. Vida, Velocidade, Fôlego, Energia e Status Extra são registrados em milhares. Para 250.000 de vida, use `250`. O ajuste `all` em `-setar` depende do cargo de classe.
 
-**Teste de missão** — um registrador pode usar `-setar @membro vida 150`, `-setar @membro velocidade 30` e `-setar @membro folego 100`. O jogador abre `!luta oni1` e escolhe **Atacar** ou **Técnica**. A opção **Habilidades** mostra os golpes atualmente disponíveis. Consulte as [regras e limitações das batalhas](docs/migracao.md#batalhas).
+**Teste de missão por painel nos demais servidores** — um registrador pode usar `-setar @membro vida 150`, `-setar @membro velocidade 30` e `-setar @membro folego 100`. O jogador abre `!luta oni1` e escolhe **Atacar** ou **Técnica**. A opção **Habilidades** mostra os golpes atualmente disponíveis. Consulte as [regras e limitações das batalhas](docs/migracao.md#batalhas).
 
 ## Organização
 

@@ -79,6 +79,9 @@ async def click(view, member, label, value=None, *, channel=CHANNEL):
     interaction.response.edit_message.assert_awaited_once()
     assert view.is_finished()
     result = interaction.response.edit_message.call_args.kwargs
+    if result["embed"] is None:
+        assert result["view"] is None and 0 < len(result["content"]) <= 2000
+        return result["content"], None
     check_card(result["embed"], result["view"])
     return result["embed"], result["view"]
 
@@ -102,7 +105,7 @@ async def test_prefixo_e_dono_do_painel(bot, tester, invoke):
         await click(view, tester, "Fechar")
 
 
-async def test_catalogo_paginado_detalhes_antes_de_iniciar(bot, tester, invoke, monkeypatch):
+async def test_catalogo_paginado_detalhes_antes_de_iniciar(bot, tester, invoke):
     _, home = await open_page(invoke)
     _, view = await click(home, tester, "Procurar missões")
     assert button(view, "Anterior").disabled
@@ -126,8 +129,8 @@ async def test_catalogo_paginado_detalhes_antes_de_iniciar(bot, tester, invoke, 
     _, view = await click(detail, tester, "Voltar")
     assert view.index == 6 and view.filter == "rank"
     _, detail = await click(view, tester, 1, "mizunoto")
-    _, fight = await click(detail, tester, "Aceitar missão")
-    assert fight.children[0].item.label == "Atacar"
+    text, fight = await click(detail, tester, "Aceitar missão")
+    assert fight is None and "!atacar" in text and "Pegadas na neve" in text
     card, active = await open_page(invoke, ".missao ativa")
     assert "Pegadas na neve" in card.description and f"{CHANNEL}/11" in card.description
     _, home = await click(active, tester, "Início")
@@ -135,12 +138,9 @@ async def test_catalogo_paginado_detalhes_antes_de_iniciar(bot, tester, invoke, 
     assert not any(c.row == 1 for c in picks.children)
     async with bot.db.primary.session(GUILD) as db:
         assert not await db.panel_message("luta", tester.id)
-    monkeypatch.setattr("cogs.batalhas.combat.random.randint", lambda a, b: 1)
-    battle = bot.get_cog("Batalhas")
-    hit = event(tester)
-    await battle.handle(hit, "luta", "atacar", revision=0)
-    assert hit.response.edit_message.call_args.kwargs["view"].children[0].item.label == "Decapitar"
-    await battle.handle(event(tester), "luta", "finalizar", revision=1)
+    hit = await invoke("!atacar", channel_id=CHANNEL, message_id=20)
+    assert "!decapitar" in hit.call_args.args[0]
+    await invoke("!decapitar", channel_id=CHANNEL, message_id=22)
     card, view = await open_page(invoke, ".missao mundial")
     assert f"1/{SEALS}" in card.fields[0].value
     _, view = await click(view, tester, "Romper selos")

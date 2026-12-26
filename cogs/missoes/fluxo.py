@@ -112,6 +112,7 @@ async def finish(db, uid, state, *, abandon=False, now=None):
     now = int(time.time()) if now is None else now
     q = state["quest"]
     category = q["category"]
+    chat_test = config.has_test_channel(db.id)
     data = await db.progress(uid)
     victory = not abandon and state["enemy_hp"] == 0 and state["end"] == "🏆 Missão cumprida"
     if victory and q["stage"] + 1 < len(q["stages"]):
@@ -133,14 +134,17 @@ async def finish(db, uid, state, *, abandon=False, now=None):
         detail = "Sem recompensas."
         if category == "semanal" and escaped:
             data["semanal_ate"] = now + 3 * 86400
-            detail += " Nova tentativa em três dias."
+            if not chat_test:
+                detail += " Nova tentativa em três dias."
     else:
         result = "Vitória"
         if category == "semanal":
             tokens = 2 + sum(s["tokens"] for s in q["stages"])
             data["tokens"] += tokens
             data["semanal_ate"] = now + 7 * 86400
-            detail = f"+{tokens} tokens, incluindo 2 pela conclusão. Próxima semanal <t:{data['semanal_ate']}:R>."
+            detail = f"+{tokens} tokens, incluindo 2 pela conclusão."
+            if not chat_test:
+                detail += f" Próxima semanal <t:{data['semanal_ate']}:R>."
         elif category == "diaria":
             data["diaria_ate"] = now + 86400
             detail = "Desafio diário concluído. Prática sem prêmio de rank."
@@ -155,13 +159,14 @@ async def finish(db, uid, state, *, abandon=False, now=None):
                 f"Missões **{data['concluidas']}** • 🎲 {roll}/100"
                 + (" • +1 Pergaminho Místico!" if scroll else " • Pergaminho em 96+.")
                 + milestone
-                + f"\nPróxima missão <t:{data['rank_ate']}:R>."
             )
+            if not chat_test:
+                detail += f"\nPróxima missão <t:{data['rank_ate']}:R>."
             if milestone:
                 await db.save(uid, player)
     await db.save_progress(uid, data)
     await db.record_activity(uid, now, category, q["name"], result, detail)
-    if result == "Derrota" and config.has_test_channel(db.id) and category in ("rank", "diaria"):
+    if result == "Derrota" and chat_test:
         state["log"] += "\n" + detail
     else:
         state["log"] = detail

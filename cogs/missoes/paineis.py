@@ -152,25 +152,27 @@ def detail(menu, entries):
                 stats += "\n" + stage["effects"]
             field(card, f"{n}  •  {stage['name']}", stats)
         note = "Finalize com **Devorar**." if route["oni"] else "Finalize com **Decapitar**."
-        note += f" Intervalo de {40 if route['oni'] else 20} min após a vitória."
+        if not menu.test:
+            note += f" Intervalo de {40 if route['oni'] else 20} min após a vitória."
     elif m.key in CONTRACTS:
         note = (
             "Acerte pelo menos duas das três decisões para ganhar o selo no mural. "
             "Complete neste painel. Ele expira após 5 min de inatividade."
         )
     elif "semanal" in m.filters:
-        note = (
-            "Duas etapas com uma escola. Os adversários são sorteados ao aceitar. "
-            "Vitória libera nova tentativa em 7 dias. Fuga bloqueia por 3 dias."
-        )
+        note = "Duas etapas com uma escola. Os adversários são sorteados ao aceitar."
+        if not menu.test:
+            note += " Vitória libera nova tentativa em 7 dias. Fuga bloqueia por 3 dias."
     else:
-        note = "O adversário é sorteado ao aceitar. Intervalo de 24 h após a vitória."
+        note = "O adversário é sorteado ao aceitar."
+        if not menu.test:
+            note += " Intervalo de 24 h após a vitória."
     field(card, "🎁 " + m.reward, note)
-    if config.has_test_channel(menu.guild_id) and (m.key in RANKS or m.key == "diaria"):
+    if config.has_test_channel(menu.guild_id) and m.key not in CONTRACTS:
         field(
             card,
-            "👁️ Duelo automático",
-            "O adversário reage aos turnos anteriores. Leia a postura dele antes de agir. O bot resolve a luta e registra o resultado.",
+            "💬 Combate pelo chat",
+            "Depois de aceitar, envie uma ação por mensagem. Use `!atacar`, `!desviar` ou uma técnica como `!agua6`. Consulte `!golpes` sem gastar turno.",
         )
     if m.blocked:
         field(card, "🔒 Indisponível", m.blocked)
@@ -261,13 +263,14 @@ def wiki(menu):
         card,
         "⚔️ Como concluir",
         "Zere a vida do inimigo e finalize com **Decapitar** ou **Devorar**. "
-        "Use `!missao retomar` no canal da luta para recuperar o painel.",
+        "Use `!missao retomar` no canal da luta para rever o turno.",
     )
     if config.has_test_channel(menu.guild_id):
         field(
             card,
             "👁️ Rank e diária  •  Combate automático",
-            "O adversário decide antes do seu clique. Desvie de golpes retos ou verticais. "
+            "Digite `!atacar`, `!defender`, `!desviar` ou uma técnica no chat. Veja as opções com `!golpes`. "
+            "O adversário decide antes da sua jogada. Desvie de golpes retos ou verticais. "
             "Defenda quando ele girar e ataque quando ele fingir um avanço. "
             "Se ele esperar seu golpe, recupere recurso ou use uma técnica que atravesse a reação. "
             "Repetir a mesma ação ajuda o inimigo a prever você.",
@@ -463,7 +466,7 @@ async def render(menu, db, member, channel):
             if state:
                 field(
                     card,
-                    "Recuperar o painel",
+                    "Rever o turno",
                     "Use `!missao retomar` no canal original. Para encerrar sem prêmio, use `!missao abandonar`.",
                 )
             elif training:

@@ -1,5 +1,6 @@
 from discord.ext import commands
 
+import config
 from cogs.tecnicas.catalog import (
     ALIASES,
     FAMILIES,
@@ -7,6 +8,7 @@ from cogs.tecnicas.catalog import (
     PARTIAL_BREATHS,
     TECHNIQUES,
     category_key,
+    technique_key,
 )
 from game import normalize
 
@@ -49,6 +51,11 @@ class Tecnicas(commands.Cog):
             if name == "desvio" and suffix.startswith("sentido"):
                 suffix = "-" + suffix
             name += suffix
+        if config.has_test_channel(ctx.guild.id):
+            battles = ctx.bot.get_cog("Batalhas")
+            extra = forma and name == normalize(ctx.invoked_with)
+            if battles and not extra and await battles.play_technique(ctx, technique_key(name)):
+                return
         await send_technique(ctx, name)
 
 

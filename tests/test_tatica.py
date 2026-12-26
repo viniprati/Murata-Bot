@@ -1,13 +1,12 @@
 from copy import deepcopy
 from types import SimpleNamespace as Obj
-from unittest.mock import AsyncMock
 
 import pytest
 
 import config
 from cogs.batalhas import tatica as ai
+from cogs.batalhas.chat import turn_text
 from cogs.batalhas.combat import start_fight, take_turn
-from cogs.batalhas.views import fight_embed
 from cogs.missoes.catalogo import suggested_ranks
 from cogs.missoes.fluxo import begin, finish
 from cogs.missoes.regras import RANKS, available
@@ -50,7 +49,7 @@ async def test_npc_decide_antes_do_clique_e_aprende_com_o_passado(
     assert ai.plan(state, GUILD) == ai.STRIKE
     play(state, player, action)
     assert ai.plan(state, GUILD) == expected
-    assert expected.tell.capitalize() in fight_embed(state, player).fields[-1].value
+    assert expected.tell.capitalize() in turn_text(state, player)
     before = deepcopy(state)
     with pytest.raises(GameError):
         play(state, player, "tecnica", "inexistente")
@@ -63,16 +62,13 @@ async def test_npc_decide_antes_do_clique_e_aprende_com_o_passado(
 
 
 async def test_postura_e_contadores_sobrevivem_ao_retomar(bot, player, invoke):
-    card = (await invoke(".missao kanoe", channel_id=CHANNEL)).call_args.kwargs["embed"]
-    assert ai.STRIKE.advice in card.fields[-1].value
-    event = Obj(
-        user=player, guild_id=GUILD, channel_id=CHANNEL, message=Obj(id=11), response=AsyncMock()
-    )
-    await bot.get_cog("Batalhas").handle(event, "luta", "desviar", revision=0)
-    predicted = event.response.edit_message.call_args.kwargs["embed"].fields[-1].value
+    sent = await invoke(".missao kanoe", channel_id=CHANNEL)
+    assert ai.STRIKE.advice in sent.call_args.args[0]
+    sent = await invoke("!desviar", channel_id=CHANNEL, message_id=12)
+    predicted = sent.call_args.args[0]
     assert ai.SWEEP.advice in predicted
-    reopened = (await invoke(".missao retomar", channel_id=CHANNEL)).call_args.kwargs["embed"]
-    assert reopened.fields[-1].value == predicted
+    reopened = await invoke(".missao retomar", channel_id=CHANNEL, message_id=14)
+    assert reopened.call_args.args[0] == predicted
     async with bot.db.session(GUILD) as db:
         state = await db.panel("luta", player.id)
         assert state["used"]["acao:desviar"] == 1
@@ -88,7 +84,7 @@ async def test_energia_baixa_tecnicas_e_reacao_do_inimigo(bot, player):
     play(state, player, "tecnica", "soco")
     assert state["pool"] == 0 and ai.forecast(state) == {"recuperar": 1}
     assert ai.plan(state, GUILD) == ai.STRIKE
-    assert "Descansar" in fight_embed(state, player).fields[-1].value
+    assert "!descansar" in turn_text(state, player)
     play(state, player, "recuperar")
     assert state["pool"] > 0
     assert ai.exchange(ai.BLOCK, "perfurar", 50, 80) == (50, 0)

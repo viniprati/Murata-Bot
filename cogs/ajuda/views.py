@@ -43,6 +43,7 @@ TOPICS = {
     "respiracao": "tecnicas",
     "kekkijutsu": "tecnicas",
     "luta": "combate",
+    "golpes": "combate",
     "batalha": "combate",
     "missao": "missoes",
     "treino": "treinos",

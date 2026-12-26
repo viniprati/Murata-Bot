@@ -306,6 +306,59 @@ PUBLIC = {
 def guides(member):
     pages = PUBLIC.copy()
     if config.has_test_channel(member.guild.id):
+        missions = pages["missoes"]
+        pages["missoes"] = replace(
+            missions,
+            fields=(
+                (
+                    "Missões de rank",
+                    "Escolha uma rota em `.missao` ou comece com `.missao kanoe`. Envie os golpes pelo chat. `!golpes` mostra as opções. No teste você pode repetir sem espera.",
+                ),
+                *missions.fields[1:3],
+                (
+                    "Semanal",
+                    "Abra `!missao semanal` e escolha seu lado. Use uma única escola e derrote os dois NPCs para receber os tokens e mais 2 de bônus.",
+                ),
+                missions.fields[-1],
+            ),
+        )
+        pages["combate"] = replace(
+            pages["combate"],
+            fields=(
+                (
+                    "01  ·  Inicie uma missão",
+                    "Use `.missao ficha` para preparar o personagem e `.missao kanoe` para começar. Envie uma ação por mensagem e aguarde a resposta.",
+                ),
+                (
+                    "02  ·  Leia o adversário",
+                    "Use `!atacar`, `!desviar` ou `!defender`. O bot mostra o dano e a vida dos dois. Cada participante joga a própria luta.",
+                ),
+                (
+                    "03  ·  Use uma técnica",
+                    "Digite `!agua6` direto no chat. Consulte `!golpes`, `!golpes agua` ou `!golpes todos` sem gastar turno. Use `!respirar` para Fôlego ou `!descansar` para Energia.",
+                ),
+                (
+                    "04  ·  Encerre ou retome",
+                    "Quando o inimigo cair, use `!decapitar` ou `!devorar`. `!missao retomar` mostra a rodada. `!fugir` encerra sem prêmio.",
+                ),
+            ),
+        )
+        techniques = pages["tecnicas"]
+        pages["tecnicas"] = replace(
+            techniques,
+            fields=(
+                techniques.fields[0],
+                (
+                    "Consultar um golpe",
+                    "Use `!tecnicas agua` para consultar o catálogo. Fora da luta, `!agua1` exibe a descrição de RP.",
+                ),
+                (
+                    "Usar em batalha",
+                    "Na luta, `!agua1` aplica o golpe e gasta um turno. `!golpes agua` lista as formas disponíveis e seus custos.",
+                ),
+                *techniques.fields[3:],
+            ),
+        )
         ficha = pages["ficha"]
         pages["ficha"] = replace(
             ficha,

@@ -10,17 +10,31 @@ Use `.missao ficha` nesse canal para preparar sua própria ficha de treino. O co
 
 - **Procurar missões** abre o catálogo com três opções por página. O primeiro menu filtra por afiliação ou tipo. O segundo abre a descrição, a dificuldade, os inimigos conhecidos e as recompensas. Só **Aceitar missão** inicia a atividade. **Voltar** conserva o filtro e a página.
 - **Recomendadas** mostra opções disponíveis no canal, com prioridade para o posto e a afiliação do jogador. O bot confere novamente o acesso ao aceitar. A dificuldade em estrelas é uma estimativa. Os requisitos de cargo e de nível continuam valendo fora dos testes.
-- **Missão ativa** mostra a etapa e o link da luta, o treino ou a caça em andamento. Os botões de combate continuam funcionando depois de reiniciar o bot. Use `!missao retomar` no canal de origem se precisar de outro painel. **Histórico** guarda os resultados e recibos.
+- **Missão ativa** mostra a etapa e o link da luta, o treino ou a caça em andamento. Use `!missao retomar` no canal de origem para rever o último turno salvo, inclusive após reiniciar o bot. **Histórico** guarda os resultados e recibos.
 - **Bosses** reúne as rotas de rank com inimigos especiais (`-e1` ou `-e2`), as caças narradas e o registro de vitórias. Em teste, **Invocar solo** abre uma caça no canal e mostra o custo no botão. Os comandos de narrador continuam conduzindo a caça.
 - **Mural** acompanha o marco de 25 missões, a semanal e a loja. **Wiki de missões** reúne as regras e atalhos. Também é possível abrir uma tela diretamente com `.missao catalogo`, `.missao recomendadas`, `.missao ativa`, `.missao mural` ou `.missao bosses`.
 
 ## Atividades exclusivas de teste
 
-### Combate automático na Night Vision
+### Combate pelo chat na Night Vision
 
-No canal exclusivo, o bot conduz as missões de rank e a prática diária do início ao recibo. Digite `.missao kanoe`, escolha **Desviar** no ataque inicial e observe a próxima postura. Uma varredura alcança quem tenta desviar de novo. **Defender** intercepta o arco do golpe e permite revidar.
+No [canal de teste](https://discord.com/channels/873215664553361478/1586032043698163883), escolha uma missão na central ou inicie pela rota. O combate solo de rank, diária, semanal e luta livre acontece inteiramente por mensagens. Cada jogador controla a própria luta. Envie um comando por vez e espere o bot responder com o dano e a vida dos dois.
 
-| Sinal no painel | Resposta possível |
+Para testar com a ficha inicial, use `.missao ficha` e depois `.missao kanoe`. Experimente `!desviar` no avanço, `!defender` quando o oni girar e `!agua6` para golpear. Quando a vida dele zerar, mande `!decapitar`.
+
+| O que fazer | Comandos |
+| --- | --- |
+| Agir | `!atacar`, `!desviar`, `!defender` ou o comando da técnica, como `!agua6` ou `-agua 6` |
+| Consultar sem gastar turno | `!golpes` sugere opções, `!golpes agua` filtra as formas e `!golpes todos` lista os golpes disponíveis |
+| Recuperar recurso | `!respirar` para Fôlego ou `!descansar` para Energia |
+| Finalizar | `!decapitar` ou `!devorar`, conforme a indicação do bot |
+| Rever o turno ou sair | `!missao retomar` mostra a situação atual. `!fugir` encerra sem prêmio e conta como fuga na semanal |
+
+Fora da luta, os comandos de técnica voltam a exibir o texto de RP. O PVP e os contratos narrativos mantêm seus controles próprios.
+
+### Como ler o inimigo nas missões de rank e na diária
+
+| Sinal no chat | Resposta possível |
 | --- | --- |
 | Avança em linha reta | Desvie para revidar ou defenda para evitar dano |
 | Gira o corpo | Defenda para bloquear a varredura e revidar |
@@ -29,9 +43,9 @@ No canal exclusivo, o bot conduz as missões de rank e a prática diária do in�
 | Fecha a guarda | Use uma técnica indefensável ou recupere recurso |
 | Fica na ponta dos pés | Use uma técnica inevitável ou recupere recurso |
 
-Os inimigos escolhem a ação com base no estado exibido antes do clique. A IA local compara o dano provável para os dois lados, considera a vida e o recurso restantes e dá mais peso às ações recentes. Os oponentes de quatro ou cinco estrelas avaliam também uma segunda troca. A estimativa de ataque do jogador usa seu dano básico. O golpe que você selecionar só entra no cálculo do resultado. Em até duas estrelas, o painel dá uma dica de resposta. Os efeitos especiais do adversário continuam descritos na missão.
+Os inimigos escolhem a ação antes de você enviar o próximo comando. A IA local compara o dano provável para os dois lados, considera a vida e o recurso restantes e dá mais peso às ações recentes. Os oponentes de quatro ou cinco estrelas avaliam também uma segunda troca. A estimativa de ataque do jogador usa seu dano básico. O golpe que você selecionar só entra no cálculo do resultado. Em até duas estrelas, o bot dá uma dica de resposta. Os efeitos especiais do adversário continuam descritos na missão.
 
-O painel salva os contadores de ações e as recargas junto da luta. Use `!missao retomar` para continuar. Cada novo inimigo começa com os próprios contadores. Finalizar a última etapa usa as mesmas regras de crédito, marco e d100. A escolha da diária continua por sorteio. A mudança tática fica restrita ao canal de testes da Night Vision e não altera a semanal, a caça narrada, a luta livre ou o PVP.
+O bot salva os contadores de ações e as recargas junto da luta. Cada novo inimigo começa com os próprios contadores. Finalizar a última etapa usa as mesmas regras de crédito, marco e d100. A escolha da diária continua por sorteio. A mudança tática fica restrita ao canal de testes da Night Vision e não altera a semanal, a caça narrada, a luta livre ou o PVP.
 
 Na recomendação de teste, os cargos cadastrados para os pares Mizunoto/Mizunoe e Tsuchinoto/Tsuchinoe usam o nome reconhecido no Discord para resolver a divergência de cadastro. As permissões, os limites da ficha e a configuração oficial por ID permanecem iguais.
 

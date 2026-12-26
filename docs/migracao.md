@@ -59,6 +59,8 @@ Os guias `!guia nevoa-negra` e `!guia chama-negra` mostram os cargos e a numera�
 
 ## Batalhas
 
+No canal exclusivo da Night Vision, o [combate solo pelo chat](missoes.md#combate-pelo-chat-na-night-vision) usa comandos como `!atacar`, `!agua6` e `!golpes`. Os botões de combate solo descritos abaixo correspondem aos demais servidores.
+
 O protótipo de `!luta` definia mais botões que as ações implementadas. O modo de missão usa os sete inimigos do arquivo original, de `oni1` a `oni6` e `oni8`. Ele exige Vida e Velocidade acima de zero e usa uma cópia da ficha. O ataque básico soma Velocidade e Força. O inimigo ataca com resultados de 1 a 6, defende com 7 ou 8 e desvia com 9 ou 10. A defesa tem sucesso a partir de 6 e o desvio a partir de 7. Em uma queda simultânea, o jogador permanece com 1K. Use **Decapitar** após a queda do inimigo.
 
 A opção **Técnica** recebe o nome do comando e resolve 134 golpes com dano e custo definidos em milhares. O cálculo considera o bônus de força, o recurso usado, limites e recargas cadastrados. **Respirar** ou **Descansar** recupera o recurso conforme os cargos e consome uma rodada. **Habilidades** lista golpes disponíveis e atalhos de RPG. Os efeitos narrativos, estados especiais e combinações de vários golpes continuam manuais. Os comandos de texto fora da missão exibem a descrição original e não descontam atributos reais.

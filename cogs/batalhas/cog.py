@@ -22,6 +22,7 @@ from game import GameError, normalize, snowflake
 from maestrias import upgraded_moves
 from utils import PANEL_DB_WAIT, embed, interaction_allowed, is_registrar, registrar_only, role_ids
 
+from . import chat
 from .views import BUTTONS, FORMS, BattleButton, BattleView, PanelForm, fight_embed, pvp_embed
 
 logger = logging.getLogger(__name__)
@@ -76,12 +77,19 @@ class Batalhas(commands.Cog):
                 state["revision"] = 0
                 await db.save_panel("luta", owner, previous, state)
             try:
-                view = BattleView(self, "luta", state)
-                result = fight_embed(state, member)
-                if interaction:
-                    await interaction.response.edit_message(embed=result, view=view)
-                    return
-                message = await ctx.send(embed=result, view=view)
+                if chat.enabled(guild, channel.id):
+                    text = chat.turn_text(state, member)
+                    if interaction:
+                        await interaction.response.edit_message(content=text, embed=None, view=None)
+                        return
+                    message = await chat.reply(ctx, text)
+                else:
+                    view = BattleView(self, "luta", state)
+                    result = fight_embed(state, member)
+                    if interaction:
+                        await interaction.response.edit_message(embed=result, view=view)
+                        return
+                    message = await ctx.send(embed=result, view=view)
             except BaseException:
                 async with self.bot.db.session(guild) as db:
                     await db.end_panel("luta", owner, message=previous)
@@ -129,9 +137,13 @@ class Batalhas(commands.Cog):
                     state["revision"] = 0
                     previous = ctx.message.id
                     await db.save_panel(kind, owner, previous, state)
+            by_chat = kind == "luta" and chat.enabled(ctx.guild.id, ctx.channel.id)
             try:
-                result = fight_embed(state, ctx.author) if kind == "luta" else pvp_embed(state)
-                message = await ctx.send(embed=result, view=BattleView(self, kind, state))
+                if by_chat:
+                    message = await chat.reply(ctx, chat.turn_text(state, ctx.author))
+                else:
+                    result = fight_embed(state, ctx.author) if kind == "luta" else pvp_embed(state)
+                    message = await ctx.send(embed=result, view=BattleView(self, kind, state))
             except BaseException:
                 if arg != "retomar":
                     async with self.bot.db.session(ctx.guild.id) as db:
@@ -141,12 +153,96 @@ class Batalhas(commands.Cog):
                 linked = await db.replace_panel_message(
                     kind, owner, previous, state["revision"], message.id
                 )
-            if not linked:
+            if not linked and not by_chat:
                 try:
                     await message.edit(view=None)
                 except discord.HTTPException:
                     logger.warning("Não consegui remover os botões do painel %s", message.id)
+            if not linked:
                 raise GameError("A batalha foi encerrada ou alterada durante o envio.")
+
+    @staticmethod
+    async def move_data(db, owner, roles):
+        await db.sync_equipment(owner, roles)
+        roles = await db.learned_roles(owner, roles)
+        moves = upgraded_moves(await db.moves(), await db.masteries(owner), roles, db.id)
+        return roles, moves
+
+    @staticmethod
+    async def save_turn(db, kind, owner, message, state):
+        if state["end"] and "quest" in state:
+            await finish(db, owner, state)
+        state["revision"] += 1
+        if state["end"]:
+            await db.end_panel(kind, owner)
+        else:
+            await db.save_panel(kind, owner, message, state)
+
+    @commands.command(name="golpes", aliases=list(chat.BASIC))
+    async def chat_action(self, ctx, *, filtro: str = ""):
+        """Consulta os golpes disponíveis ou joga uma rodada pelo chat."""
+        if not chat.enabled(ctx.guild.id, ctx.channel.id):
+            raise GameError("Neste servidor, use os controles do painel de luta.")
+        key = normalize(ctx.invoked_with)
+        if filtro and key != "golpes":
+            raise GameError(f"Use `{ctx.prefix}{key}` sem argumentos.")
+        if not await self.chat_turn(ctx, key, filtro):
+            raise GameError("Você não está em combate. Abra `.missao` ou use `!luta`.")
+
+    async def play_technique(self, ctx, key):
+        if key not in chat.COMBAT_TECHNIQUES and key not in chat.ACTIONS:
+            return False
+        return await self.chat_turn(ctx, key)
+
+    async def chat_turn(self, ctx, key, query=""):
+        """Retorna False se um comando de RPG deve seguir o fluxo normal."""
+        guild, owner = ctx.guild.id, ctx.author.id
+        if not chat.enabled(guild, ctx.channel.id):
+            return False
+        lock = self.lock("luta", guild, owner)
+        if lock.locked():
+            raise GameError("Aguarde a resposta do turno anterior.")
+        async with lock:
+            async with self.bot.db.session(guild, actor=owner, command="luta") as db:
+                previous = await db.panel_message("luta", owner)
+                if previous is None:
+                    return False
+                # A última mensagem publicada delimita o turno, inclusive após um reinício.
+                if ctx.message.id <= previous:
+                    raise GameError("Essa rodada já passou. Confira `!missao retomar`.")
+                state = await self.load_panel(db, "luta", owner, previous)
+                if "quest" in state and key != "fugir":
+                    verify_active(db, state["quest"], ctx.author, ctx.channel.id)
+                roles = role_ids(ctx.author)
+                if key == "golpes":
+                    roles, moves = await self.move_data(db, owner, roles)
+                    text = chat.move_list(state, ctx.author, roles, moves, query)
+                else:
+                    action = chat.action_for(state, key)
+                    moves = {}
+                    if action == "tecnica":
+                        roles, moves = await self.move_data(db, owner, roles)
+                    take_turn(
+                        state,
+                        action,
+                        owner,
+                        roles,
+                        key if action == "tecnica" else None,
+                        moves=moves,
+                        guild_id=guild,
+                    )
+                    # Grava a jogada e os prêmios antes de enviar a resposta.
+                    await self.save_turn(db, "luta", owner, ctx.message.id, state)
+                    text = chat.turn_text(state, ctx.author)
+            message = await chat.reply(ctx, text)
+            if key != "golpes" and not state["end"]:
+                async with self.bot.db.session(guild) as db:
+                    linked = await db.replace_panel_message(
+                        "luta", owner, ctx.message.id, state["revision"], message.id
+                    )
+                if not linked:
+                    raise GameError("A batalha foi encerrada ou alterada durante o envio.")
+            return True
 
     async def handle(self, interaction, kind, action, values=None, revision=None):
         # Os botões dinâmicos também chegam aqui sem passar pela BattleView.
@@ -154,6 +250,8 @@ class Batalhas(commands.Cog):
             return
         guild = interaction.guild_id
         member = interaction.user
+        if kind == "luta" and chat.enabled(guild, interaction.channel_id):
+            raise GameError("A luta agora é pelo chat. Use `!missao retomar` para ver seu turno.")
         if kind == "pvp" and not is_registrar(member):
             raise GameError("Você não pode usar este painel.")
         if not interaction.message or action not in {b[0] for b in BUTTONS[kind]}:
@@ -179,11 +277,7 @@ class Batalhas(commands.Cog):
                 if kind == "luta" and (
                     action == "habilidades" or (action == "tecnica" and values is not None)
                 ):
-                    await db.sync_equipment(owner, roles)
-                    roles = await db.learned_roles(owner, roles)
-                    moves = upgraded_moves(
-                        await db.moves(), await db.masteries(owner), roles, guild
-                    )
+                    roles, moves = await self.move_data(db, owner, roles)
                 if values is None and action in FORMS:
                     form = PanelForm(self, kind, action, state["revision"])
                 elif action == "habilidades":
@@ -205,13 +299,7 @@ class Batalhas(commands.Cog):
                         await self.add_member(db, state, values)
                     else:
                         update_pvp(state, action, values)
-                    if state["end"] and "quest" in state:
-                        await finish(db, owner, state)
-                    state["revision"] += 1
-                    if state["end"]:
-                        await db.end_panel(kind, owner)
-                    else:
-                        await db.save_panel(kind, owner, message, state)
+                    await self.save_turn(db, kind, owner, message, state)
             if values is None and action in FORMS:
                 await interaction.response.send_modal(form)
             elif action == "habilidades":

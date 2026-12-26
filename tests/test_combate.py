@@ -261,24 +261,33 @@ async def test_painel_ocupado_nao_executa_clique_atrasado(bot, member, invoke, m
 
 
 @pytest.mark.parametrize("resume", [False, True])
-async def test_reset_durante_envio_nao_reabre_missao(bot, member, resume):
+@pytest.mark.parametrize(
+    "guild,channel", [(1, 8), (config.NIGHT_VISION_ID, config.TEST_CHANNEL_ID)]
+)
+async def test_reset_durante_envio_nao_reabre_missao(bot, member, resume, guild, channel):
+    member.guild.id = guild
     cog = bot.get_cog("Batalhas")
-    async with bot.db.session(1) as db:
+    async with bot.db.session(guild) as db:
         await db.save(member.id, PLAYER)
         if resume:
             await db.save_panel("luta", member.id, 9, start_fight(PLAYER, set(), "oni1"))
 
-    async def send(**kwargs):
-        async with bot.db.admin(1, 100, "resetartudo") as db:
+    async def send(*args, **kwargs):
+        async with bot.db.admin(guild, 100, "resetartudo") as db:
             await db.reset_all()
         return SimpleNamespace(id=11, edit=AsyncMock())
 
     ctx = SimpleNamespace(
-        guild=member.guild, author=member, send=send, message=SimpleNamespace(id=10)
+        guild=member.guild,
+        channel=SimpleNamespace(id=channel),
+        bot_permissions=member.guild.me.guild_permissions,
+        author=member,
+        send=send,
+        message=SimpleNamespace(id=10),
     )
     with pytest.raises(GameError, match="encerrad"):
         await cog.open_panel(ctx, "luta", member.id, "retomar" if resume else "oni1")
-    async with bot.db.session(1) as db:
+    async with bot.db.session(guild) as db:
         assert await db.panel("luta", member.id) is None
 
 
