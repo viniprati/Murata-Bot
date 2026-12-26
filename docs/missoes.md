@@ -22,6 +22,10 @@ No [canal de teste](https://discord.com/channels/873215664553361478/158603204369
 
 Para testar com a ficha inicial, use `.missao ficha` e depois `.missao kanoe`. Experimente `!desviar` no avanço, `!defender` quando o oni girar e `!agua6` para golpear. Quando a vida dele zerar, mande `!decapitar`.
 
+Cada ação mostra a cena de RP e o resultado na mesma resposta. O bot aproveita a frase e a descrição do comando original, com os valores calculados na luta. Em `!desviar`, o GIF acompanha o sucesso ou a falha da jogada. Consultar golpes ou retomar a luta preserva o turno sem disparar outra animação.
+
+Os GIFs originais disponíveis estão em [gifs_luta.json](../data/gifs_luta.json). Quando o comando só tem uma ilustração ou perdeu a mídia, a cena usa um [efeito animado](../data/efeitos_luta/). Para restaurar um GIF, inclua o endereço direto no JSON com o nome do comando sem prefixo. O Discord precisa da permissão **Incorporar links** para exibir a animação.
+
 | O que fazer | Comandos |
 | --- | --- |
 | Agir | `!atacar`, `!desviar`, `!defender` ou o comando da técnica, como `!agua6` ou `-agua 6` |

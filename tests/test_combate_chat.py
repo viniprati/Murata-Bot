@@ -2,11 +2,14 @@ import asyncio
 from copy import copy
 from types import SimpleNamespace as Obj
 from unittest.mock import AsyncMock
+from urllib.parse import urlsplit
 
 import pytest
 from discord.ext import commands
 
 import config
+from cogs.batalhas import cenas, chat
+from cogs.batalhas.combat import MOVES
 from cogs.missoes.ficha_teste import prepare_sheet
 from game import GameError
 
@@ -26,7 +29,13 @@ async def play(invoke, member, content, mid):
     sent = await invoke(content, member, channel_id=CHANNEL, message_id=mid)
     sent.assert_awaited_once()
     kwargs = sent.call_args.kwargs
-    assert not kwargs.get("view") and not kwargs.get("embed")
+    assert not kwargs.get("view")
+    media = kwargs.get("embed")
+    if content.startswith((".missao", "!missao", "!luta", "!golpes")):
+        assert media is None
+    else:
+        assert media and media.image.url.startswith("https://")
+        assert not media.fields and not media.title and not media.description
     assert kwargs["reference"].message_id == mid and not kwargs["mention_author"]
     text = sent.call_args.args[0]
     assert 0 < len(text) <= 2000
@@ -38,20 +47,69 @@ async def test_kanoe_por_chat_tecnica_rp_e_recibo(bot, player, invoke):
     old = (await invoke("!agua6", channel_id=CHANNEL)).call_args.args[0]
     start = await play(invoke, player, ".missao kanoe", 20)
     assert "Vigília nos pinheiros" in start and "!desviar" in start
-    assert "57K" in await play(invoke, player, "!desviar", 22)
-    assert "39K" in await play(invoke, player, "-defender", 24)
+    dodge = await play(invoke, player, "!desviar", 22)
+    assert "57K" in dodge and "conseguiu [desviar]" in dodge
+    guard = await play(invoke, player, "-defender", 24)
+    assert "39K" in guard and "bloqueou o golpe" in guard
     assert "!agua6" in await play(invoke, player, "!golpes água", 26)
     hit = await play(invoke, player, "!Água 6", 28)
     assert "!decapitar" in hit and "180K" in hit and "395K" in hit
+    assert "Nejire Uzu" in hit and "O usuário gira o corpo" in hit
+    assert "Forma de Defesa" not in hit and "Dano causado **80K**" in hit
+    assert hit.count(player.mention) == 1
     with pytest.raises(commands.CommandInvokeError, match="decapitar"):
         await play(invoke, player, "!devorar", 30)
     result = await play(invoke, player, "!decapitar", 32)
     assert "Missão cumprida" in result and "Próxima missão" not in result
+    assert "[decapitar]" in result
     async with bot.db.session(GUILD) as db:
         assert (await db.progress(player.id))["concluidas"] == 1
         assert not await db.panel("luta", player.id)
         assert len(await db.activities(player.id)) == 1
     assert old == (await invoke("!agua6", channel_id=CHANNEL, message_id=34)).call_args.args[0]
+
+
+async def test_cena_do_desvio_corresponde_ao_resultado_e_nao_repete_na_retomada(player, invoke):
+    await invoke(".missao kanoe", channel_id=CHANNEL, message_id=10)
+    first = await invoke("!desviar", channel_id=CHANNEL, message_id=12)
+    assert first.call_args.kwargs["embed"].image.url == cenas.GIFS["desvio"]
+    second = await invoke("!desviar", channel_id=CHANNEL, message_id=14)
+    assert second.call_args.kwargs["embed"].image.url == cenas.GIFS["desvio-falha"]
+    text = second.call_args.args[0]
+    assert "[Não conseguiu]" in text and "recebido **55K**" in text
+    assert await play(invoke, player, "!missao retomar", 16) == text
+
+
+async def test_cena_sem_permissao_para_embed_preserva_link_e_turno(player, invoke):
+    await invoke(".missao hashira2", channel_id=CHANNEL, message_id=10)
+    player.guild.me.guild_permissions.embed_links = False
+    sent = await invoke("!agua1", channel_id=CHANNEL, message_id=12)
+    sent.assert_awaited_once()
+    assert not sent.call_args.kwargs.get("embed")
+    assert cenas.GIFS["agua1"] in sent.call_args.args[0] and "Turno 2" in sent.call_args.args[0]
+
+
+def test_cenas_de_todos_os_golpes_usam_midia_e_cabem_no_chat(member):
+    member.guild.id = GUILD
+    state = {
+        "resource": "Fôlego",
+        "enemy": "oni8",
+        "hp": 450,
+        "pool": 150,
+        "capacity": 250,
+        "enemy_hp": 100,
+        "turn": 2,
+        "end": "",
+    }
+    for name in MOVES:
+        scene, gif = cenas.scene(state, "tecnica", name, member, took_damage=False)
+        assert "Night Vision" in scene and member.mention in scene
+        assert "{" not in scene and "](" in scene
+        assert urlsplit(gif).path.endswith(".gif")
+        if gif.startswith(cenas.EFFECTS):
+            assert (config.ROOT / "data" / "efeitos_luta" / gif.split("/")[-1]).is_file()
+        state["log"] = scene + "\nDano causado **80K** • recebido **55K**."
+        assert len(chat.turn_text(state, member)) <= 2000
 
 
 async def test_consulta_erro_e_recuperacao_oni(bot, player, invoke):

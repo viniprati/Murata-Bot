@@ -22,7 +22,7 @@ from game import GameError, normalize, snowflake
 from maestrias import upgraded_moves
 from utils import PANEL_DB_WAIT, embed, interaction_allowed, is_registrar, registrar_only, role_ids
 
-from . import chat
+from . import cenas, chat
 from .views import BUTTONS, FORMS, BattleButton, BattleView, PanelForm, fight_embed, pvp_embed
 
 logger = logging.getLogger(__name__)
@@ -169,9 +169,11 @@ class Batalhas(commands.Cog):
         return roles, moves
 
     @staticmethod
-    async def save_turn(db, kind, owner, message, state):
+    async def save_turn(db, kind, owner, message, state, *, scene=""):
         if state["end"] and "quest" in state:
             await finish(db, owner, state)
+        if scene:
+            state["log"] = f"{scene}\n{state['log']}"
         state["revision"] += 1
         if state["end"]:
             await db.end_panel(kind, owner)
@@ -214,6 +216,7 @@ class Batalhas(commands.Cog):
                 if "quest" in state and key != "fugir":
                     verify_active(db, state["quest"], ctx.author, ctx.channel.id)
                 roles = role_ids(ctx.author)
+                gif = None
                 if key == "golpes":
                     roles, moves = await self.move_data(db, owner, roles)
                     text = chat.move_list(state, ctx.author, roles, moves, query)
@@ -222,6 +225,7 @@ class Batalhas(commands.Cog):
                     moves = {}
                     if action == "tecnica":
                         roles, moves = await self.move_data(db, owner, roles)
+                    hp = state["hp"]
                     take_turn(
                         state,
                         action,
@@ -231,10 +235,13 @@ class Batalhas(commands.Cog):
                         moves=moves,
                         guild_id=guild,
                     )
+                    scene, gif = cenas.scene(
+                        state, action, key, ctx.author, took_damage=state["hp"] < hp
+                    )
                     # Grava a jogada e os prêmios antes de enviar a resposta.
-                    await self.save_turn(db, "luta", owner, ctx.message.id, state)
+                    await self.save_turn(db, "luta", owner, ctx.message.id, state, scene=scene)
                     text = chat.turn_text(state, ctx.author)
-            message = await chat.reply(ctx, text)
+            message = await chat.reply(ctx, text, gif=gif)
             if key != "golpes" and not state["end"]:
                 async with self.bot.db.session(guild) as db:
                     linked = await db.replace_panel_message(

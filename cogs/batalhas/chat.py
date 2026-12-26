@@ -43,7 +43,7 @@ def enabled(guild, channel):
     return config.has_test_channel(guild) and channel == config.TEST_CHANNEL_ID
 
 
-def reply(ctx, text):
+def reply(ctx, text, *, gif=None):
     # Identifica a rodada até quando várias pessoas lutam no mesmo canal.
     reference = (
         discord.MessageReference(
@@ -55,7 +55,9 @@ def reply(ctx, text):
         if ctx.bot_permissions.read_message_history
         else None
     )
-    return ctx.send(text, reference=reference, mention_author=False)
+    # Apenas a imagem na mesma resposta. Sem controles nem uma segunda mensagem.
+    media = discord.Embed().set_image(url=gif) if gif and ctx.bot_permissions.embed_links else None
+    return ctx.send(text, reference=reference, mention_author=False, embed=media)
 
 
 def recovery(state):
@@ -80,13 +82,14 @@ def turn_text(state, member):
     enemy = opponent(state)
     quest = state.get("quest", {})
     title = RANKS.get(quest.get("key"), {}).get("title", quest.get("name", "Luta livre"))
+    author = "" if member.mention in state["log"] else f"{member.mention}  ·  "
     if state["end"]:
-        return f"{state['end']}  ·  {member.mention}  ·  **{title}**\n{state['log']}\n`.missao` para voltar à central."
+        return f"{state['end']}  ·  {author}**{title}**\n{state['log']}\n`.missao` para voltar à central."
 
     stage = ""
     if quest and len(quest["stages"]) > 1:
         stage = f"  ·  Etapa {quest['stage'] + 1}/{len(quest['stages'])}"
-    lines = [f"⚔️ **{title}**  ·  {member.mention}  ·  Turno {state['turn']}{stage}"]
+    lines = [f"⚔️ **{title}**  ·  {author}Turno {state['turn']}{stage}"]
     if state["turn"] == 1 and state["enemy_hp"] and quest.get("category") == "rank":
         lines.append(RANKS[quest["key"]]["goal"])
     if state["turn"] > 1 or state["enemy_hp"] == 0 or quest.get("stage", 0) > 0:
