@@ -22,7 +22,7 @@ from game import GameError, normalize, snowflake
 from maestrias import upgraded_moves
 from utils import PANEL_DB_WAIT, embed, interaction_allowed, is_registrar, registrar_only, role_ids
 
-from . import cenas, chat
+from . import cenas, chat, midia
 from .views import BUTTONS, FORMS, BattleButton, BattleView, PanelForm, fight_embed, pvp_embed
 
 logger = logging.getLogger(__name__)
@@ -32,6 +32,7 @@ class Batalhas(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
         self.locks = WeakValueDictionary()
+        self.animations = midia.Animations()
         self.views = [BattleView(self, kind) for kind in BUTTONS]
 
     async def cog_load(self):
@@ -236,12 +237,21 @@ class Batalhas(commands.Cog):
                         guild_id=guild,
                     )
                     scene, gif = cenas.scene(
-                        state, action, key, ctx.author, took_damage=state["hp"] < hp
+                        state,
+                        action,
+                        key,
+                        ctx.author,
+                        took_damage=state["hp"] < hp,
+                        prefix=ctx.prefix,
+                        move=moves.get(key),
                     )
                     # Grava a jogada e os prêmios antes de enviar a resposta.
                     await self.save_turn(db, "luta", owner, ctx.message.id, state, scene=scene)
                     text = chat.turn_text(state, ctx.author)
-            message = await chat.reply(ctx, text, gif=gif)
+            file = None
+            if gif and ctx.bot_permissions.attach_files:
+                file = await self.animations.attachment(gif)
+            message = await chat.reply(ctx, text, file=file)
             if key != "golpes" and not state["end"]:
                 async with self.bot.db.session(guild) as db:
                     linked = await db.replace_panel_message(

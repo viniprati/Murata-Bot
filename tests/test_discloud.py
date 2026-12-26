@@ -32,13 +32,16 @@ def test_zip_discloud(project):
         names = set(archive.namelist())
         assert set(FILES) <= names
         assert "data/tecnicas/respiracoes/agua.json" in names
+        assert "data/efeitos_luta/corte.gif" in names
         assert "cogs/ficha/cog.py" in names
         assert "database/migrations/004_historico.sql" in names
         assert ".env" not in names
         for name in names - set(FILES):
             assert name.startswith(("cogs/", "database/", "data/"))
             assert "__pycache__" not in name
-            assert name.endswith((".sql", ".json", ".py"))
+            assert name.endswith((".sql", ".json", ".py")) or (
+                name.startswith("data/efeitos_luta/") and name.endswith(".gif")
+            )
 
 
 def test_zip_privado_separado(project):

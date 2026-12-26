@@ -4,11 +4,12 @@ from types import SimpleNamespace as Obj
 from unittest.mock import AsyncMock
 from urllib.parse import urlsplit
 
+import discord
 import pytest
 from discord.ext import commands
 
 import config
-from cogs.batalhas import cenas, chat
+from cogs.batalhas import cenas, chat, midia, tatica
 from cogs.batalhas.combat import MOVES
 from cogs.missoes.ficha_teste import prepare_sheet
 from game import GameError
@@ -29,13 +30,13 @@ async def play(invoke, member, content, mid):
     sent = await invoke(content, member, channel_id=CHANNEL, message_id=mid)
     sent.assert_awaited_once()
     kwargs = sent.call_args.kwargs
-    assert not kwargs.get("view")
-    media = kwargs.get("embed")
+    assert not kwargs.get("view") and not kwargs.get("embed")
+    media = kwargs.get("file")
     if content.startswith((".missao", "!missao", "!luta", "!golpes")):
         assert media is None
     else:
-        assert media and media.image.url.startswith("https://")
-        assert not media.fields and not media.title and not media.description
+        assert isinstance(media, discord.File) and media.filename.endswith(".gif")
+        assert media.fp.getvalue().startswith(b"GIF")
     assert kwargs["reference"].message_id == mid and not kwargs["mention_author"]
     text = sent.call_args.args[0]
     assert 0 < len(text) <= 2000
@@ -54,6 +55,7 @@ async def test_kanoe_por_chat_tecnica_rp_e_recibo(bot, player, invoke):
     assert "!agua6" in await play(invoke, player, "!golpes água", 26)
     hit = await play(invoke, player, "!Água 6", 28)
     assert "!decapitar" in hit and "180K" in hit and "395K" in hit
+    assert "`!agua6`" in hit and "70K de Fôlego" in hit and "Usos 1/3" in hit
     assert "Nejire Uzu" in hit and "O usuário gira o corpo" in hit
     assert "Forma de Defesa" not in hit and "Dano causado **80K**" in hit
     assert hit.count(player.mention) == 1
@@ -72,21 +74,78 @@ async def test_kanoe_por_chat_tecnica_rp_e_recibo(bot, player, invoke):
 async def test_cena_do_desvio_corresponde_ao_resultado_e_nao_repete_na_retomada(player, invoke):
     await invoke(".missao kanoe", channel_id=CHANNEL, message_id=10)
     first = await invoke("!desviar", channel_id=CHANNEL, message_id=12)
-    assert first.call_args.kwargs["embed"].image.url == cenas.GIFS["desvio"]
-    second = await invoke("!desviar", channel_id=CHANNEL, message_id=14)
-    assert second.call_args.kwargs["embed"].image.url == cenas.GIFS["desvio-falha"]
+    assert first.call_args.kwargs["file"].filename == "desvio.gif"
+    second = await invoke("-desviar", channel_id=CHANNEL, message_id=14)
+    assert second.call_args.kwargs["file"].filename == "desvio-falha.gif"
     text = second.call_args.args[0]
     assert "[Não conseguiu]" in text and "recebido **55K**" in text
+    assert "`-desviar`" in text and "Use `!agua6` para atravessar a guarda" in text
     assert await play(invoke, player, "!missao retomar", 16) == text
 
 
-async def test_cena_sem_permissao_para_embed_preserva_link_e_turno(player, invoke):
+async def test_cena_sem_permissao_para_anexo_preserva_link_e_turno(player, invoke, gif_download):
     await invoke(".missao hashira2", channel_id=CHANNEL, message_id=10)
-    player.guild.me.guild_permissions.embed_links = False
+    player.guild.me.guild_permissions.attach_files = False
     sent = await invoke("!agua1", channel_id=CHANNEL, message_id=12)
     sent.assert_awaited_once()
-    assert not sent.call_args.kwargs.get("embed")
+    assert not sent.call_args.kwargs.get("embed") and not sent.call_args.kwargs.get("file")
     assert cenas.GIFS["agua1"] in sent.call_args.args[0] and "Turno 2" in sent.call_args.args[0]
+    gif_download.assert_not_awaited()
+
+
+def test_dica_de_guarda_respeita_recarga_limite_e_recurso(member):
+    member.guild.id = GUILD
+    state = {
+        "resource": "Fôlego",
+        "pool": 120,
+        "capacity": 250,
+        "quest": {"key": "kanoe", "category": "rank"},
+        "turn": 3,
+        "used": {"agua6": 3},
+        "ready": {},
+    }
+    assert "!agua8" in chat.guard_hint(state, tatica.BLOCK, member)
+    state["ready"]["agua8"] = 4
+    assert "!chama1" in chat.guard_hint(state, tatica.BLOCK, member)
+    state["pool"] = 30
+    assert "!respirar" in chat.guard_hint(state, tatica.BLOCK, member)
+    state.update(resource="Energia", pool=120)
+    assert "!leque5" in chat.guard_hint(state, tatica.BLOCK, member)
+    assert "!doma7" in chat.guard_hint(state, tatica.EVADE, member)
+
+
+async def test_anexos_concorrentes_tem_leitura_independente(bot, gif_download):
+    animations = bot.get_cog("Batalhas").animations
+    url = cenas.GIFS["desvio"]
+    a, b = await asyncio.gather(animations.attachment(url), animations.attachment(url))
+    gif_download.assert_awaited_once_with(url)
+    assert a.fp.read() and b.fp.tell() == 0
+    assert a.fp is not b.fp
+
+
+async def test_falha_do_provedor_usa_gif_local_sem_repetir_download(bot, gif_download):
+    animations = bot.get_cog("Batalhas").animations
+    gif_download.side_effect = TimeoutError
+    for _ in range(2):
+        file = await animations.attachment(cenas.GIFS["desvio"])
+        assert file.filename == "corte.gif"
+        assert file.fp.read() == (midia.LOCAL / "corte.gif").read_bytes()
+    gif_download.assert_awaited_once()
+
+
+async def test_discord_recusou_anexo_so_repete_o_envio_do_texto(player):
+    denied = discord.Forbidden(Obj(status=403, reason="Forbidden"), {"code": 50013})
+    ctx = Obj(
+        bot_permissions=player.guild.me.guild_permissions,
+        guild=player.guild,
+        channel=Obj(id=CHANNEL),
+        message=Obj(id=12),
+        send=AsyncMock(side_effect=[denied, Obj(id=13)]),
+    )
+    file = await midia.Animations().attachment(cenas.animation("agua6"))
+    result = await chat.reply(ctx, "rodada", file=file)
+    assert result.id == 13 and ctx.send.await_count == 2
+    assert "file" not in ctx.send.call_args.kwargs
 
 
 def test_cenas_de_todos_os_golpes_usam_midia_e_cabem_no_chat(member):
@@ -184,6 +243,7 @@ async def test_envio_falhou_retomar_sem_cobrar_duas_vezes(bot, player, invoke):
     await play(invoke, player, ".missao hashira2", 10)
     ctx = Obj(
         guild=player.guild,
+        prefix="!",
         channel=Obj(id=CHANNEL),
         author=player,
         message=Obj(id=12),

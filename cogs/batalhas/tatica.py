@@ -13,32 +13,34 @@ class Stance:
     advice: str
 
 
-STRIKE = Stance("ataque direto", "avança em linha reta", "Desvie e contra-ataque.")
-SWEEP = Stance("varredura", "gira o corpo para cobrir as laterais", "Defenda para contra-atacar.")
+STRIKE = Stance("ataque direto", "avança em linha reta", "Use `!desviar` para contra-atacar.")
+SWEEP = Stance(
+    "varredura", "gira o corpo para cobrir as laterais", "Use `!defender` para contra-atacar."
+)
 FEINT = Stance(
     "finta",
     "finge avançar e mira onde você vai cair depois do desvio",
-    "Ataque antes que ele complete a finta.",
+    "Use `!atacar` antes que ele complete a finta.",
 )
 BREAK = Stance(
     "quebra de guarda",
     "ergue os braços para um golpe vertical",
-    "Saia da linha do golpe. A guarda não segura.",
+    "Use `!desviar`. A guarda não segura esse golpe.",
 )
 BLOCK = Stance(
     "aparar",
     "fecha a guarda e espera seu golpe",
-    "Use algo indefensável ou aproveite para recuperar recurso.",
+    "Use um golpe indefensável.",
 )
 EVADE = Stance(
     "esquiva",
     "se apoia na ponta dos pés e espera seu golpe",
-    "Use algo inevitável ou aproveite para recuperar recurso.",
+    "Use um golpe inevitável.",
 )
 RESCUE = Stance(
     "avançar sobre o viajante",
     "ignora você e avança sobre o viajante",
-    "Derrube-o até o terceiro turno.",
+    "Derrube-o até o terceiro turno. Veja as técnicas com `!golpes`.",
 )
 GUARDS = (BLOCK, EVADE)
 ATTACKS = ("atacar", "perfurar", "rastrear", "certeiro")
@@ -53,14 +55,14 @@ def level(quest):
     return RANKS.get(quest["key"], {}).get("difficulty", 2)
 
 
-def hint(state, stance):
+def hint(state, stance, *, counter=None):
     if state["resource"] == "Energia" and state["pool"] == 0 and state["capacity"]:
         return "Sem energia. Use **Descansar** para voltar à luta."
     if state["enemy"] == "slayer5" and state["turn"] <= 2:
-        return "Ele anula seu dano na abertura. Proteja-se nos dois primeiros turnos."
+        return "Ele anula seu dano na abertura. Use `!defender` nos dois primeiros turnos."
     text = stance.tell.capitalize() + "."
     if level(state["quest"]) <= 2 or stance == RESCUE:
-        text += "\n" + stance.advice
+        text += "\n" + (counter or stance.advice)
     return text
 
 

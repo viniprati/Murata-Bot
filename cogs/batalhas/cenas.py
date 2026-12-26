@@ -7,27 +7,27 @@ from game import load_data
 
 from .combat import MOVES, finisher
 
-# URLs diretas das animações do catálogo. Nenhuma consulta externa durante a jogada.
+# URLs diretas das animações do catálogo.
 GIFS = load_data("gifs_luta")
 EFFECTS = "https://raw.githubusercontent.com/viniprati/Murata-Bot/main/data/efeitos_luta"
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 
 
-def animation(key):
-    if key in GIFS:
-        return GIFS[key]
+def effect(key):
     if key.startswith(("trovao", "som")):
-        effect = "raio"
-    elif key.startswith(("chama", "sol")):
-        effect = "fogo"
-    elif key == "devorar" or MOVES.get(key, {}).get("resource") == "Energia":
-        effect = "sangue"
-    else:
-        effect = "corte"
-    return f"{EFFECTS}/{effect}.gif"
+        return "raio"
+    if key.startswith(("chama", "sol")):
+        return "fogo"
+    if key == "devorar" or MOVES.get(key, {}).get("resource") == "Energia":
+        return "sangue"
+    return "corte"
 
 
-def scene(state, action, key, member, *, took_damage):
+def animation(key):
+    return GIFS.get(key) or f"{EFFECTS}/{effect(key)}.gif"
+
+
+def scene(state, action, key, member, *, took_damage, prefix="!", move=None):
     """Só a narrativa do RP. Dano, custo e sucesso vêm da rodada já resolvida."""
     oni = state["resource"] == "Energia"
     name = {
@@ -62,5 +62,13 @@ def scene(state, action, key, member, *, took_damage):
 
     line = LINK.sub(link, line).replace("{autor}", member.mention)
     description = next((s for s in lines if "📖" in s), "")
-    parts = [lines[0].strip("*"), line, description]
+    parts = [lines[0].strip("*"), f"`{prefix}{key}`  {line}", description]
+    if move:
+        stats = [f"{move['cost']}K de {state['resource']}"]
+        if "uses" in move:
+            stats.append(f"Usos {state['used'][key]}/{move['uses']}")
+        if move.get("cooldown"):
+            stats.append(f"Recarga de {move['cooldown']} turnos")
+        parts.append("➤ " + "  ·  ".join(stats))
+    parts.append(lines[-1].strip("*"))
     return "**" + "\n".join(p for p in parts if p) + "**", gif

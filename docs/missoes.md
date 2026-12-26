@@ -22,9 +22,9 @@ No [canal de teste](https://discord.com/channels/873215664553361478/158603204369
 
 Para testar com a ficha inicial, use `.missao ficha` e depois `.missao kanoe`. Experimente `!desviar` no avanço, `!defender` quando o oni girar e `!agua6` para golpear. Quando a vida dele zerar, mande `!decapitar`.
 
-Cada ação mostra a cena de RP e o resultado na mesma resposta. O bot aproveita a frase e a descrição do comando original, com os valores calculados na luta. Em `!desviar`, o GIF acompanha o sucesso ou a falha da jogada. Consultar golpes ou retomar a luta preserva o turno sem disparar outra animação.
+Cada ação mostra o comando, a cena de RP e o resultado na mesma resposta. Técnicas mostram o custo e, quando houver, os usos e a recarga. Em `!desviar`, o GIF acompanha o sucesso ou a falha da jogada. As dicas dos primeiros ranks incluem o comando que você pode digitar. Se o inimigo fechar a guarda, por exemplo, o bot pode indicar `!agua6` e o custo de 70K de Fôlego. Consultar golpes ou retomar a luta preserva o turno sem disparar outra animação.
 
-Os GIFs originais disponíveis estão em [gifs_luta.json](../data/gifs_luta.json). Quando o comando só tem uma ilustração ou perdeu a mídia, a cena usa um [efeito animado](../data/efeitos_luta/). Para restaurar um GIF, inclua o endereço direto no JSON com o nome do comando sem prefixo. O Discord precisa da permissão **Incorporar links** para exibir a animação.
+O bot usa **Anexar arquivos** para enviar o GIF na resposta. Sem essa permissão, a mensagem conserva o link da cena. A central ainda precisa de **Incorporar links**. Os [GIFs do catálogo](../data/gifs_luta.json) ficam em memória após o primeiro uso. Se o endereço falhar, o arquivo ultrapassar 8 MiB ou o comando só tiver uma ilustração, a cena usa um [efeito animado local](../data/efeitos_luta/). Para restaurar um GIF, inclua o endereço direto no JSON com o nome do comando sem prefixo.
 
 | O que fazer | Comandos |
 | --- | --- |

@@ -43,7 +43,7 @@ def enabled(guild, channel):
     return config.has_test_channel(guild) and channel == config.TEST_CHANNEL_ID
 
 
-def reply(ctx, text, *, gif=None):
+async def reply(ctx, text, *, file=None):
     # Identifica a rodada até quando várias pessoas lutam no mesmo canal.
     reference = (
         discord.MessageReference(
@@ -55,13 +55,45 @@ def reply(ctx, text, *, gif=None):
         if ctx.bot_permissions.read_message_history
         else None
     )
-    # Apenas a imagem na mesma resposta. Sem controles nem uma segunda mensagem.
-    media = discord.Embed().set_image(url=gif) if gif and ctx.bot_permissions.embed_links else None
-    return ctx.send(text, reference=reference, mention_author=False, embed=media)
+    if file:
+        try:
+            return await ctx.send(text, reference=reference, mention_author=False, file=file)
+        except discord.HTTPException as exc:
+            # O Discord recusou o anexo. Não repetir envios com resultado incerto.
+            if exc.status != 413 and exc.code not in (40005, 50013):
+                raise
+        finally:
+            file.close()
+    return await ctx.send(text, reference=reference, mention_author=False)
 
 
 def recovery(state):
     return "descansar" if state["resource"] == "Energia" else "respirar"
+
+
+def guard_hint(state, stance, member):
+    """Indica apenas uma resposta que o jogador pode executar nesta rodada."""
+    if stance not in tatica.GUARDS or tatica.level(state["quest"]) > 2:
+        return None
+    oni = state["resource"] == "Energia"
+    if stance == tatica.BLOCK:
+        choices = ("leque5", "foice4", "doma1") if oni else ("agua6", "agua8", "chama1")
+        reason = "atravessar a guarda"
+        required = "unblockable"
+    else:
+        choices = ("doma7", "gyutaro2", "swamp7") if oni else ("trovao2", "inseto2", "vento3")
+        reason = "impedir a esquiva"
+        required = "unavoidable"
+    for name in choices:
+        try:
+            move = verify_move(state, name, member.id, set(), guild_id=member.guild.id)
+        except GameError:
+            continue
+        if move.get(required) and move["cost"] < state["pool"]:
+            return f"Use `!{name}` para {reason} • {move['cost']}K de {state['resource']}."
+    if state["pool"] < state["capacity"]:
+        return f"Aproveite para recuperar {state['resource']} com `!{recovery(state)}`."
+    return "Use `!desviar` e espere uma abertura."
 
 
 def action_for(state, key):
@@ -111,7 +143,8 @@ def turn_text(state, member):
         lines.append("Use `!descansar` para recuperar Energia.")
     else:
         if stance := tatica.plan(state, member.guild.id):
-            lines.append(f"👁️ {tatica.hint(state, stance)}")
+            counter = guard_hint(state, stance, member)
+            lines.append(f"👁️ {tatica.hint(state, stance, counter=counter)}")
         elif state["turn"] == 1:
             lines.append(f"Dano base do inimigo • {enemy['attack']}K")
         if state["turn"] == 1:

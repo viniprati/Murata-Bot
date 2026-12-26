@@ -20,10 +20,17 @@ async def database(tmp_path):
 
 
 @pytest.fixture
-async def bot(tmp_path, monkeypatch):
+def gif_download():
+    return AsyncMock(return_value=b"GIF89a...;")
+
+
+@pytest.fixture
+async def bot(tmp_path, monkeypatch, gif_download):
     monkeypatch.setattr(config, "ALLOWED_GUILD_IDS", frozenset({1}))
     async with Murata(tmp_path / "bot.sqlite3") as client:
         await client.setup_hook()
+        # O discord.py recarrega os módulos de cada extensão ao iniciar o bot.
+        monkeypatch.setattr(client.get_cog("Batalhas").animations, "fetch", gif_download)
         client._connection.user = SimpleNamespace(id=999)
         yield client
 

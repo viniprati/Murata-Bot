@@ -18,7 +18,13 @@ FILES = (
     "utils.py",
     "requirements.txt",
 )
-PATTERNS = ("cogs/**/*.py", "data/**/*.json", "database/**/*.py", "database/migrations/*.sql")
+PATTERNS = (
+    "cogs/**/*.py",
+    "data/**/*.json",
+    "data/efeitos_luta/*.gif",
+    "database/**/*.py",
+    "database/migrations/*.sql",
+)
 
 
 def build(root=ROOT, *, with_env=False):
