@@ -73,7 +73,9 @@ def render(
         items = [f"{name} · **{player[name]}**" for name in ITEMS]
         if loot:
             result.add_field(
-                name="Espólios de boss",
+                name="Espólios e vales"
+                if config.has_test_channel(member.guild.id)
+                else "Espólios de boss",
                 value=" · ".join(f"{name} ×{qty}" for name, qty in loot)[:1024],
                 inline=False,
             )

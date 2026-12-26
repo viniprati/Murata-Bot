@@ -30,6 +30,7 @@ TOPICS = {
     "lenda": "maestrias",
     "lendas": "maestrias",
     "criarficha": "ficha",
+    "apoiador": "ficha",
     "perfil": "ficha",
     "inv": "inventario",
     "itens": "inventario",

@@ -1,6 +1,6 @@
 """Capítulos da ajuda. Os exemplos usam ! e acompanham o prefixo de quem abriu o guia."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 import config
 from cogs.missoes.bosses import narrates
@@ -301,6 +301,18 @@ PUBLIC = {
 
 def guides(member):
     pages = PUBLIC.copy()
+    if config.has_test_channel(member.guild.id):
+        ficha = pages["ficha"]
+        pages["ficha"] = replace(
+            ficha,
+            fields=(
+                *ficha.fields,
+                (
+                    "Apoiador",
+                    "`!apoiador` abre o resgate de teste e a fidelidade. Os botões respondem em privado.",
+                ),
+            ),
+        )
     if is_registrar(member):
         pages["equipe"] = Guide(
             "📝",

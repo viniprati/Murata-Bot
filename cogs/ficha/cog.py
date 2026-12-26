@@ -7,6 +7,7 @@ from game import GameError, character_class, image_url, normalize
 from maestrias import MASTERIES, mastery_id
 from utils import allowed, embed, profile_roles, registrar_only, report, require_embed, role_ids
 
+from .apoiador import SupportPanel, in_demo, panel
 from .cadastro import Registration
 from .catalogos import EquipmentCatalog, MasteryCatalog
 from .maestrias import mastery_card
@@ -16,6 +17,22 @@ from .views import ProfileView
 class Ficha(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
+        self.support_panel = SupportPanel()
+
+    async def cog_load(self):
+        if config.has_test_channel(config.NIGHT_VISION_ID):
+            self.bot.add_view(self.support_panel)
+
+    async def cog_unload(self):
+        self.support_panel.stop()
+
+    @commands.command(ignore_extra=False)
+    async def apoiador(self, ctx):
+        """Abre o exemplo de Apoiador no canal de teste da Night Vision."""
+        if not in_demo(ctx.guild.id, ctx.channel.id):
+            raise GameError("Este painel está disponível apenas no teste da Night Vision.")
+        require_embed(ctx)
+        await ctx.send(embed=panel(), view=SupportPanel())
 
     @commands.Cog.listener()
     async def on_member_update(self, before, after):

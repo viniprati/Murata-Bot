@@ -2,6 +2,7 @@
 
 import config
 
+from .apoiador import prepare_sandbox
 from .connection import Database
 
 
@@ -18,7 +19,10 @@ class BotDatabase:
         if config.has_test_channel(config.NIGHT_VISION_ID):
             try:
                 await self.sandbox.open()
+                async with self.sandbox.session(config.NIGHT_VISION_ID) as db:
+                    await prepare_sandbox(db)
             except BaseException:
+                await self.sandbox.close()
                 await self.primary.close()
                 raise
 

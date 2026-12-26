@@ -43,6 +43,12 @@ Use `!ajuda` para consultar os comandos. Técnicas e missões estão abertas sem
 
 O canal usa um SQLite separado ao lado de `DATABASE_PATH`, com o sufixo `.teste-1586032043698163883.sqlite3`. As fichas de teste começam do zero e persistem entre reinícios. `!canalmissao` altera apenas os dados de teste e mantém o bot neste canal. Para encerrar o teste e voltar às fichas e permissões oficiais, remova a entrada da Night Vision em `EXCLUSIVE_CHANNELS` no [config.py](config.py) e atualize o bot. O servidor de testes separado continua com as regras próprias.
 
+### Demonstração de Apoiador
+
+Use `!apoiador` no canal exclusivo. **Minha fidelidade** consulta o vínculo da tag e o cargo sem gastar o resgate. **Resgatar** simula aprovação para qualquer participante, credita o pacote na ficha de teste e mostra o d1000 em privado. A bio continua sob conferência da equipe. O painel não entrega nem remove cargos.
+
+Cada ficha tem um único recibo, mesmo com vários painéis. Clique novamente para consultar ou terminar de escolher o bônus. Timeskip entra no inventário. Reroll de habilidade e Up All ficam como vales em `!itens`. O primeiro resgate inicia o tempo simulado. Reiniciar uma ficha libera outro resgate e preserva esse tempo. Nesta demonstração, os cinco rolls iniciais recebem apenas o adicional da faixa atual, totalizando 5, 8, 10 ou 13 por tipo básico.
+
 ## Hospedagem na Discloud
 
 O [discloud.config](discloud.config) usa `main.py`, tipo `bot`, [Python 3.13](https://docs.discloud.com/configurations/discloud.config/versions) e 2 GB de RAM (`RAM=2000`).
